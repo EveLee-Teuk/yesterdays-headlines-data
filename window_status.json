@@ -1,75 +1,96 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "failedDates": [],
   "coveragePolicyVersion": 2,
   "restoredDates": [
-    "2026-11-23",
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
     "2026-11-28",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
   ],
   "todayMinimumMet": true,
   "preparedReadyDates": [
-    "2026-11-30",
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ],
   "preparedMissingDates": [],
   "attemptedDates": [
-    "2026-11-29"
+    "2026-11-30"
   ],
   "historicalRetries": {},
   "todayAttempt": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "outcome": "ready",
-    "generatedCount": 0,
+    "generatedCount": 1,
     "validationRejected": 0,
     "repairCount": 0,
     "repairGeneratedCount": 0,
-    "validatedCount": 0,
-    "reviewedCount": 0,
-    "approvedCount": 0,
-    "candidateResults": [],
-    "reviewResults": [],
+    "validatedCount": 1,
+    "reviewedCount": 1,
+    "approvedCount": 1,
+    "candidateResults": [
+      {
+        "layer": 0,
+        "stage": "generated",
+        "index": 0,
+        "date": "2024-11-30",
+        "title": "吉林市冰雪秀系列活动拉开序幕",
+        "sourceId": "s4",
+        "result": "validated"
+      }
+    ],
+    "reviewResults": [
+      {
+        "layer": 0,
+        "date": "2024-11-30",
+        "title": "吉林市冰雪秀系列活动拉开序幕",
+        "approved": true
+      }
+    ],
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 3,
-        "generated": 0,
-        "validated": 0,
-        "approved": 0
+        "sourceUsed": 4,
+        "generated": 1,
+        "validated": 1,
+        "approved": 1
       }
     ],
-    "modelCalls": 1,
+    "modelCalls": 2,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-11-29T15:14:57+08:00",
-    "existingVerifiedCount": 5,
+    "attemptedAt": "2026-11-30T00:54:29+08:00",
+    "existingVerifiedCount": 2,
     "searchAttempted": 6,
     "searchSucceeded": 1,
     "searchResults": 7,
-    "sourceAttempted": 12,
-    "sourceReadable": 3,
+    "sourceAttempted": 11,
+    "sourceReadable": 4,
     "supplementalSearches": 0,
     "sources": [
       {
         "id": "s1",
-        "url": "https://xsg.whu.edu.cn/info/1261/12011.htm"
+        "url": "https://www.news.cn/tech/2022-11/30/c_1129174364.htm"
       },
       {
         "id": "s2",
-        "url": "https://www.scuec.edu.cn/dag/info/1081/1427.htm"
+        "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10636340/content.html"
       },
       {
         "id": "s3",
-        "url": "https://news.hust.edu.cn/info/1012/46856.htm"
+        "url": "https://cpc.people.com.cn/GB/64162/64165/72301/72335/index.html"
+      },
+      {
+        "id": "s4",
+        "url": "https://paper.people.com.cn/rmrb/pc/content/202501/02/content_30049427.html"
       }
     ],
     "layers": [
@@ -78,9 +99,9 @@
         "searchAttempted": 6,
         "searchSucceeded": 1,
         "searchResults": 7,
-        "sourceAttempted": 12,
-        "sourceReadable": 3,
-        "sourceUsed": 3,
+        "sourceAttempted": 11,
+        "sourceReadable": 4,
+        "sourceUsed": 4,
         "searchErrors": [
           "DDGSException",
           "DDGSException",
@@ -90,7 +111,7 @@
         ],
         "sourceErrors": [
           {
-            "host": "politics.people.com.cn",
+            "host": "ent.people.com.cn",
             "type": "SSLError"
           },
           {
@@ -98,30 +119,30 @@
             "type": "SSLError"
           },
           {
-            "host": "sh.people.com.cn",
+            "host": "politics.people.com.cn",
             "type": "SSLError"
           },
           {
-            "host": "sc.people.com.cn",
+            "host": "dangshi.people.com.cn",
             "type": "SSLError"
           },
           {
-            "host": "nm.people.com.cn",
+            "host": "media.people.com.cn",
             "type": "SSLError"
           }
         ],
         "queries": [
-          "\"11月29日\" 中国 科技 突破 成功 site:news.cn",
-          "\"11月29日\" 中国 公共工程 建成 通车 site:gov.cn",
-          "\"11月29日\" 中国 文化 体育 首次 site:people.com.cn",
-          "\"11月29日\" 中国 医疗 民生 开通 site:chinanews.com",
-          "\"11月29日\" 中国 教育 学校 成立 site:gmw.cn",
-          "\"11月29日\" 中国 历史上的今天 site:cctv.com"
+          "\"11月30日\" 中国 科技 突破 成功 site:news.cn",
+          "\"11月30日\" 中国 公共工程 建成 通车 site:gov.cn",
+          "\"11月30日\" 中国 文化 体育 首次 site:people.com.cn",
+          "\"11月30日\" 中国 医疗 民生 开通 site:chinanews.com",
+          "\"11月30日\" 中国 教育 学校 成立 site:gmw.cn",
+          "\"11月30日\" 中国 历史上的今天 site:cctv.com"
         ]
       }
     ],
-    "sourceUsed": 3,
-    "publishedVerifiedCount": 5,
-    "completedAt": "2026-11-29T15:15:09+08:00"
+    "sourceUsed": 4,
+    "publishedVerifiedCount": 3,
+    "completedAt": "2026-11-30T00:54:38+08:00"
   }
 }

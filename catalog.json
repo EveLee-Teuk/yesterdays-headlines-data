@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "events": [
     {
       "date": "1893-11-29",
@@ -342,6 +342,24 @@
         }
       ],
       "reviewedAt": "2026-11-22",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1951-12-07",
+      "title": "中国科学院心理研究所成立",
+      "category": "科技",
+      "location": "北京",
+      "summary": "1951年12月7日，中国科学院心理研究所成立，其前身为1929年5月在北平成立的中央研究院心理研究所。1953年1月改为心理研究室，1956年南京大学心理系与心理室合并扩建为所，同年12月22日在北京举行成立大会。",
+      "id": "history-b58f86116c908a9e",
+      "sources": [
+        {
+          "name": "光明网",
+          "url": "https://www.gmw.cn/01ds/2004-08/11/content_76628.htm",
+          "date": "1951-12-07",
+          "evidence": "1951年12月7日中科院心理所成立，1953年1月改为心理研究室。"
+        }
+      ],
+      "reviewedAt": "2026-11-30",
       "verification": "source-matched"
     },
     {
@@ -3321,6 +3339,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2024-11-30",
+      "title": "吉林市冰雪秀系列活动拉开序幕",
+      "category": "社会",
+      "location": "吉林省吉林市",
+      "summary": "2024年11月30日，由吉林市委宣传部和丰满区委、区政府主办的冰雪秀系列活动拉开序幕，致力于挖掘优秀传统文化与现代冰雪运动的结合点。活动期间，多家雪场组织红色经典《林海雪原》、戏曲装扮、民族服饰等主题滑雪表演，并邀请本地戏曲剧团、京剧传承保护中心演员及票友到雪场表演京剧、长鼓舞、花鼓戏等节目。",
+      "id": "history-ceb11063480c7fbd",
+      "sources": [
+        {
+          "name": "paper.people.com.cn",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202501/02/content_30049427.html",
+          "date": "2024-11-30",
+          "evidence": "2024年11月30日，吉林市委宣传部和丰满区委、区政府主办的冰雪秀系列活动拉开序幕，致力于挖掘优秀传统文化与现代冰雪运动的结合点。"
+        }
+      ],
+      "reviewedAt": "2026-11-30",
+      "verification": "source-matched"
+    },
+    {
       "date": "2025-10-23",
       "title": "第22届中国计算机大会在哈尔滨开幕",
       "category": "科技",
@@ -3520,10 +3556,10 @@
     }
   ],
   "lastRun": {
-    "date": "2026-11-29",
-    "completedAt": "2026-11-29T15:15:09+08:00",
-    "sourceCount": 3,
-    "addedCount": 0,
+    "date": "2026-11-30",
+    "completedAt": "2026-11-30T00:54:38+08:00",
+    "sourceCount": 4,
+    "addedCount": 1,
     "status": "ready"
   }
 }
