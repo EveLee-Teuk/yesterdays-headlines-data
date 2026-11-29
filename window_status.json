@@ -41,7 +41,7 @@
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 6,
+        "sourceUsed": 3,
         "generated": 0,
         "validated": 0,
         "approved": 0
@@ -50,13 +50,13 @@
     "modelCalls": 1,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-11-29T00:48:52+08:00",
+    "attemptedAt": "2026-11-29T15:14:57+08:00",
     "existingVerifiedCount": 5,
     "searchAttempted": 6,
-    "searchSucceeded": 3,
-    "searchResults": 20,
-    "sourceAttempted": 16,
-    "sourceReadable": 8,
+    "searchSucceeded": 1,
+    "searchResults": 7,
+    "sourceAttempted": 12,
+    "sourceReadable": 3,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -70,54 +70,44 @@
       {
         "id": "s3",
         "url": "https://news.hust.edu.cn/info/1012/46856.htm"
-      },
-      {
-        "id": "s4",
-        "url": "https://www.news.cn/politics/20240111/3f4a43c967ad45aaa7115014ddb60cd3/c.html"
-      },
-      {
-        "id": "s5",
-        "url": "https://www.news.cn/tech/20261125/d46374e7422e4d9a9c04213487f8ef32/c.html"
-      },
-      {
-        "id": "s6",
-        "url": "https://www.news.cn/fortune/2023-12/22/c_1130041499.htm"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 3,
-        "searchResults": 20,
-        "sourceAttempted": 16,
-        "sourceReadable": 8,
-        "sourceUsed": 6,
+        "searchSucceeded": 1,
+        "searchResults": 7,
+        "sourceAttempted": 12,
+        "sourceReadable": 3,
+        "sourceUsed": 3,
         "searchErrors": [
+          "DDGSException",
+          "DDGSException",
           "DDGSException",
           "DDGSException",
           "DDGSException"
         ],
         "sourceErrors": [
           {
-            "host": "hq.news.cn",
-            "type": "ReadTimeout"
-          },
-          {
-            "host": "www.xixianxinqu.gov.cn",
+            "host": "politics.people.com.cn",
             "type": "SSLError"
           },
           {
-            "host": "jt.hainan.gov.cn",
-            "type": "ConnectionError"
+            "host": "ent.people.com.cn",
+            "type": "SSLError"
           },
           {
-            "host": "fgw.gxzf.gov.cn",
-            "type": "ReadTimeout"
+            "host": "sh.people.com.cn",
+            "type": "SSLError"
           },
           {
-            "host": "cqck.gov.cn",
-            "type": "ConnectionError"
+            "host": "sc.people.com.cn",
+            "type": "SSLError"
+          },
+          {
+            "host": "nm.people.com.cn",
+            "type": "SSLError"
           }
         ],
         "queries": [
@@ -130,8 +120,8 @@
         ]
       }
     ],
-    "sourceUsed": 6,
+    "sourceUsed": 3,
     "publishedVerifiedCount": 5,
-    "completedAt": "2026-11-29T00:49:20+08:00"
+    "completedAt": "2026-11-29T15:15:09+08:00"
   }
 }
