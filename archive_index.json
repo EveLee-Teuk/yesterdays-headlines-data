@@ -14,14 +14,14 @@
   "updatedAt": "2026-11-30",
   "lastRun": {
     "date": "2026-11-30",
-    "completedAt": "2026-11-30T00:54:38+08:00",
-    "sourceCount": 4,
-    "addedCount": 1,
+    "completedAt": "2026-11-30T16:04:35+08:00",
+    "sourceCount": 6,
+    "addedCount": 0,
     "status": "ready"
   },
   "lastAttempt": {
     "date": "2026-11-30",
     "outcome": "ready",
-    "completedAt": "2026-11-30T00:54:38+08:00"
+    "completedAt": "2026-11-30T16:04:35+08:00"
   }
 }
