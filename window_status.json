@@ -1,87 +1,130 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "failedDates": [],
   "coveragePolicyVersion": 2,
   "restoredDates": [
-    "2026-11-24",
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
   ],
   "todayMinimumMet": true,
   "preparedReadyDates": [
-    "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "preparedMissingDates": [],
   "attemptedDates": [
-    "2026-11-30"
+    "2026-12-01"
   ],
   "historicalRetries": {},
   "todayAttempt": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "outcome": "ready",
-    "generatedCount": 0,
+    "generatedCount": 3,
     "validationRejected": 0,
     "repairCount": 0,
     "repairGeneratedCount": 0,
-    "validatedCount": 0,
-    "reviewedCount": 0,
-    "approvedCount": 0,
-    "candidateResults": [],
-    "reviewResults": [],
+    "validatedCount": 3,
+    "reviewedCount": 3,
+    "approvedCount": 3,
+    "candidateResults": [
+      {
+        "layer": 0,
+        "stage": "generated",
+        "index": 0,
+        "date": "2020-12-01",
+        "title": "嫦娥五号落月后鲍硕调度指挥表取采样",
+        "sourceId": "s3",
+        "result": "validated"
+      },
+      {
+        "layer": 0,
+        "stage": "generated",
+        "index": 1,
+        "date": "1948-12-01",
+        "title": "中国人民银行成立",
+        "sourceId": "s4",
+        "result": "validated"
+      },
+      {
+        "layer": 0,
+        "stage": "generated",
+        "index": 2,
+        "date": "1939-12-01",
+        "title": "中共中央发出《大量吸收知识分子的决定》",
+        "sourceId": "s4",
+        "result": "validated"
+      }
+    ],
+    "reviewResults": [
+      {
+        "layer": 0,
+        "date": "1939-12-01",
+        "title": "中共中央发出《大量吸收知识分子的决定》",
+        "approved": true
+      },
+      {
+        "layer": 0,
+        "date": "1948-12-01",
+        "title": "中国人民银行成立",
+        "approved": true
+      },
+      {
+        "layer": 0,
+        "date": "2020-12-01",
+        "title": "嫦娥五号落月后鲍硕调度指挥表取采样",
+        "approved": true
+      }
+    ],
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 6,
-        "generated": 0,
-        "validated": 0,
-        "approved": 0
+        "sourceUsed": 5,
+        "generated": 3,
+        "validated": 3,
+        "approved": 3
       }
     ],
-    "modelCalls": 1,
+    "modelCalls": 2,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-11-30T16:04:07+08:00",
-    "existingVerifiedCount": 3,
+    "attemptedAt": "2026-12-01T05:19:45+08:00",
+    "existingVerifiedCount": 2,
     "searchAttempted": 6,
     "searchSucceeded": 5,
-    "searchResults": 35,
+    "searchResults": 32,
     "sourceAttempted": 16,
-    "sourceReadable": 7,
+    "sourceReadable": 5,
     "supplementalSearches": 0,
     "sources": [
       {
         "id": "s1",
-        "url": "https://www.news.cn/tech/2022-11/30/c_1129174364.htm"
+        "url": "https://nao.cas.cn/ndw/dsj/202203/t20220330_6409779.html"
       },
       {
         "id": "s2",
-        "url": "https://paper.people.com.cn/rmrb/pc/content/202501/02/content_30049427.html"
+        "url": "https://www.news.cn/tech/20260601/bf1f7ddbd138428f9b700931b4e70d7e/c.html"
       },
       {
         "id": "s3",
-        "url": "https://www.news.cn/20241130/c4701d0829a14411b515323ad55904c6/c.html"
+        "url": "https://www.news.cn/politics/2023-01/29/c_1129320858.htm"
       },
       {
         "id": "s4",
-        "url": "https://www.news.cn/20241130/d6700c67e7b648f5975ba717f2854de1/c.html"
+        "url": "https://cpc.people.com.cn/GB/64162/64165/74856/74857/index.html"
       },
       {
         "id": "s5",
-        "url": "https://www.news.cn/tech/20260226/97d96bbc25f2479aa7bdfa5f0b16474f/c.html"
-      },
-      {
-        "id": "s6",
-        "url": "https://www.mot.gov.cn/xinwen/xinwenfabuhui/202611/t20261127_4228601.html"
+        "url": "https://cpc.people.com.cn/GB/64162/64165/74856/74857/"
       }
     ],
     "layers": [
@@ -89,18 +132,14 @@
         "name": "themes",
         "searchAttempted": 6,
         "searchSucceeded": 5,
-        "searchResults": 35,
+        "searchResults": 32,
         "sourceAttempted": 16,
-        "sourceReadable": 7,
-        "sourceUsed": 6,
+        "sourceReadable": 5,
+        "sourceUsed": 5,
         "searchErrors": [
           "DDGSException"
         ],
         "sourceErrors": [
-          {
-            "host": "www.cnsa.gov.cn",
-            "type": "ConnectTimeout"
-          },
           {
             "host": "tj.news.cn",
             "type": "ReadTimeout"
@@ -110,22 +149,34 @@
             "type": "ReadTimeout"
           },
           {
-            "host": "va.hubei.gov.cn",
-            "type": "HTTPError"
+            "host": "hb.news.cn",
+            "type": "ReadTimeout"
+          },
+          {
+            "host": "ent.people.com.cn",
+            "type": "SSLError"
+          },
+          {
+            "host": "dangshi.people.com.cn",
+            "type": "SSLError"
+          },
+          {
+            "host": "dangshi.people.com.cn",
+            "type": "SSLError"
           }
         ],
         "queries": [
-          "\"11月30日\" 中国 科技 突破 成功 site:news.cn",
-          "\"11月30日\" 中国 公共工程 建成 通车 site:gov.cn",
-          "\"11月30日\" 中国 文化 体育 首次 site:people.com.cn",
-          "\"11月30日\" 中国 医疗 民生 开通 site:chinanews.com",
-          "\"11月30日\" 中国 教育 学校 成立 site:gmw.cn",
-          "\"11月30日\" 中国 历史上的今天 site:cctv.com"
+          "\"12月1日\" 中国 科技 突破 成功 site:news.cn",
+          "\"12月1日\" 中国 公共工程 建成 通车 site:gov.cn",
+          "\"12月1日\" 中国 文化 体育 首次 site:people.com.cn",
+          "\"12月1日\" 中国 医疗 民生 开通 site:chinanews.com",
+          "\"12月1日\" 中国 教育 学校 成立 site:gmw.cn",
+          "\"12月1日\" 中国 历史上的今天 site:cctv.com"
         ]
       }
     ],
-    "sourceUsed": 6,
-    "publishedVerifiedCount": 3,
-    "completedAt": "2026-11-30T16:04:35+08:00"
+    "sourceUsed": 5,
+    "publishedVerifiedCount": 5,
+    "completedAt": "2026-12-01T05:20:14+08:00"
   }
 }
