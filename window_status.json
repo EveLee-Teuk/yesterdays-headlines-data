@@ -29,81 +29,34 @@
   "todayAttempt": {
     "date": "2026-12-01",
     "outcome": "ready",
-    "generatedCount": 3,
+    "generatedCount": 0,
     "validationRejected": 0,
     "repairCount": 0,
     "repairGeneratedCount": 0,
-    "validatedCount": 3,
-    "reviewedCount": 3,
-    "approvedCount": 3,
-    "candidateResults": [
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 0,
-        "date": "2020-12-01",
-        "title": "嫦娥五号落月后鲍硕调度指挥表取采样",
-        "sourceId": "s3",
-        "result": "validated"
-      },
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 1,
-        "date": "1948-12-01",
-        "title": "中国人民银行成立",
-        "sourceId": "s4",
-        "result": "validated"
-      },
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 2,
-        "date": "1939-12-01",
-        "title": "中共中央发出《大量吸收知识分子的决定》",
-        "sourceId": "s4",
-        "result": "validated"
-      }
-    ],
-    "reviewResults": [
-      {
-        "layer": 0,
-        "date": "1939-12-01",
-        "title": "中共中央发出《大量吸收知识分子的决定》",
-        "approved": true
-      },
-      {
-        "layer": 0,
-        "date": "1948-12-01",
-        "title": "中国人民银行成立",
-        "approved": true
-      },
-      {
-        "layer": 0,
-        "date": "2020-12-01",
-        "title": "嫦娥五号落月后鲍硕调度指挥表取采样",
-        "approved": true
-      }
-    ],
+    "validatedCount": 0,
+    "reviewedCount": 0,
+    "approvedCount": 0,
+    "candidateResults": [],
+    "reviewResults": [],
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 5,
-        "generated": 3,
-        "validated": 3,
-        "approved": 3
+        "sourceUsed": 3,
+        "generated": 0,
+        "validated": 0,
+        "approved": 0
       }
     ],
-    "modelCalls": 2,
+    "modelCalls": 1,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-01T05:19:45+08:00",
-    "existingVerifiedCount": 2,
+    "attemptedAt": "2026-12-01T23:57:11+08:00",
+    "existingVerifiedCount": 5,
     "searchAttempted": 6,
-    "searchSucceeded": 5,
+    "searchSucceeded": 4,
     "searchResults": 32,
-    "sourceAttempted": 16,
-    "sourceReadable": 5,
+    "sourceAttempted": 4,
+    "sourceReadable": 3,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -112,59 +65,27 @@
       },
       {
         "id": "s2",
-        "url": "https://www.news.cn/tech/20260601/bf1f7ddbd138428f9b700931b4e70d7e/c.html"
+        "url": "https://cpc.people.com.cn/GB/64162/64165/74856/74857/index.html"
       },
       {
         "id": "s3",
         "url": "https://www.news.cn/politics/2023-01/29/c_1129320858.htm"
-      },
-      {
-        "id": "s4",
-        "url": "https://cpc.people.com.cn/GB/64162/64165/74856/74857/index.html"
-      },
-      {
-        "id": "s5",
-        "url": "https://cpc.people.com.cn/GB/64162/64165/74856/74857/"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 5,
+        "searchSucceeded": 4,
         "searchResults": 32,
-        "sourceAttempted": 16,
-        "sourceReadable": 5,
-        "sourceUsed": 5,
+        "sourceAttempted": 4,
+        "sourceReadable": 3,
+        "sourceUsed": 3,
         "searchErrors": [
+          "DDGSException",
           "DDGSException"
         ],
-        "sourceErrors": [
-          {
-            "host": "tj.news.cn",
-            "type": "ReadTimeout"
-          },
-          {
-            "host": "hq.news.cn",
-            "type": "ReadTimeout"
-          },
-          {
-            "host": "hb.news.cn",
-            "type": "ReadTimeout"
-          },
-          {
-            "host": "ent.people.com.cn",
-            "type": "SSLError"
-          },
-          {
-            "host": "dangshi.people.com.cn",
-            "type": "SSLError"
-          },
-          {
-            "host": "dangshi.people.com.cn",
-            "type": "SSLError"
-          }
-        ],
+        "sourceErrors": [],
         "queries": [
           "\"12月1日\" 中国 科技 突破 成功 site:news.cn",
           "\"12月1日\" 中国 公共工程 建成 通车 site:gov.cn",
@@ -175,8 +96,8 @@
         ]
       }
     ],
-    "sourceUsed": 5,
+    "sourceUsed": 3,
     "publishedVerifiedCount": 5,
-    "completedAt": "2026-12-01T05:20:14+08:00"
+    "completedAt": "2026-12-01T23:57:16+08:00"
   }
 }
