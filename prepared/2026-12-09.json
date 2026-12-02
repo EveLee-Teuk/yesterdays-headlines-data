@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "status": "ready",
+  "events": [
+    {
+      "date": "1996-12-09",
+      "title": "全国卫生工作会议召开",
+      "category": "民生",
+      "location": "北京",
+      "summary": "1996年12月9日至12日，全国卫生工作会议召开，总结新中国成立以来特别是改革开放以来卫生工作的成绩和经验，明确了新时期卫生工作的奋斗目标和工作方针。",
+      "id": "history-d79bebba19c72c7a",
+      "sources": [
+        {
+          "name": "cpc.people.com.cn",
+          "url": "https://cpc.people.com.cn/GB/64162/64165/74856/74960/index.html",
+          "date": "1996-12-09",
+          "evidence": "1996年12月9日至12日　全国卫生工作会议召开，总结新中国成立以来特别是改革开放以来卫生工作的成绩和经验，明确了新时期卫生工作的奋斗目标和工作方针。"
+        }
+      ],
+      "reviewedAt": "2026-12-02",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2023-12-09",
+      "title": "国家文物局宣布中华文明探源工程最新成果",
+      "category": "社会",
+      "location": "北京",
+      "summary": "2023年12月9日，国家文物局举行新闻发布会，介绍中华文明探源工程第五阶段最新成果。研究将距今5800年至3500年划分为古国时代和王朝时代，古国时代再分三阶段。牛河梁、焦家、良渚、陶寺、石峁、二里头、三星堆等遗址均有新发现。",
+      "id": "history-d1d17a8f5e2fab60",
+      "sources": [
+        {
+          "name": "中国政府网",
+          "url": "https://www.gov.cn/lianbo/bumen/202312/content_6919345.htm",
+          "date": "2023-12-09",
+          "evidence": "2023-12-09 20:15 来源： 国家文物局网站 字号： 默认 大 超大 | 打印 | 12月9日，国家文物局举行新闻发布会，介绍中华文明探源工程最新成果并回答记者提问。"
+        }
+      ],
+      "reviewedAt": "2026-12-02",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2024-12-09",
+      "title": "中宣部授予单杏花“时代楷模”称号",
+      "category": "科技",
+      "location": "北京",
+      "summary": "2024年12月9日，中共中央宣传部授予单杏花同志“时代楷模”称号，褒扬她是“科技创新赋能交通强国建设的铁路先锋”。作为12306系统核心人物，她推动移动支付、在线选座、互联网订餐、候补购票、空铁联运等服务相继落地。",
+      "id": "history-14ebb81cb651bb40",
+      "sources": [
+        {
+          "name": "www.mot.gov.cn",
+          "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202512/t20251226_4184210.html",
+          "date": "2024-12-09",
+          "evidence": "2024年12月9日，中共中央宣传部授予单杏花同志“时代楷模”称号，褒扬她是“科技创新赋能交通强国建设的铁路先锋”。"
+        }
+      ],
+      "reviewedAt": "2026-12-02",
+      "verification": "source-matched"
+    }
+  ]
+}
