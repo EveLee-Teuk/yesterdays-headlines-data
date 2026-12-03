@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-04",
   "events": [
     {
       "date": "1893-11-29",
@@ -162,6 +162,24 @@
         }
       ],
       "reviewedAt": "2026-12-01",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1939-12-04",
+      "title": "八路军晋察冀军区在山西五台伏击日军取得胜利",
+      "category": "社会",
+      "location": "山西五台",
+      "summary": "1939年12月4日，八路军晋察冀军区在山西省五台县东南的高洪口和河口地区伏击日军，取得了战斗胜利。",
+      "id": "history-6163304dc3a807d2",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2025-12/04/content_38458253.htm",
+          "date": "1939-12-04",
+          "evidence": "1939年12月4日 八路军晋察冀军区在山西省五台县东南的高洪口和河口地区伏击日军，取得了战斗胜利。"
+        }
+      ],
+      "reviewedAt": "2026-12-04",
       "verification": "source-matched"
     },
     {
@@ -468,6 +486,24 @@
         }
       ],
       "reviewedAt": "2026-10-06",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1953-12-11",
+      "title": "政务院发布改进和发展高等师范教育的指示",
+      "category": "社会",
+      "location": "北京",
+      "summary": "1953年12月11日，政务院发布《关于改进和发展高等师范教育的指示》。以此为基础，我国建立起师范学校、师范专科学校、师范学院或师范大学三级师范教育体系，师范教育基本架构得以形成，为后续教师教育改革和创新发展奠定基础。",
+      "id": "history-d24c9aff91238465",
+      "sources": [
+        {
+          "name": "edu.gmw.cn",
+          "url": "https://edu.gmw.cn/2024-10/24/content_37633721.htm",
+          "date": "1953-12-11",
+          "evidence": "1953年12月11日，政务院发布《关于改进和发展高等师范教育的指示》。基于此，我国建立起了师范学校、师范专科学校、师范学院或师范大学三级师范教育体系，师范教育基本架构得以形成。"
+        }
+      ],
+      "reviewedAt": "2026-12-04",
       "verification": "source-matched"
     },
     {
@@ -921,6 +957,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "1977-12-11",
+      "title": "邓小平就中央音乐学院扩大招生作出批示",
+      "category": "社会",
+      "location": "北京",
+      "summary": "1977年12月11日，邓小平接到中央音乐学院杨峻等6位教师联名信，信中反映学院恢复高考后首次招生报名达1.7万多人、远超原定105名计划，建议增加名额扩大招生。邓小平当即阅读并亲笔批示“建议予以支持”，学院随后将招生名额扩大，实际录取新生213名。",
+      "id": "history-25c2592f77bb7b65",
+      "sources": [
+        {
+          "name": "光明网",
+          "url": "https://www.gmw.cn/01wzb/2008-01/17/content_724089.htm",
+          "date": "1977-12-11",
+          "evidence": "1977年12月11日，邓小平同志接到一封信，是中央音乐学院杨峻等6位教师联名写给他的，反映学院招生报名盛况，建议增加名额扩大招生，邓当即阅读并亲笔批示“建议予以支持”。"
+        }
+      ],
+      "reviewedAt": "2026-12-04",
+      "verification": "source-matched"
+    },
+    {
       "date": "1980-09-29",
       "title": "中央为“胡风反革命集团”一案平反",
       "category": "社会",
@@ -1008,6 +1062,24 @@
         }
       ],
       "reviewedAt": "2026-11-16",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1982-12-04",
+      "title": "五届全国人大五次会议通过并公布施行现行宪法",
+      "category": "社会",
+      "location": "北京",
+      "summary": "1982年12月4日，五届全国人大五次会议通过并公布施行经全面修改后的《中华人民共和国宪法》，即现行宪法。该宪法加强人民代表大会制度，扩大全国人大常委会职权，恢复设立国家主席，设立中央军事委员会，改变农村人民公社“政社合一”体制、设立乡政权，并明确人民政协的性质和作用。",
+      "id": "history-03e296f33832552b",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/04/content_35358349.htm",
+          "date": "1982-12-04",
+          "evidence": "1982年 12月4日 五届全国人大五次会议通过并公布施行经全面修改后的《中华人民共和国宪法》（即现行宪法）。"
+        }
+      ],
+      "reviewedAt": "2026-12-04",
       "verification": "source-matched"
     },
     {
@@ -3033,6 +3105,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2021-12-10",
+      "title": "长征系列运载火箭第400次发射成功",
+      "category": "科技",
+      "location": "酒泉卫星发射中心",
+      "summary": "2021年12月10日8时11分，我国在酒泉卫星发射中心用长征四号乙运载火箭成功发射实践六号05组卫星，卫星顺利进入预定轨道，发射任务圆满成功。这是长征系列运载火箭的第400次发射，成为中国航天发展历程中的又一里程碑。",
+      "id": "history-22724d353b2ce99d",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/tech/2021-12/10/c_1128150593.htm",
+          "date": "2021-12-10",
+          "evidence": "2021年12月10日，长征四号乙运载火箭成功发射，这是长征系列运载火箭的第400次发射。"
+        }
+      ],
+      "reviewedAt": "2026-12-04",
+      "verification": "source-matched"
+    },
+    {
       "date": "2022-10-03",
       "title": "“海基一号”深水导管架平台建成投用",
       "category": "科技",
@@ -3354,6 +3444,24 @@
         }
       ],
       "reviewedAt": "2026-12-02",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2023-12-10",
+      "title": "北京教育学研究会成立",
+      "category": "社会",
+      "location": "北京",
+      "summary": "2023年12月10日，北京教育学研究会成立大会暨“教育强国背景下的基础教育生态重构”学术研讨会在北京举行。会上选举产生研究会理事，与会嘉宾共同为研究会揭牌，来自全国各高校的师生代表120余人参会。",
+      "id": "history-71c2585c29cffa21",
+      "sources": [
+        {
+          "name": "jyj.gmw.cn",
+          "url": "https://jyj.gmw.cn/2023-12/12/content_37022767.htm",
+          "date": "2023-12-10",
+          "evidence": "2023年12月10日，北京教育学研究会（以下简称研究会）成立大会暨“教育强国背景下的基础教育生态重构”学术研讨会在北京举行。"
+        }
+      ],
+      "reviewedAt": "2026-12-04",
       "verification": "source-matched"
     },
     {
@@ -3733,12 +3841,30 @@
       ],
       "reviewedAt": "2026-11-29",
       "verification": "source-matched"
+    },
+    {
+      "date": "2025-12-11",
+      "title": "“九天”无人机在陕西蒲城完成首飞",
+      "category": "科技",
+      "location": "陕西蒲城",
+      "summary": "记者从中国航空工业集团有限公司获悉，“九天”无人机在陕西蒲城圆满完成首飞任务。该机型为我国自主创新的大型通用无人机平台，采用“通用平台+模块化任务载荷”设计，具备大载重、高升限、宽速域、短起降等优势，可适配偏远山区物资运输、应急救援、地理测绘等民用场景。",
+      "id": "history-ae0dae5f48ffaf86",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/tech/20251211/1f361968dd2643c292f2812fbc66dce5/c.html",
+          "date": "2025-12-11",
+          "evidence": "2025-12-11 09:51:27 来源：新华网 新华社北京12月11日电（记者宋晨）记者12月11日从中国航空工业集团有限公司获悉，“九天”无人机在陕西蒲城圆满完成首飞任务。"
+        }
+      ],
+      "reviewedAt": "2026-12-04",
+      "verification": "source-matched"
     }
   ],
   "lastRun": {
-    "date": "2026-12-02",
-    "completedAt": "2026-12-02T21:50:14+08:00",
-    "sourceCount": 3,
+    "date": "2026-12-04",
+    "completedAt": "2026-12-04T02:05:57+08:00",
+    "sourceCount": 6,
     "addedCount": 2,
     "status": "ready"
   }

@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "failedDates": [],
   "coveragePolicyVersion": 2,
   "restoredDates": [
-    "2026-11-26",
-    "2026-11-27",
     "2026-11-28",
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
   ],
   "todayMinimumMet": true,
   "preparedReadyDates": [
-    "2026-12-03",
-    "2026-12-04",
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
   ],
   "preparedMissingDates": [],
   "attemptedDates": [
-    "2026-12-02"
+    "2026-12-04"
   ],
   "historicalRetries": {},
   "todayAttempt": {
-    "date": "2026-12-02",
+    "date": "2026-12-04",
     "outcome": "ready",
     "generatedCount": 2,
     "validationRejected": 0,
@@ -41,39 +41,39 @@
         "layer": 0,
         "stage": "generated",
         "index": 0,
-        "date": "1963-12-02",
-        "title": "中共中央和国务院原则批准1963—1972年科学技术发展规划",
-        "sourceId": "s3",
+        "date": "1982-12-04",
+        "title": "五届全国人大五次会议通过并公布施行现行宪法",
+        "sourceId": "s4",
         "result": "validated"
       },
       {
         "layer": 0,
         "stage": "generated",
         "index": 1,
-        "date": "2011-12-02",
-        "title": "国家统计局公布2011年全国粮食总产量再创历史纪录",
-        "sourceId": "s3",
+        "date": "1939-12-04",
+        "title": "八路军晋察冀军区在山西五台伏击日军取得胜利",
+        "sourceId": "s5",
         "result": "validated"
       }
     ],
     "reviewResults": [
       {
         "layer": 0,
-        "date": "1963-12-02",
-        "title": "中共中央和国务院原则批准1963—1972年科学技术发展规划",
+        "date": "1939-12-04",
+        "title": "八路军晋察冀军区在山西五台伏击日军取得胜利",
         "approved": true
       },
       {
         "layer": 0,
-        "date": "2011-12-02",
-        "title": "国家统计局公布2011年全国粮食总产量再创历史纪录",
+        "date": "1982-12-04",
+        "title": "五届全国人大五次会议通过并公布施行现行宪法",
         "approved": true
       }
     ],
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 3,
+        "sourceUsed": 6,
         "generated": 2,
         "validated": 2,
         "approved": 2
@@ -82,70 +82,80 @@
     "modelCalls": 2,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-02T21:50:01+08:00",
-    "existingVerifiedCount": 2,
+    "attemptedAt": "2026-12-04T02:05:30+08:00",
+    "existingVerifiedCount": 1,
     "searchAttempted": 6,
-    "searchSucceeded": 1,
-    "searchResults": 7,
-    "sourceAttempted": 11,
-    "sourceReadable": 3,
+    "searchSucceeded": 3,
+    "searchResults": 21,
+    "sourceAttempted": 16,
+    "sourceReadable": 7,
     "supplementalSearches": 0,
     "sources": [
       {
         "id": "s1",
-        "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c6770256/content.html"
+        "url": "https://www.news.cn/politics/2022-12/05/c_1129183368.htm"
       },
       {
         "id": "s2",
-        "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c6841826/content.html"
+        "url": "https://www.news.cn/liangzi/20261023/43aeac525b634ba88ac7a7b81a1d174f/c.html"
       },
       {
         "id": "s3",
-        "url": "https://cpc.people.com.cn/GB/64162/64165/74856/74952/index.html"
+        "url": "https://www.news.cn/tech/20251204/8cdd28f7fecc463fa546748031b5eaaa/c.html"
+      },
+      {
+        "id": "s4",
+        "url": "https://politics.gmw.cn/2021-12/04/content_35358349.htm"
+      },
+      {
+        "id": "s5",
+        "url": "https://politics.gmw.cn/2025-12/04/content_38458253.htm"
+      },
+      {
+        "id": "s6",
+        "url": "https://epaper.gmw.cn/zhdsb/html/2024-09/25/nw.D110000zhdsb_20240925_1-15.htm"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 1,
-        "searchResults": 7,
-        "sourceAttempted": 11,
-        "sourceReadable": 3,
-        "sourceUsed": 3,
+        "searchSucceeded": 3,
+        "searchResults": 21,
+        "sourceAttempted": 16,
+        "sourceReadable": 7,
+        "sourceUsed": 6,
         "searchErrors": [
-          "DDGSException",
-          "DDGSException",
           "DDGSException",
           "DDGSException",
           "DDGSException"
         ],
         "sourceErrors": [
           {
-            "host": "gd.people.com.cn",
+            "host": "www.js.news.cn",
             "type": "SSLError"
           },
           {
-            "host": "ent.people.com.cn",
-            "type": "SSLError"
+            "host": "hb.news.cn",
+            "type": "ReadTimeout"
           },
           {
-            "host": "dangshi.people.com.cn",
-            "type": "SSLError"
+            "host": "hb.news.cn",
+            "type": "ReadTimeout"
           }
         ],
         "queries": [
-          "\"12月2日\" 中国 科技 突破 成功 site:news.cn",
-          "\"12月2日\" 中国 公共工程 建成 通车 site:gov.cn",
-          "\"12月2日\" 中国 文化 体育 首次 site:people.com.cn",
-          "\"12月2日\" 中国 医疗 民生 开通 site:chinanews.com",
-          "\"12月2日\" 中国 教育 学校 成立 site:gmw.cn",
-          "\"12月2日\" 中国 历史上的今天 site:cctv.com"
+          "\"12月4日\" 中国 科技 突破 成功 site:news.cn",
+          "\"12月4日\" 中国 公共工程 建成 通车 site:gov.cn",
+          "\"12月4日\" 中国 文化 体育 首次 site:people.com.cn",
+          "\"12月4日\" 中国 医疗 民生 开通 site:chinanews.com",
+          "\"12月4日\" 中国 教育 学校 成立 site:gmw.cn",
+          "\"12月4日\" 中国 历史上的今天 site:cctv.com"
         ]
       }
     ],
-    "sourceUsed": 3,
-    "publishedVerifiedCount": 4,
-    "completedAt": "2026-12-02T21:50:14+08:00"
+    "sourceUsed": 6,
+    "publishedVerifiedCount": 3,
+    "completedAt": "2026-12-04T02:05:57+08:00"
   }
 }
