@@ -29,121 +29,77 @@
   "todayAttempt": {
     "date": "2026-12-04",
     "outcome": "ready",
-    "generatedCount": 2,
+    "generatedCount": 0,
     "validationRejected": 0,
     "repairCount": 0,
     "repairGeneratedCount": 0,
-    "validatedCount": 2,
-    "reviewedCount": 2,
-    "approvedCount": 2,
-    "candidateResults": [
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 0,
-        "date": "1982-12-04",
-        "title": "五届全国人大五次会议通过并公布施行现行宪法",
-        "sourceId": "s4",
-        "result": "validated"
-      },
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 1,
-        "date": "1939-12-04",
-        "title": "八路军晋察冀军区在山西五台伏击日军取得胜利",
-        "sourceId": "s5",
-        "result": "validated"
-      }
-    ],
-    "reviewResults": [
-      {
-        "layer": 0,
-        "date": "1939-12-04",
-        "title": "八路军晋察冀军区在山西五台伏击日军取得胜利",
-        "approved": true
-      },
-      {
-        "layer": 0,
-        "date": "1982-12-04",
-        "title": "五届全国人大五次会议通过并公布施行现行宪法",
-        "approved": true
-      }
-    ],
+    "validatedCount": 0,
+    "reviewedCount": 0,
+    "approvedCount": 0,
+    "candidateResults": [],
+    "reviewResults": [],
     "modelLayers": [
       {
         "index": 0,
         "sourceUsed": 6,
-        "generated": 2,
-        "validated": 2,
-        "approved": 2
+        "generated": 0,
+        "validated": 0,
+        "approved": 0
       }
     ],
-    "modelCalls": 2,
+    "modelCalls": 1,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-04T02:05:30+08:00",
-    "existingVerifiedCount": 1,
+    "attemptedAt": "2026-12-04T21:25:30+08:00",
+    "existingVerifiedCount": 3,
     "searchAttempted": 6,
-    "searchSucceeded": 3,
-    "searchResults": 21,
+    "searchSucceeded": 2,
+    "searchResults": 14,
     "sourceAttempted": 16,
-    "sourceReadable": 7,
+    "sourceReadable": 10,
     "supplementalSearches": 0,
     "sources": [
       {
         "id": "s1",
-        "url": "https://www.news.cn/politics/2022-12/05/c_1129183368.htm"
-      },
-      {
-        "id": "s2",
-        "url": "https://www.news.cn/liangzi/20261023/43aeac525b634ba88ac7a7b81a1d174f/c.html"
-      },
-      {
-        "id": "s3",
-        "url": "https://www.news.cn/tech/20251204/8cdd28f7fecc463fa546748031b5eaaa/c.html"
-      },
-      {
-        "id": "s4",
-        "url": "https://politics.gmw.cn/2021-12/04/content_35358349.htm"
-      },
-      {
-        "id": "s5",
         "url": "https://politics.gmw.cn/2025-12/04/content_38458253.htm"
       },
       {
+        "id": "s2",
+        "url": "https://politics.gmw.cn/2021-12/04/content_35358349.htm"
+      },
+      {
+        "id": "s3",
+        "url": "https://www.news.cn/politics/2022-12/05/c_1129183368.htm"
+      },
+      {
+        "id": "s4",
+        "url": "https://m.gmw.cn/baijia/2019-09/02/33126266.html"
+      },
+      {
+        "id": "s5",
+        "url": "https://epaper.gmw.cn/gmrb/html/2013-02/21/nw.D110000gmrb_20130221_1-13.htm"
+      },
+      {
         "id": "s6",
-        "url": "https://epaper.gmw.cn/zhdsb/html/2024-09/25/nw.D110000zhdsb_20240925_1-15.htm"
+        "url": "https://news.cctv.com/2021/12/04/ARTIfiLDvoymKiZnqPKs0tFL211204.shtml"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 3,
-        "searchResults": 21,
+        "searchSucceeded": 2,
+        "searchResults": 14,
         "sourceAttempted": 16,
-        "sourceReadable": 7,
+        "sourceReadable": 10,
         "sourceUsed": 6,
         "searchErrors": [
           "DDGSException",
           "DDGSException",
+          "DDGSException",
           "DDGSException"
         ],
-        "sourceErrors": [
-          {
-            "host": "www.js.news.cn",
-            "type": "SSLError"
-          },
-          {
-            "host": "hb.news.cn",
-            "type": "ReadTimeout"
-          },
-          {
-            "host": "hb.news.cn",
-            "type": "ReadTimeout"
-          }
-        ],
+        "sourceErrors": [],
         "queries": [
           "\"12月4日\" 中国 科技 突破 成功 site:news.cn",
           "\"12月4日\" 中国 公共工程 建成 通车 site:gov.cn",
@@ -156,6 +112,6 @@
     ],
     "sourceUsed": 6,
     "publishedVerifiedCount": 3,
-    "completedAt": "2026-12-04T02:05:57+08:00"
+    "completedAt": "2026-12-04T21:25:48+08:00"
   }
 }
