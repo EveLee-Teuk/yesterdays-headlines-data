@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "status": "ready",
+  "events": [
+    {
+      "date": "2007-12-12",
+      "title": "胡锦涛在庆祝首次月球探测工程圆满成功大会上讲话",
+      "category": "科技",
+      "location": "北京",
+      "summary": "2007年12月12日，胡锦涛在庆祝我国首次月球探测工程圆满成功大会上讲话，阐述工程成功提供的启示，强调必须坚持发展是第一要义、坚持自主创新建设创新型国家、实施人才强国战略培养高素质人才队伍。",
+      "id": "history-c6b9ef99fab26a72",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/12/content_35374581.htm",
+          "date": "2007-12-12",
+          "evidence": "2007年12月12日 胡锦涛在庆祝我国首次月球探测工程圆满成功大会上讲话，阐述了首次月球探测工程成功提供的启示。"
+        }
+      ],
+      "reviewedAt": "2026-12-05",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2018-12-12",
+      "title": "湖北师范大学教师教育学院成立",
+      "category": "社会",
+      "location": "湖北黄石",
+      "summary": "湖北师范大学教师教育学院于2018年12月12日成立，主要负责地方中小学教师培训、附属学校建设与管理、教师教育综合改革实验区建设、师范生技能训练和教师资格认定等工作，并建有教师教育综合实训平台等。",
+      "id": "history-2f292d337e20d2d4",
+      "sources": [
+        {
+          "name": "epaper.gmw.cn",
+          "url": "https://epaper.gmw.cn/gmrb/html/2024-11/27/nw.D110000gmrb_20241127_3-03.htm",
+          "date": "2018-12-12",
+          "evidence": "湖北师范大学教师教育学院成立于2018年12月12日，主要负责地方中小学教师培训、附属学校建设与管理、教师教育综合改革实验区建设、师范生技能训练和教师资格认定、课程与教学论教师队伍建设等工作。"
+        }
+      ],
+      "reviewedAt": "2026-12-05",
+      "verification": "source-matched"
+    }
+  ]
+}

@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "failedDates": [],
   "coveragePolicyVersion": 2,
   "restoredDates": [
-    "2026-11-28",
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
   "todayMinimumMet": true,
   "preparedReadyDates": [
-    "2026-12-05",
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ],
   "preparedMissingDates": [],
   "attemptedDates": [
-    "2026-12-04"
+    "2026-12-05"
   ],
   "historicalRetries": {},
   "todayAttempt": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "outcome": "ready",
     "generatedCount": 0,
     "validationRejected": 0,
@@ -50,68 +50,90 @@
     "modelCalls": 1,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-04T21:25:30+08:00",
-    "existingVerifiedCount": 3,
+    "attemptedAt": "2026-12-05T07:10:55+08:00",
+    "existingVerifiedCount": 1,
     "searchAttempted": 6,
-    "searchSucceeded": 2,
-    "searchResults": 14,
+    "searchSucceeded": 5,
+    "searchResults": 29,
     "sourceAttempted": 16,
-    "sourceReadable": 10,
+    "sourceReadable": 7,
     "supplementalSearches": 0,
     "sources": [
       {
         "id": "s1",
-        "url": "https://politics.gmw.cn/2025-12/04/content_38458253.htm"
+        "url": "https://ihep.cas.cn/gk/lsyg/"
       },
       {
         "id": "s2",
-        "url": "https://politics.gmw.cn/2021-12/04/content_35358349.htm"
+        "url": "https://cpc.people.com.cn/GB/64162/64165/74856/74956/index.html"
       },
       {
         "id": "s3",
-        "url": "https://www.news.cn/politics/2022-12/05/c_1129183368.htm"
+        "url": "https://www.news.cn/politics/20251205/196c4f3d856f4e59976fa5d0f3a1a24d/c.html"
       },
       {
         "id": "s4",
-        "url": "https://m.gmw.cn/baijia/2019-09/02/33126266.html"
+        "url": "https://www.news.cn/info/20251205/c168c389707448a88c9aadbf100f951c/c.html"
       },
       {
         "id": "s5",
-        "url": "https://epaper.gmw.cn/gmrb/html/2013-02/21/nw.D110000gmrb_20130221_1-13.htm"
+        "url": "https://www.news.cn/politics/leaders/20260104/be02720242604a1ca1a1883220839b98/c.html"
       },
       {
         "id": "s6",
-        "url": "https://news.cctv.com/2021/12/04/ARTIfiLDvoymKiZnqPKs0tFL211204.shtml"
+        "url": "https://www.news.cn/politics/20241026/aac14ae8344f41f48c73d9e81455b972/c.html"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 2,
-        "searchResults": 14,
+        "searchSucceeded": 5,
+        "searchResults": 29,
         "sourceAttempted": 16,
-        "sourceReadable": 10,
+        "sourceReadable": 7,
         "sourceUsed": 6,
         "searchErrors": [
-          "DDGSException",
-          "DDGSException",
-          "DDGSException",
           "DDGSException"
         ],
-        "sourceErrors": [],
+        "sourceErrors": [
+          {
+            "host": "hq.news.cn",
+            "type": "ReadTimeout"
+          },
+          {
+            "host": "www.hq.news.cn",
+            "type": "SSLError"
+          },
+          {
+            "host": "www.gxzf.gov.cn",
+            "type": "ReadTimeout"
+          },
+          {
+            "host": "jtt.gxzf.gov.cn",
+            "type": "ConnectionError"
+          },
+          {
+            "host": "www.hainan.gov.cn",
+            "type": "ConnectionError"
+          },
+          {
+            "host": "gzw.gxzf.gov.cn",
+            "type": "ConnectionError"
+          }
+        ],
         "queries": [
-          "\"12月4日\" 中国 科技 突破 成功 site:news.cn",
-          "\"12月4日\" 中国 公共工程 建成 通车 site:gov.cn",
-          "\"12月4日\" 中国 文化 体育 首次 site:people.com.cn",
-          "\"12月4日\" 中国 医疗 民生 开通 site:chinanews.com",
-          "\"12月4日\" 中国 教育 学校 成立 site:gmw.cn",
-          "\"12月4日\" 中国 历史上的今天 site:cctv.com"
+          "\"12月5日\" 中国 科技 突破 成功 site:news.cn",
+          "\"12月5日\" 中国 公共工程 建成 通车 site:gov.cn",
+          "\"12月5日\" 中国 文化 体育 首次 site:people.com.cn",
+          "\"12月5日\" 中国 医疗 民生 开通 site:chinanews.com",
+          "\"12月5日\" 中国 教育 学校 成立 site:gmw.cn",
+          "\"12月5日\" 中国 历史上的今天 site:cctv.com"
         ]
       }
     ],
     "sourceUsed": 6,
-    "publishedVerifiedCount": 3,
-    "completedAt": "2026-12-04T21:25:48+08:00"
+    "publishedVerifiedCount": 1,
+    "completedAt": "2026-12-05T07:11:21+08:00"
   }
 }
