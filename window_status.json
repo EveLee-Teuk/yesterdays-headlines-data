@@ -50,11 +50,11 @@
     "modelCalls": 1,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-05T07:10:55+08:00",
+    "attemptedAt": "2026-12-05T15:35:09+08:00",
     "existingVerifiedCount": 1,
     "searchAttempted": 6,
-    "searchSucceeded": 5,
-    "searchResults": 29,
+    "searchSucceeded": 4,
+    "searchResults": 28,
     "sourceAttempted": 16,
     "sourceReadable": 7,
     "supplementalSearches": 0,
@@ -88,12 +88,13 @@
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 5,
-        "searchResults": 29,
+        "searchSucceeded": 4,
+        "searchResults": 28,
         "sourceAttempted": 16,
         "sourceReadable": 7,
         "sourceUsed": 6,
         "searchErrors": [
+          "DDGSException",
           "DDGSException"
         ],
         "sourceErrors": [
@@ -102,23 +103,19 @@
             "type": "ReadTimeout"
           },
           {
-            "host": "www.hq.news.cn",
-            "type": "SSLError"
-          },
-          {
             "host": "www.gxzf.gov.cn",
             "type": "ReadTimeout"
           },
           {
             "host": "jtt.gxzf.gov.cn",
-            "type": "ConnectionError"
+            "type": "ReadTimeout"
           },
           {
             "host": "www.hainan.gov.cn",
             "type": "ConnectionError"
           },
           {
-            "host": "gzw.gxzf.gov.cn",
+            "host": "www.cq.gov.cn",
             "type": "ConnectionError"
           }
         ],
@@ -134,6 +131,6 @@
     ],
     "sourceUsed": 6,
     "publishedVerifiedCount": 1,
-    "completedAt": "2026-12-05T07:11:21+08:00"
+    "completedAt": "2026-12-05T15:35:45+08:00"
   }
 }
