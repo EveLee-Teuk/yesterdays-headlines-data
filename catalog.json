@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "events": [
     {
       "date": "1893-11-29",
@@ -543,6 +543,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "1955-12-07",
+      "title": "新中国航空机轮刹车专业化工厂在陕西兴平开建",
+      "category": "科技",
+      "location": "陕西兴平",
+      "summary": "1955年12月7日，新中国航空工业飞机机轮刹车系统研制的专业化工厂在陕西关中腹地兴平开建，命名为“国营航空机轮附件厂”，即今西安航空制动科技有限公司的前身。工厂按“边基建、边准备、边试制、边生产”方针建设，标志着新中国航空制动事业起步。",
+      "id": "history-64889a97d0f4ce75",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/milpro/20250930/9c5b8d5ac9dd4aa19e2426196a6eaa53/c.html",
+          "date": "1955-12-07",
+          "evidence": "1955年12月7日，新中国航空工业飞机机轮刹车系统研制的专业化工厂（现航空工业制动）在陕西关中腹地兴平开建，命名为“国营航空机轮附件厂”。"
+        }
+      ],
+      "reviewedAt": "2026-12-07",
+      "verification": "source-matched"
+    },
+    {
       "date": "1956-10-08",
       "title": "国防部第五研究院成立",
       "category": "科技",
@@ -720,6 +738,24 @@
         }
       ],
       "reviewedAt": "2026-11-10",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1962-12-14",
+      "title": "中共中央决定成立十五人专门委员会",
+      "category": "科技",
+      "location": "北京",
+      "summary": "1962年12月14日，中共中央作出《关于成立十五人专门委员会的决定》。委员会的主要任务是加强对原子能工业建设和加速核武器研制、试验工作以及核科学技术工作的领导，周恩来任主任。",
+      "id": "history-9552ba56c4502824",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/14/content_35379075.htm",
+          "date": "1962-12-14",
+          "evidence": "1962年 12月14日 中共中央作出《关于成立十五人专门委员会的决定》。委员会的主要任务是加强对原子能工业建设和加速核武器研制、试验工作以及核科学技术工作的领导。周恩来任主任。"
+        }
+      ],
+      "reviewedAt": "2026-12-07",
       "verification": "source-matched"
     },
     {
@@ -1616,6 +1652,24 @@
         }
       ],
       "reviewedAt": "2026-11-18",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1998-12-14",
+      "title": "国务院作出建立城镇职工基本医疗保险制度的决定",
+      "category": "民生",
+      "location": "全国",
+      "summary": "1998年12月14日，国务院作出《关于建立城镇职工基本医疗保险制度的决定》，就城镇职工基本医疗保险制度作出部署，推动职工医疗保障制度建设。",
+      "id": "history-87aa82bbd3b1c537",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/14/content_35379075.htm",
+          "date": "1998-12-14",
+          "evidence": "1998年 12月14日 国务院作出《关于建立城镇职工基本医疗保险制度的决定》。"
+        }
+      ],
+      "reviewedAt": "2026-12-07",
       "verification": "source-matched"
     },
     {
@@ -2529,6 +2583,24 @@
         }
       ],
       "reviewedAt": "2026-09-22"
+    },
+    {
+      "date": "2013-12-14",
+      "title": "嫦娥三号着陆月球虹湾区域",
+      "category": "科技",
+      "location": "月球虹湾",
+      "summary": "2013年12月14日，嫦娥三号着陆月球虹湾区域。15日，嫦娥三号着陆器和巡视器“玉兔”号月球车互拍成像。我国探月工程第二步战略目标圆满完成，成为世界上第三个月球软着陆和巡视探测的国家。",
+      "id": "history-b172183e611ddb78",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/14/content_35379075.htm",
+          "date": "2013-12-14",
+          "evidence": "2013年 12月14日 嫦娥三号着陆月球虹湾区域。15日，嫦娥三号着陆器和巡视器“玉兔”号月球车互拍成像。"
+        }
+      ],
+      "reviewedAt": "2026-12-07",
+      "verification": "source-matched"
     },
     {
       "date": "2014-10-15",
@@ -3934,9 +4006,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-06",
-    "completedAt": "2026-12-06T15:22:35+08:00",
-    "sourceCount": 4,
+    "date": "2026-12-07",
+    "completedAt": "2026-12-07T01:02:13+08:00",
+    "sourceCount": 5,
     "addedCount": 1,
     "status": "ready"
   }

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "status": "ready",
+  "events": [
+    {
+      "date": "1962-12-14",
+      "title": "中共中央决定成立十五人专门委员会",
+      "category": "科技",
+      "location": "北京",
+      "summary": "1962年12月14日，中共中央作出《关于成立十五人专门委员会的决定》。委员会的主要任务是加强对原子能工业建设和加速核武器研制、试验工作以及核科学技术工作的领导，周恩来任主任。",
+      "id": "history-9552ba56c4502824",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/14/content_35379075.htm",
+          "date": "1962-12-14",
+          "evidence": "1962年 12月14日 中共中央作出《关于成立十五人专门委员会的决定》。委员会的主要任务是加强对原子能工业建设和加速核武器研制、试验工作以及核科学技术工作的领导。周恩来任主任。"
+        }
+      ],
+      "reviewedAt": "2026-12-07",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1998-12-14",
+      "title": "国务院作出建立城镇职工基本医疗保险制度的决定",
+      "category": "民生",
+      "location": "全国",
+      "summary": "1998年12月14日，国务院作出《关于建立城镇职工基本医疗保险制度的决定》，就城镇职工基本医疗保险制度作出部署，推动职工医疗保障制度建设。",
+      "id": "history-87aa82bbd3b1c537",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/14/content_35379075.htm",
+          "date": "1998-12-14",
+          "evidence": "1998年 12月14日 国务院作出《关于建立城镇职工基本医疗保险制度的决定》。"
+        }
+      ],
+      "reviewedAt": "2026-12-07",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2013-12-14",
+      "title": "嫦娥三号着陆月球虹湾区域",
+      "category": "科技",
+      "location": "月球虹湾",
+      "summary": "2013年12月14日，嫦娥三号着陆月球虹湾区域。15日，嫦娥三号着陆器和巡视器“玉兔”号月球车互拍成像。我国探月工程第二步战略目标圆满完成，成为世界上第三个月球软着陆和巡视探测的国家。",
+      "id": "history-b172183e611ddb78",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/14/content_35379075.htm",
+          "date": "2013-12-14",
+          "evidence": "2013年 12月14日 嫦娥三号着陆月球虹湾区域。15日，嫦娥三号着陆器和巡视器“玉兔”号月球车互拍成像。"
+        }
+      ],
+      "reviewedAt": "2026-12-07",
+      "verification": "source-matched"
+    }
+  ]
+}

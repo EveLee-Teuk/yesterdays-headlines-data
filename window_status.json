@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "failedDates": [],
   "coveragePolicyVersion": 2,
   "restoredDates": [
-    "2026-11-30",
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ],
   "todayMinimumMet": true,
   "preparedReadyDates": [
-    "2026-12-07",
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
   ],
   "preparedMissingDates": [],
   "attemptedDates": [
-    "2026-12-06"
+    "2026-12-07"
   ],
   "historicalRetries": {},
   "todayAttempt": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "outcome": "ready",
     "generatedCount": 1,
-    "validationRejected": 1,
-    "repairCount": 1,
-    "repairGeneratedCount": 1,
+    "validationRejected": 0,
+    "repairCount": 0,
+    "repairGeneratedCount": 0,
     "validatedCount": 1,
     "reviewedCount": 1,
     "approvedCount": 1,
@@ -41,66 +41,60 @@
         "layer": 0,
         "stage": "generated",
         "index": 0,
-        "date": "1949-12-06",
-        "title": "政务院文教委员会成立办理留学生回国事务委员会",
-        "sourceId": "s4",
-        "result": "rejected",
-        "reason": "Invalid category"
-      },
-      {
-        "layer": 0,
-        "stage": "repair",
-        "index": 0,
-        "date": "1949-12-06",
-        "title": "政务院文教委员会成立办理留学生回国事务委员会",
-        "sourceId": "s4",
+        "date": "1955-12-07",
+        "title": "新中国航空机轮刹车专业化工厂在陕西兴平开建",
+        "sourceId": "s2",
         "result": "validated"
       }
     ],
     "reviewResults": [
       {
         "layer": 0,
-        "date": "1949-12-06",
-        "title": "政务院文教委员会成立办理留学生回国事务委员会",
+        "date": "1955-12-07",
+        "title": "新中国航空机轮刹车专业化工厂在陕西兴平开建",
         "approved": true
       }
     ],
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 4,
+        "sourceUsed": 5,
         "generated": 1,
         "validated": 1,
         "approved": 1
       }
     ],
-    "modelCalls": 3,
+    "modelCalls": 2,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-06T15:22:09+08:00",
-    "existingVerifiedCount": 2,
+    "attemptedAt": "2026-12-07T01:02:00+08:00",
+    "existingVerifiedCount": 1,
     "searchAttempted": 6,
     "searchSucceeded": 3,
     "searchResults": 21,
     "sourceAttempted": 16,
-    "sourceReadable": 4,
+    "sourceReadable": 5,
     "supplementalSearches": 0,
     "sources": [
       {
         "id": "s1",
-        "url": "https://www.news.cn/politics/2022-10/11/c_1129060682.htm"
+        "url": "https://www.gmw.cn/01ds/2004-08/11/content_76628.htm"
       },
       {
         "id": "s2",
-        "url": "https://www.news.cn/20260127/f68557f53b664dc1b21b484ea2b06ff9/c.html"
+        "url": "https://www.news.cn/milpro/20250930/9c5b8d5ac9dd4aa19e2426196a6eaa53/c.html"
       },
       {
         "id": "s3",
-        "url": "https://www.mot.gov.cn/"
+        "url": "https://www.news.cn/world/2023-12/07/c_1130012894.htm"
       },
       {
         "id": "s4",
-        "url": "https://cpc.people.com.cn/GB/64162/64165/74856/74957/index.html"
+        "url": "https://cpc.people.com.cn/GB/64162/64165/74856/74958/index.html"
+      },
+      {
+        "id": "s5",
+        "url": "https://cpc.people.com.cn/n/2012/1225/c64094-20008291.html"
       }
     ],
     "layers": [
@@ -110,8 +104,8 @@
         "searchSucceeded": 3,
         "searchResults": 21,
         "sourceAttempted": 16,
-        "sourceReadable": 4,
-        "sourceUsed": 4,
+        "sourceReadable": 5,
+        "sourceUsed": 5,
         "searchErrors": [
           "DDGSException",
           "DDGSException",
@@ -119,38 +113,22 @@
         ],
         "sourceErrors": [
           {
-            "host": "www.gutian.gov.cn",
-            "type": "SSLError"
-          },
-          {
-            "host": "jtt.hebei.gov.cn",
-            "type": "ConnectionError"
-          },
-          {
-            "host": "dangshi.people.com.cn",
-            "type": "SSLError"
-          },
-          {
-            "host": "opinion.people.com.cn",
-            "type": "SSLError"
-          },
-          {
-            "host": "sh.people.com.cn",
+            "host": "yjy.people.com.cn",
             "type": "SSLError"
           }
         ],
         "queries": [
-          "\"12月6日\" 中国 科技 突破 成功 site:news.cn",
-          "\"12月6日\" 中国 公共工程 建成 通车 site:gov.cn",
-          "\"12月6日\" 中国 文化 体育 首次 site:people.com.cn",
-          "\"12月6日\" 中国 医疗 民生 开通 site:chinanews.com",
-          "\"12月6日\" 中国 教育 学校 成立 site:gmw.cn",
-          "\"12月6日\" 中国 历史上的今天 site:cctv.com"
+          "\"12月7日\" 中国 科技 突破 成功 site:news.cn",
+          "\"12月7日\" 中国 公共工程 建成 通车 site:gov.cn",
+          "\"12月7日\" 中国 文化 体育 首次 site:people.com.cn",
+          "\"12月7日\" 中国 医疗 民生 开通 site:chinanews.com",
+          "\"12月7日\" 中国 教育 学校 成立 site:gmw.cn",
+          "\"12月7日\" 中国 历史上的今天 site:cctv.com"
         ]
       }
     ],
-    "sourceUsed": 4,
-    "publishedVerifiedCount": 3,
-    "completedAt": "2026-12-06T15:22:35+08:00"
+    "sourceUsed": 5,
+    "publishedVerifiedCount": 2,
+    "completedAt": "2026-12-07T01:02:13+08:00"
   }
 }
