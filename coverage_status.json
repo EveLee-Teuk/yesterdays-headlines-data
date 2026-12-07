@@ -1,18 +1,17 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-07",
-  "updatedAt": "2026-12-07T15:57:03+08:00",
+  "date": "2026-12-08",
+  "updatedAt": "2026-12-08T05:50:48+08:00",
   "upcomingDates": [
-    "2026-12-08",
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ],
   "readyDates": [
-    "2026-12-08",
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
@@ -20,9 +19,15 @@
     "2026-12-13",
     "2026-12-14"
   ],
-  "missingDates": [],
-  "attemptedDates": [],
-  "failedDates": [],
+  "missingDates": [
+    "2026-12-15"
+  ],
+  "attemptedDates": [
+    "2026-12-15"
+  ],
+  "failedDates": [
+    "2026-12-15"
+  ],
   "calendarCoveredDays": 86,
   "calendarTotalDays": 366,
   "coveredMonthDays": [
