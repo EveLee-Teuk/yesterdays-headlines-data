@@ -18,11 +18,10 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
-  ],
-  "preparedMissingDates": [
+    "2026-12-14",
     "2026-12-15"
   ],
+  "preparedMissingDates": [],
   "attemptedDates": [
     "2026-12-08"
   ],
@@ -31,9 +30,9 @@
     "date": "2026-12-08",
     "outcome": "ready",
     "generatedCount": 2,
-    "validationRejected": 3,
+    "validationRejected": 2,
     "repairCount": 1,
-    "repairGeneratedCount": 1,
+    "repairGeneratedCount": 0,
     "validatedCount": 0,
     "reviewedCount": 0,
     "approvedCount": 0,
@@ -57,23 +56,13 @@
         "sourceId": "s1",
         "result": "rejected",
         "reason": "Evidence does not contain the actual historical date"
-      },
-      {
-        "layer": 0,
-        "stage": "repair",
-        "index": 0,
-        "date": "1914-12-08",
-        "title": "湘雅医学专门学校举行开学典礼",
-        "sourceId": "s1",
-        "result": "rejected",
-        "reason": "Evidence does not contain the actual historical date"
       }
     ],
     "reviewResults": [],
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 5,
+        "sourceUsed": 4,
         "generated": 2,
         "validated": 0,
         "approved": 0
@@ -82,13 +71,13 @@
     "modelCalls": 2,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-08T05:48:07+08:00",
+    "attemptedAt": "2026-12-08T18:51:30+08:00",
     "existingVerifiedCount": 2,
     "searchAttempted": 6,
     "searchSucceeded": 5,
-    "searchResults": 38,
-    "sourceAttempted": 16,
-    "sourceReadable": 5,
+    "searchResults": 34,
+    "sourceAttempted": 12,
+    "sourceReadable": 4,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -105,11 +94,7 @@
       },
       {
         "id": "s4",
-        "url": "https://cpc.people.com.cn/GB/64162/64165/74856/74959/index.html"
-      },
-      {
-        "id": "s5",
-        "url": "https://cpc.people.com.cn/n1/2025/1208/c64094-40619789.html"
+        "url": "https://www.news.cn/fortune/2023-12/12/c_1130020812.htm"
       }
     ],
     "layers": [
@@ -117,33 +102,17 @@
         "name": "themes",
         "searchAttempted": 6,
         "searchSucceeded": 5,
-        "searchResults": 38,
-        "sourceAttempted": 16,
-        "sourceReadable": 5,
-        "sourceUsed": 5,
+        "searchResults": 34,
+        "sourceAttempted": 12,
+        "sourceReadable": 4,
+        "sourceUsed": 4,
         "searchErrors": [
           "DDGSException"
         ],
         "sourceErrors": [
           {
-            "host": "tj.news.cn",
-            "type": "ReadTimeout"
-          },
-          {
-            "host": "hq.news.cn",
-            "type": "ReadTimeout"
-          },
-          {
-            "host": "www.jingmen.gov.cn",
-            "type": "ConnectionError"
-          },
-          {
-            "host": "www.scio.gov.cn",
+            "host": "cs.house.news.cn",
             "type": "SSLError"
-          },
-          {
-            "host": "dianchi.km.gov.cn",
-            "type": "ConnectionError"
           }
         ],
         "queries": [
@@ -156,8 +125,8 @@
         ]
       }
     ],
-    "sourceUsed": 5,
+    "sourceUsed": 4,
     "publishedVerifiedCount": 2,
-    "completedAt": "2026-12-08T05:48:51+08:00"
+    "completedAt": "2026-12-08T18:51:43+08:00"
   }
 }
