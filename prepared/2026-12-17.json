@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-17",
+  "timezone": "Asia/Shanghai",
+  "status": "ready",
+  "events": [
+    {
+      "date": "1982-12-17",
+      "title": "我国首台自主设计质子直线加速器首次引出质子束流",
+      "category": "科技",
+      "location": "北京",
+      "summary": "1982年12月17日，我国第一台自主设计制造的质子直线加速器首次引出能量为10MeV的质子束流，脉冲流强达到14mA。该装置由中国科学院高能物理研究所研制，此次出束标志着我国在质子加速器自主设计与建造方面取得进展。",
+      "id": "history-bda55ae14aa2e90b",
+      "sources": [
+        {
+          "name": "ihep.cas.cn",
+          "url": "https://ihep.cas.cn/gk/lsyg/",
+          "date": "1982-12-17",
+          "evidence": "1982年12月17日，我国第一台自主设计制造的质子直线加速器首次引出能量为10MeV的质子束流，脉冲流强达到14mA。"
+        }
+      ],
+      "reviewedAt": "2026-12-10",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2020-12-17",
+      "title": "“送王船”列入联合国教科文组织人类非遗代表作名录",
+      "category": "社会",
+      "location": "福建厦门",
+      "summary": "2020年12月17日，中国与马来西亚联合申报的“送王船——有关人与海洋可持续联系的仪式及相关实践”经委员会评审通过，列入联合国教科文组织人类非物质文化遗产代表作名录。至此，我国列入该名录（册）的非遗项目达42个。",
+      "id": "history-a5d1c5d9b6e6f96c",
+      "sources": [
+        {
+          "name": "央视网",
+          "url": "https://news.cctv.com/2020/12/28/ARTI0kywgB5X3Xx5fBqCFvAM201228.shtml",
+          "date": "2020-12-17",
+          "evidence": "2020年12月17日，中国与马来西亚联合申报的“送王船——有关人与海洋可持续联系的仪式及相关实践”经委员会评审通过，列入联合国教科文组织人类非物质文化遗产代表作名录。"
+        }
+      ],
+      "reviewedAt": "2026-12-10",
+      "verification": "source-matched"
+    }
+  ]
+}

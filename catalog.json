@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "events": [
     {
       "date": "1893-11-29",
@@ -1137,6 +1137,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "1982-12-17",
+      "title": "我国首台自主设计质子直线加速器首次引出质子束流",
+      "category": "科技",
+      "location": "北京",
+      "summary": "1982年12月17日，我国第一台自主设计制造的质子直线加速器首次引出能量为10MeV的质子束流，脉冲流强达到14mA。该装置由中国科学院高能物理研究所研制，此次出束标志着我国在质子加速器自主设计与建造方面取得进展。",
+      "id": "history-bda55ae14aa2e90b",
+      "sources": [
+        {
+          "name": "ihep.cas.cn",
+          "url": "https://ihep.cas.cn/gk/lsyg/",
+          "date": "1982-12-17",
+          "evidence": "1982年12月17日，我国第一台自主设计制造的质子直线加速器首次引出能量为10MeV的质子束流，脉冲流强达到14mA。"
+        }
+      ],
+      "reviewedAt": "2026-12-10",
+      "verification": "source-matched"
+    },
+    {
       "date": "1984-09-26",
       "title": "中英关于香港问题联合声明在北京草签",
       "category": "社会",
@@ -1902,6 +1920,24 @@
         }
       ],
       "reviewedAt": "2026-11-01",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2003-12-16",
+      "title": "中科院批准北京正负电子对撞机重大改造工程初步设计及概算",
+      "category": "科技",
+      "location": "北京",
+      "summary": "2003年12月16日，中国科学院批准北京正负电子对撞机重大改造工程（BEPCII）的初步设计及概算。该工程总投资估算为人民币6.4亿元，建设期5年。此后中科院于12月30日批复工程开工报告，BEPCII完成全部立项过程。",
+      "id": "history-f95c2e273665407f",
+      "sources": [
+        {
+          "name": "ihep.cas.cn",
+          "url": "https://ihep.cas.cn/gk/lsyg/",
+          "date": "2003-12-16",
+          "evidence": "2003年12月16日，中科院批准北京正负电子对撞机重大改造工程初步设计及概算。"
+        }
+      ],
+      "reviewedAt": "2026-12-10",
       "verification": "source-matched"
     },
     {
@@ -2711,6 +2747,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2014-12-16",
+      "title": "Chinese Physics C入选2014中国最具国际影响力学术期刊",
+      "category": "科技",
+      "location": "北京",
+      "summary": "2014年12月16日，2014中国最具国际影响力学术期刊暨中国学术期刊国际、国内引证报告发布会发布“2014中国最具国际影响力学术期刊”名单，由中国物理学会、高能所和近代物理研究所主办的Chinese Physics C入选。",
+      "id": "history-f2c41d25d5af226b",
+      "sources": [
+        {
+          "name": "ihep.cas.cn",
+          "url": "https://ihep.cas.cn/gk/lsyg/",
+          "date": "2014-12-16",
+          "evidence": "2014年12月16日，2014中国最具国际影响力学术期刊暨中国学术期刊国际、国内引证报告发布会发布了“2014中国最具国际影响力学术期刊”名单，由中国物理学会、高能所和近代物理研究所主办的Chinese Physics C入选。"
+        }
+      ],
+      "reviewedAt": "2026-12-10",
+      "verification": "source-matched"
+    },
+    {
       "date": "2015-10-05",
       "title": "屠呦呦获诺贝尔生理学或医学奖",
       "category": "科技",
@@ -3212,6 +3266,24 @@
         }
       ],
       "reviewedAt": "2026-12-08",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2020-12-17",
+      "title": "“送王船”列入联合国教科文组织人类非遗代表作名录",
+      "category": "社会",
+      "location": "福建厦门",
+      "summary": "2020年12月17日，中国与马来西亚联合申报的“送王船——有关人与海洋可持续联系的仪式及相关实践”经委员会评审通过，列入联合国教科文组织人类非物质文化遗产代表作名录。至此，我国列入该名录（册）的非遗项目达42个。",
+      "id": "history-a5d1c5d9b6e6f96c",
+      "sources": [
+        {
+          "name": "央视网",
+          "url": "https://news.cctv.com/2020/12/28/ARTI0kywgB5X3Xx5fBqCFvAM201228.shtml",
+          "date": "2020-12-17",
+          "evidence": "2020年12月17日，中国与马来西亚联合申报的“送王船——有关人与海洋可持续联系的仪式及相关实践”经委员会评审通过，列入联合国教科文组织人类非物质文化遗产代表作名录。"
+        }
+      ],
+      "reviewedAt": "2026-12-10",
       "verification": "source-matched"
     },
     {
@@ -4060,9 +4132,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-09",
-    "completedAt": "2026-12-09T09:49:51+08:00",
-    "sourceCount": 3,
+    "date": "2026-12-10",
+    "completedAt": "2026-12-10T07:24:16+08:00",
+    "sourceCount": 6,
     "addedCount": 0,
     "status": "ready"
   }
