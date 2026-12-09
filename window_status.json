@@ -1,19 +1,18 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "failedDates": [],
   "coveragePolicyVersion": 2,
   "restoredDates": [
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "todayMinimumMet": true,
   "preparedReadyDates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
@@ -21,112 +20,85 @@
     "2026-12-14",
     "2026-12-15"
   ],
-  "preparedMissingDates": [],
+  "preparedMissingDates": [
+    "2026-12-16"
+  ],
   "attemptedDates": [
-    "2026-12-08"
+    "2026-12-09"
   ],
   "historicalRetries": {},
   "todayAttempt": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "outcome": "ready",
-    "generatedCount": 2,
-    "validationRejected": 2,
-    "repairCount": 1,
+    "generatedCount": 0,
+    "validationRejected": 0,
+    "repairCount": 0,
     "repairGeneratedCount": 0,
     "validatedCount": 0,
     "reviewedCount": 0,
     "approvedCount": 0,
-    "candidateResults": [
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 0,
-        "date": "1914-12-08",
-        "title": "湘雅医学专门学校举行开学典礼",
-        "sourceId": "s1",
-        "result": "rejected",
-        "reason": "Evidence does not contain the actual historical date"
-      },
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 1,
-        "date": "1987-12-08",
-        "title": "湖南医学院更名为湖南医科大学",
-        "sourceId": "s1",
-        "result": "rejected",
-        "reason": "Evidence does not contain the actual historical date"
-      }
-    ],
+    "candidateResults": [],
     "reviewResults": [],
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 4,
-        "generated": 2,
+        "sourceUsed": 3,
+        "generated": 0,
         "validated": 0,
         "approved": 0
       }
     ],
-    "modelCalls": 2,
+    "modelCalls": 1,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-08T18:51:30+08:00",
-    "existingVerifiedCount": 2,
+    "attemptedAt": "2026-12-09T09:49:43+08:00",
+    "existingVerifiedCount": 3,
     "searchAttempted": 6,
-    "searchSucceeded": 5,
-    "searchResults": 34,
-    "sourceAttempted": 12,
-    "sourceReadable": 4,
+    "searchSucceeded": 4,
+    "searchResults": 32,
+    "sourceAttempted": 5,
+    "sourceReadable": 3,
     "supplementalSearches": 0,
     "sources": [
       {
         "id": "s1",
-        "url": "https://xysm.csu.edu.cn/info/1045/6929.htm"
+        "url": "https://cpc.people.com.cn/GB/64162/64165/74856/74960/index.html"
       },
       {
         "id": "s2",
-        "url": "https://xsg.lnnu.edu.cn/info/1035/1174.htm"
+        "url": "https://www.gov.cn/lianbo/bumen/202312/content_6919345.htm"
       },
       {
         "id": "s3",
-        "url": "https://www.news.cn/20241208/675d50c5afc14458b431c2364c3ccc5b/c.html"
-      },
-      {
-        "id": "s4",
-        "url": "https://www.news.cn/fortune/2023-12/12/c_1130020812.htm"
+        "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202512/t20251226_4184210.html"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 5,
-        "searchResults": 34,
-        "sourceAttempted": 12,
-        "sourceReadable": 4,
-        "sourceUsed": 4,
+        "searchSucceeded": 4,
+        "searchResults": 32,
+        "sourceAttempted": 5,
+        "sourceReadable": 3,
+        "sourceUsed": 3,
         "searchErrors": [
+          "DDGSException",
           "DDGSException"
         ],
-        "sourceErrors": [
-          {
-            "host": "cs.house.news.cn",
-            "type": "SSLError"
-          }
-        ],
+        "sourceErrors": [],
         "queries": [
-          "\"12月8日\" 中国 科技 突破 成功 site:news.cn",
-          "\"12月8日\" 中国 公共工程 建成 通车 site:gov.cn",
-          "\"12月8日\" 中国 文化 体育 首次 site:people.com.cn",
-          "\"12月8日\" 中国 医疗 民生 开通 site:chinanews.com",
-          "\"12月8日\" 中国 教育 学校 成立 site:gmw.cn",
-          "\"12月8日\" 中国 历史上的今天 site:cctv.com"
+          "\"12月9日\" 中国 科技 突破 成功 site:news.cn",
+          "\"12月9日\" 中国 公共工程 建成 通车 site:gov.cn",
+          "\"12月9日\" 中国 文化 体育 首次 site:people.com.cn",
+          "\"12月9日\" 中国 医疗 民生 开通 site:chinanews.com",
+          "\"12月9日\" 中国 教育 学校 成立 site:gmw.cn",
+          "\"12月9日\" 中国 历史上的今天 site:cctv.com"
         ]
       }
     ],
-    "sourceUsed": 4,
-    "publishedVerifiedCount": 2,
-    "completedAt": "2026-12-08T18:51:43+08:00"
+    "sourceUsed": 3,
+    "publishedVerifiedCount": 3,
+    "completedAt": "2026-12-09T09:49:52+08:00"
   }
 }

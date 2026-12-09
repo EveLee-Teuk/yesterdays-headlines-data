@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "events": [
     {
       "date": "1893-11-29",
@@ -4060,9 +4060,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-08",
-    "completedAt": "2026-12-08T18:51:43+08:00",
-    "sourceCount": 4,
+    "date": "2026-12-09",
+    "completedAt": "2026-12-09T09:49:51+08:00",
+    "sourceCount": 3,
     "addedCount": 0,
     "status": "ready"
   }
