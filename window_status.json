@@ -41,7 +41,7 @@
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 6,
+        "sourceUsed": 3,
         "generated": 0,
         "validated": 0,
         "approved": 0
@@ -50,13 +50,13 @@
     "modelCalls": 1,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-10T07:23:49+08:00",
+    "attemptedAt": "2026-12-10T22:20:54+08:00",
     "existingVerifiedCount": 2,
     "searchAttempted": 6,
-    "searchSucceeded": 5,
-    "searchResults": 39,
-    "sourceAttempted": 16,
-    "sourceReadable": 6,
+    "searchSucceeded": 3,
+    "searchResults": 13,
+    "sourceAttempted": 4,
+    "sourceReadable": 3,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -70,42 +70,23 @@
       {
         "id": "s3",
         "url": "https://jyj.gmw.cn/2023-12/12/content_37022767.htm"
-      },
-      {
-        "id": "s4",
-        "url": "https://politics.gmw.cn/2021-12/10/content_35371460.htm"
-      },
-      {
-        "id": "s5",
-        "url": "https://epaper.gmw.cn/wzb/html/2024-01/13/nw.D110000wzb_20240113_1-07.htm"
-      },
-      {
-        "id": "s6",
-        "url": "https://epaper.gmw.cn/gmrb/html/content/202612/10/content_32542.html"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 5,
-        "searchResults": 39,
-        "sourceAttempted": 16,
-        "sourceReadable": 6,
-        "sourceUsed": 6,
+        "searchSucceeded": 3,
+        "searchResults": 13,
+        "sourceAttempted": 4,
+        "sourceReadable": 3,
+        "sourceUsed": 3,
         "searchErrors": [
+          "DDGSException",
+          "DDGSException",
           "DDGSException"
         ],
-        "sourceErrors": [
-          {
-            "host": "jkq.km.gov.cn",
-            "type": "ConnectionError"
-          },
-          {
-            "host": "www.cq.gov.cn",
-            "type": "ConnectionError"
-          }
-        ],
+        "sourceErrors": [],
         "queries": [
           "\"12月10日\" 中国 科技 突破 成功 site:news.cn",
           "\"12月10日\" 中国 公共工程 建成 通车 site:gov.cn",
@@ -116,8 +97,8 @@
         ]
       }
     ],
-    "sourceUsed": 6,
+    "sourceUsed": 3,
     "publishedVerifiedCount": 2,
-    "completedAt": "2026-12-10T07:24:16+08:00"
+    "completedAt": "2026-12-10T22:21:00+08:00"
   }
 }
