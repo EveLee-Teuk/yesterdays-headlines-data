@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "failedDates": [],
   "coveragePolicyVersion": 2,
   "restoredDates": [
-    "2026-12-05",
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ],
   "todayMinimumMet": true,
   "preparedReadyDates": [
-    "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
   ],
   "preparedMissingDates": [],
   "attemptedDates": [
-    "2026-12-11"
+    "2026-12-12"
   ],
   "historicalRetries": {},
   "todayAttempt": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "outcome": "ready",
     "generatedCount": 0,
     "validationRejected": 0,
@@ -41,7 +41,7 @@
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 6,
+        "sourceUsed": 5,
         "generated": 0,
         "validated": 0,
         "approved": 0
@@ -50,74 +50,59 @@
     "modelCalls": 1,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-11T16:02:13+08:00",
-    "existingVerifiedCount": 3,
+    "attemptedAt": "2026-12-12T09:27:15+08:00",
+    "existingVerifiedCount": 2,
     "searchAttempted": 6,
-    "searchSucceeded": 5,
-    "searchResults": 39,
-    "sourceAttempted": 16,
-    "sourceReadable": 7,
+    "searchSucceeded": 6,
+    "searchResults": 33,
+    "sourceAttempted": 13,
+    "sourceReadable": 5,
     "supplementalSearches": 0,
     "sources": [
       {
         "id": "s1",
-        "url": "https://edu.gmw.cn/2024-10/24/content_37633721.htm"
+        "url": "https://politics.gmw.cn/2021-12/12/content_35374581.htm"
       },
       {
         "id": "s2",
-        "url": "https://www.gmw.cn/01wzb/2008-01/17/content_724089.htm"
+        "url": "https://epaper.gmw.cn/gmrb/html/2024-11/27/nw.D110000gmrb_20241127_3-03.htm"
       },
       {
         "id": "s3",
-        "url": "https://www.news.cn/tech/20251211/1f361968dd2643c292f2812fbc66dce5/c.html"
+        "url": "https://www.chinanews.com/gn/2026/09-09/10693211.shtml"
       },
       {
         "id": "s4",
-        "url": "https://www.news.cn/politics/20261210/2be7742ec4ab4ba7ba48c78ea2ffc216/c.html"
+        "url": "https://tv.cctv.com/2018/12/12/VIDEQhaDz9kkrM1DYKgQkWH1181212.shtml"
       },
       {
         "id": "s5",
-        "url": "https://www.chinanews.com/fz/2026/12-11/10746867.shtml"
-      },
-      {
-        "id": "s6",
-        "url": "https://www.chinanews.com/cj/2026/12-11/10746739.shtml"
+        "url": "https://military.cctv.com/2025/12/12/ARTIGcrTjSGha0FNY83AfGnZ251212.shtml"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 5,
-        "searchResults": 39,
-        "sourceAttempted": 16,
-        "sourceReadable": 7,
-        "sourceUsed": 6,
-        "searchErrors": [
-          "DDGSException"
-        ],
-        "sourceErrors": [
-          {
-            "host": "ah.news.cn",
-            "type": "ReadTimeout"
-          },
-          {
-            "host": "bj.news.cn",
-            "type": "ReadTimeout"
-          }
-        ],
+        "searchSucceeded": 6,
+        "searchResults": 33,
+        "sourceAttempted": 13,
+        "sourceReadable": 5,
+        "sourceUsed": 5,
+        "searchErrors": [],
+        "sourceErrors": [],
         "queries": [
-          "\"12月11日\" 中国 科技 突破 成功 site:news.cn",
-          "\"12月11日\" 中国 公共工程 建成 通车 site:gov.cn",
-          "\"12月11日\" 中国 文化 体育 首次 site:people.com.cn",
-          "\"12月11日\" 中国 医疗 民生 开通 site:chinanews.com",
-          "\"12月11日\" 中国 教育 学校 成立 site:gmw.cn",
-          "\"12月11日\" 中国 历史上的今天 site:cctv.com"
+          "\"12月12日\" 中国 科技 突破 成功 site:news.cn",
+          "\"12月12日\" 中国 公共工程 建成 通车 site:gov.cn",
+          "\"12月12日\" 中国 文化 体育 首次 site:people.com.cn",
+          "\"12月12日\" 中国 医疗 民生 开通 site:chinanews.com",
+          "\"12月12日\" 中国 教育 学校 成立 site:gmw.cn",
+          "\"12月12日\" 中国 历史上的今天 site:cctv.com"
         ]
       }
     ],
-    "sourceUsed": 6,
-    "publishedVerifiedCount": 3,
-    "completedAt": "2026-12-11T16:02:43+08:00"
+    "sourceUsed": 5,
+    "publishedVerifiedCount": 2,
+    "completedAt": "2026-12-12T09:27:25+08:00"
   }
 }
