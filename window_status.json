@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "failedDates": [],
   "coveragePolicyVersion": 2,
   "restoredDates": [
-    "2026-12-06",
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ],
   "todayMinimumMet": true,
   "preparedReadyDates": [
-    "2026-12-13",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
   "preparedMissingDates": [],
   "attemptedDates": [
-    "2026-12-12"
+    "2026-12-13"
   ],
   "historicalRetries": {},
   "todayAttempt": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "outcome": "ready",
     "generatedCount": 0,
     "validationRejected": 0,
@@ -41,7 +41,7 @@
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 5,
+        "sourceUsed": 6,
         "generated": 0,
         "validated": 0,
         "approved": 0
@@ -50,59 +50,76 @@
     "modelCalls": 1,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-12T09:27:15+08:00",
-    "existingVerifiedCount": 2,
+    "attemptedAt": "2026-12-13T07:59:29+08:00",
+    "existingVerifiedCount": 1,
     "searchAttempted": 6,
-    "searchSucceeded": 6,
-    "searchResults": 33,
-    "sourceAttempted": 13,
-    "sourceReadable": 5,
+    "searchSucceeded": 3,
+    "searchResults": 22,
+    "sourceAttempted": 16,
+    "sourceReadable": 6,
     "supplementalSearches": 0,
     "sources": [
       {
         "id": "s1",
-        "url": "https://politics.gmw.cn/2021-12/12/content_35374581.htm"
+        "url": "https://www.news.cn/zt/2025gjgjr/index.html"
       },
       {
         "id": "s2",
-        "url": "https://epaper.gmw.cn/gmrb/html/2024-11/27/nw.D110000gmrb_20241127_3-03.htm"
+        "url": "https://politics.gmw.cn/2021-12/13/content_35376154.htm"
       },
       {
         "id": "s3",
-        "url": "https://www.chinanews.com/gn/2026/09-09/10693211.shtml"
+        "url": "https://politics.gmw.cn/2025-12/13/content_38474982.htm"
       },
       {
         "id": "s4",
-        "url": "https://tv.cctv.com/2018/12/12/VIDEQhaDz9kkrM1DYKgQkWH1181212.shtml"
+        "url": "https://news.gmw.cn/2025-12/13/content_38475063.htm"
       },
       {
         "id": "s5",
-        "url": "https://military.cctv.com/2025/12/12/ARTIGcrTjSGha0FNY83AfGnZ251212.shtml"
+        "url": "https://www.gmw.cn/"
+      },
+      {
+        "id": "s6",
+        "url": "https://epaper.gmw.cn/zhdsb/html/2015-09/02/nw.D110000zhdsb_20150902_1-14.htm"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 6,
-        "searchResults": 33,
-        "sourceAttempted": 13,
-        "sourceReadable": 5,
-        "sourceUsed": 5,
-        "searchErrors": [],
-        "sourceErrors": [],
+        "searchSucceeded": 3,
+        "searchResults": 22,
+        "sourceAttempted": 16,
+        "sourceReadable": 6,
+        "sourceUsed": 6,
+        "searchErrors": [
+          "DDGSException",
+          "DDGSException",
+          "DDGSException"
+        ],
+        "sourceErrors": [
+          {
+            "host": "www.gz.gov.cn",
+            "type": "ReadTimeout"
+          },
+          {
+            "host": "jtt.hebei.gov.cn",
+            "type": "ConnectionError"
+          }
+        ],
         "queries": [
-          "\"12月12日\" 中国 科技 突破 成功 site:news.cn",
-          "\"12月12日\" 中国 公共工程 建成 通车 site:gov.cn",
-          "\"12月12日\" 中国 文化 体育 首次 site:people.com.cn",
-          "\"12月12日\" 中国 医疗 民生 开通 site:chinanews.com",
-          "\"12月12日\" 中国 教育 学校 成立 site:gmw.cn",
-          "\"12月12日\" 中国 历史上的今天 site:cctv.com"
+          "\"12月13日\" 中国 科技 突破 成功 site:news.cn",
+          "\"12月13日\" 中国 公共工程 建成 通车 site:gov.cn",
+          "\"12月13日\" 中国 文化 体育 首次 site:people.com.cn",
+          "\"12月13日\" 中国 医疗 民生 开通 site:chinanews.com",
+          "\"12月13日\" 中国 教育 学校 成立 site:gmw.cn",
+          "\"12月13日\" 中国 历史上的今天 site:cctv.com"
         ]
       }
     ],
-    "sourceUsed": 5,
-    "publishedVerifiedCount": 2,
-    "completedAt": "2026-12-12T09:27:25+08:00"
+    "sourceUsed": 6,
+    "publishedVerifiedCount": 1,
+    "completedAt": "2026-12-13T07:59:47+08:00"
   }
 }
