@@ -14,7 +14,7 @@
   "updatedAt": "2026-12-13",
   "lastRun": {
     "date": "2026-12-13",
-    "completedAt": "2026-12-13T07:59:47+08:00",
+    "completedAt": "2026-12-13T21:16:28+08:00",
     "sourceCount": 6,
     "addedCount": 0,
     "status": "ready"
@@ -22,6 +22,6 @@
   "lastAttempt": {
     "date": "2026-12-13",
     "outcome": "ready",
-    "completedAt": "2026-12-13T07:59:47+08:00"
+    "completedAt": "2026-12-13T21:16:28+08:00"
   }
 }
