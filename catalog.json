@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "events": [
     {
       "date": "1893-11-29",
@@ -1531,20 +1531,22 @@
       "verification": "source-matched"
     },
     {
-      "id": "three-gorges-start",
       "date": "1994-12-14",
       "title": "三峡工程正式开工",
       "category": "民生",
       "location": "湖北宜昌",
-      "summary": "长江三峡工程正式开工。此后，工程建设经历了截流、蓄水发电、大坝主体工程竣工等阶段。\n\n开工与建成是不同的历史节点：1994年12月14日是开工日，2006年5月20日是大坝主体工程竣工日。把这些日期分清，才能读懂一项大型工程的建设过程。",
+      "summary": "1994年12月14日，三峡工程正式开工。该工程后来于2003年6月1日开始蓄水发电，2006年5月20日大坝主体工程竣工，建成后成为世界上最大的水力发电站和清洁能源生产基地，兼具防洪、发电、航运等综合效益。",
+      "id": "history-4e81a760afe83497",
       "sources": [
         {
-          "name": "国家发展改革委",
+          "name": "www.ndrc.gov.cn",
           "url": "https://www.ndrc.gov.cn/xwdt/gdzt/cl70zn/201909/t20190930_1197749_ext.html",
-          "date": "1994-12-14"
+          "date": "1994-12-14",
+          "evidence": "三峡工程 1994年12月14日正式开工；2003年6月1日开始蓄水发电；2006年5月20日大坝主体工程竣工"
         }
       ],
-      "reviewedAt": "2026-09-22"
+      "reviewedAt": "2026-12-14",
+      "verification": "source-matched"
     },
     {
       "date": "1994-12-19",
@@ -4327,12 +4329,30 @@
       ],
       "reviewedAt": "2026-12-13",
       "verification": "source-matched"
+    },
+    {
+      "date": "2025-12-21",
+      "title": "G219昭苏至温宿公路西天山隧道平导洞出口端掘进任务完成",
+      "category": "民生",
+      "location": "新疆",
+      "summary": "据新疆维吾尔自治区交通运输厅消息，2025年12月21日，G219昭苏至温宿公路西天山隧道平导洞出口端掘进任务完成。该隧道属于纵贯天山的快速公路通道组成部分，建成后将强化新疆作为向西开放桥头堡的功能支点，为亚欧黄金通道提供新的高等级承载路径。",
+      "id": "history-316165c22da6d8d4",
+      "sources": [
+        {
+          "name": "jtyst.xinjiang.gov.cn",
+          "url": "https://jtyst.xinjiang.gov.cn/xjjtysj/mtkjt/202512/decfd8962bed4b5ab7520808f01b6370.shtml",
+          "date": "2025-12-21",
+          "evidence": "2025年12月21日，G219昭苏至温宿公路西天山隧道平导洞出口端掘进任务完成。"
+        }
+      ],
+      "reviewedAt": "2026-12-14",
+      "verification": "source-matched"
     }
   ],
   "lastRun": {
-    "date": "2026-12-13",
-    "completedAt": "2026-12-13T21:16:28+08:00",
-    "sourceCount": 6,
+    "date": "2026-12-14",
+    "completedAt": "2026-12-14T14:23:12+08:00",
+    "sourceCount": 5,
     "addedCount": 0,
     "status": "ready"
   }
