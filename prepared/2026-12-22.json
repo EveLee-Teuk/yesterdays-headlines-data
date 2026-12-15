@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-22",
+  "timezone": "Asia/Shanghai",
+  "status": "ready",
+  "events": [
+    {
+      "date": "1916-12-22",
+      "title": "蔡元培出任北京大学校长",
+      "category": "社会",
+      "location": "北京",
+      "summary": "1916年12月22日，蔡元培出任北京大学校长。他推行改革旧制、扶植社团、延聘名师等举措，聘请陈独秀、胡适、李大钊等新派人物，也聘任辜鸿铭、刘师培等旧派学者，倡导“思想自由，兼容并包”，使北大成为新文化运动的重要阵地。",
+      "id": "history-3e92ef4ae804e42c",
+      "sources": [
+        {
+          "name": "news.pku.edu.cn",
+          "url": "https://news.pku.edu.cn/info/2901/830281.htm",
+          "date": "1916-12-22",
+          "evidence": "1916年12月22日，北京大学迎来了一位新校长——蔡元培。"
+        }
+      ],
+      "reviewedAt": "2026-12-15",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2023-12-22",
+      "title": "北京公布琉璃河遗址人骨DNA研究成果",
+      "category": "科技",
+      "location": "北京",
+      "summary": "“考古北京（2023）——北京市最新考古研究成果发布会”召开，琉璃河遗址人骨DNA研究成果首次公布。研究人员对城北墓葬出土的9具人骨进行DNA检测，重建家族树，初步表明古代人群中存在近亲结婚现象，为理解西周燕国古代人群社会结构提供科学依据。",
+      "id": "history-f54bcd99bd505862",
+      "sources": [
+        {
+          "name": "央视网",
+          "url": "https://news.cctv.com/2023/12/22/ARTIM23On09iWsCnFSg5lQeF231222.shtml",
+          "date": "2023-12-22",
+          "evidence": "2023年12月22日 19:57:56 北京晚报 | 2023年12月22日 19:57:56 原标题：琉璃河遗址人骨DNA检测有新发现"
+        }
+      ],
+      "reviewedAt": "2026-12-15",
+      "verification": "source-matched"
+    }
+  ]
+}
