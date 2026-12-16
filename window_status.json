@@ -1,78 +1,73 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "failedDates": [],
   "coveragePolicyVersion": 2,
   "restoredDates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "todayMinimumMet": true,
   "preparedReadyDates": [
-    "2026-12-16",
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
   "preparedMissingDates": [],
   "attemptedDates": [
-    "2026-12-15"
+    "2026-12-16"
   ],
   "historicalRetries": {},
   "todayAttempt": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "outcome": "ready",
     "generatedCount": 2,
-    "validationRejected": 2,
-    "repairCount": 1,
-    "repairGeneratedCount": 1,
-    "validatedCount": 1,
-    "reviewedCount": 1,
+    "validationRejected": 0,
+    "repairCount": 0,
+    "repairGeneratedCount": 0,
+    "validatedCount": 2,
+    "reviewedCount": 2,
     "approvedCount": 1,
     "candidateResults": [
       {
         "layer": 0,
         "stage": "generated",
         "index": 0,
-        "date": "2017-12-15",
-        "title": "国家发展改革委批复高能同步辐射光源项目建议书",
-        "sourceId": "s1",
+        "date": "2025-12-16",
+        "title": "第10000台尊界S800在合肥尊界超级工厂下线",
+        "sourceId": "s4",
         "result": "validated"
       },
       {
         "layer": 0,
         "stage": "generated",
         "index": 1,
-        "date": "2024-12-15",
-        "title": "北京3条（段）地铁新线开通试运营",
+        "date": "2025-12-16",
+        "title": "第二期“双高建设计划”暨职业教育综合改革试点推进会在广州召开",
         "sourceId": "s6",
-        "result": "rejected",
-        "reason": "Evidence does not contain the actual historical date"
-      },
-      {
-        "layer": 0,
-        "stage": "repair",
-        "index": 0,
-        "date": "2024-12-15",
-        "title": "北京3条（段）地铁新线开通试运营",
-        "sourceId": "s6",
-        "result": "rejected",
-        "reason": "Evidence does not contain the actual historical date"
+        "result": "validated"
       }
     ],
     "reviewResults": [
       {
         "layer": 0,
-        "date": "2017-12-15",
-        "title": "国家发展改革委批复高能同步辐射光源项目建议书",
+        "date": "2025-12-16",
+        "title": "第10000台尊界S800在合肥尊界超级工厂下线",
         "approved": true
+      },
+      {
+        "layer": 0,
+        "date": "2025-12-16",
+        "title": "第二期“双高建设计划”暨职业教育综合改革试点推进会在广州召开",
+        "approved": false
       }
     ],
     "modelLayers": [
@@ -80,20 +75,20 @@
         "index": 0,
         "sourceUsed": 6,
         "generated": 2,
-        "validated": 1,
+        "validated": 2,
         "approved": 1
       }
     ],
-    "modelCalls": 3,
+    "modelCalls": 2,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-15T12:59:08+08:00",
-    "existingVerifiedCount": 3,
+    "attemptedAt": "2026-12-16T11:41:09+08:00",
+    "existingVerifiedCount": 2,
     "searchAttempted": 6,
-    "searchSucceeded": 6,
-    "searchResults": 45,
-    "sourceAttempted": 16,
-    "sourceReadable": 7,
+    "searchSucceeded": 3,
+    "searchResults": 21,
+    "sourceAttempted": 15,
+    "sourceReadable": 9,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -102,61 +97,57 @@
       },
       {
         "id": "s2",
-        "url": "https://nao.cas.cn/ndw/dsj/202203/t20220330_6409779.html"
+        "url": "https://fms.news.cn/swf/2017qmtt/8_17_2017_kj/index.html"
       },
       {
         "id": "s3",
-        "url": "https://www.news.cn/politics/20250212/11f90ffc9074403ca902b12470ebb04e/c.html"
+        "url": "https://www.news.cn/local/20261015/7b544534c7424aea9f7fd7d1e5b4c6da/c.html"
       },
       {
         "id": "s4",
-        "url": "https://www.news.cn/politics/2023-12/15/c_1130030262.htm"
+        "url": "https://www.news.cn/politics/leaders/20260110/a8bc32fedb2c418eb5b0b4701295b8f8/c.html"
       },
       {
         "id": "s5",
-        "url": "https://www.news.cn/politics/2021-08/25/c_1127794863.htm"
+        "url": "https://politics.gmw.cn/2021-12/16/content_35383635.htm"
       },
       {
         "id": "s6",
-        "url": "https://www.beijing.gov.cn/ywdt/gzdt/202412/t20241215_3965616.html"
+        "url": "https://edu.gmw.cn/2026-03/30/content_38679355.htm"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 6,
-        "searchResults": 45,
-        "sourceAttempted": 16,
-        "sourceReadable": 7,
+        "searchSucceeded": 3,
+        "searchResults": 21,
+        "sourceAttempted": 15,
+        "sourceReadable": 9,
         "sourceUsed": 6,
-        "searchErrors": [],
+        "searchErrors": [
+          "DDGSException",
+          "DDGSException",
+          "DDGSException"
+        ],
         "sourceErrors": [
           {
             "host": "cs.house.news.cn",
             "type": "SSLError"
-          },
-          {
-            "host": "www.beijing.gov.cn",
-            "type": "ConnectionError"
-          },
-          {
-            "host": "jtysj.yibin.gov.cn",
-            "type": "ConnectionError"
           }
         ],
         "queries": [
-          "\"12月15日\" 中国 科技 突破 成功 site:news.cn",
-          "\"12月15日\" 中国 公共工程 建成 通车 site:gov.cn",
-          "\"12月15日\" 中国 文化 体育 首次 site:people.com.cn",
-          "\"12月15日\" 中国 医疗 民生 开通 site:chinanews.com",
-          "\"12月15日\" 中国 教育 学校 成立 site:gmw.cn",
-          "\"12月15日\" 中国 历史上的今天 site:cctv.com"
+          "\"12月16日\" 中国 科技 突破 成功 site:news.cn",
+          "\"12月16日\" 中国 公共工程 建成 通车 site:gov.cn",
+          "\"12月16日\" 中国 文化 体育 首次 site:people.com.cn",
+          "\"12月16日\" 中国 医疗 民生 开通 site:chinanews.com",
+          "\"12月16日\" 中国 教育 学校 成立 site:gmw.cn",
+          "\"12月16日\" 中国 历史上的今天 site:cctv.com"
         ]
       }
     ],
     "sourceUsed": 6,
-    "publishedVerifiedCount": 4,
-    "completedAt": "2026-12-15T12:59:45+08:00"
+    "publishedVerifiedCount": 3,
+    "completedAt": "2026-12-16T11:41:21+08:00"
   }
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "events": [
     {
       "date": "1893-11-29",
@@ -993,6 +993,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "1975-12-23",
+      "title": "周恩来、邓小平批准“七五三”工程启动",
+      "category": "科技",
+      "location": "北京",
+      "summary": "1975年12月23日，周恩来总理和邓小平副总理批准国家计委《关于加速器预制研究和建造问题的报告》，高能加速器预制研究“七五三”工程由此启动。",
+      "id": "history-fdb411f0eea2961e",
+      "sources": [
+        {
+          "name": "ihep.cas.cn",
+          "url": "https://ihep.cas.cn/gk/lsyg/",
+          "date": "1975-12-23",
+          "evidence": "1975年12月23日，周恩来总理和邓小平副总理批准国家计委的《关于加速器预制研究和建造问题的报告》，“七五三”工程启动。"
+        }
+      ],
+      "reviewedAt": "2026-12-16",
+      "verification": "source-matched"
+    },
+    {
       "date": "1976-10-06",
       "title": "中共中央政治局粉碎“四人帮”",
       "category": "社会",
@@ -1044,6 +1062,24 @@
         }
       ],
       "reviewedAt": "2026-12-04",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1978-12-23",
+      "title": "上海宝山钢铁总厂举行动工典礼",
+      "category": "民生",
+      "location": "上海",
+      "summary": "1978年12月23日，上海宝山钢铁总厂举行动工典礼。该厂一期、二期工程分别于1985年11月和1992年4月建成投产，三期工程于2001年5月通过竣工验收。",
+      "id": "history-9eb8e45995a3bad6",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/23/content_35400101.htm",
+          "date": "1978-12-23",
+          "evidence": "1978年 12月23日 上海宝山钢铁总厂举行动工典礼。到1985年11月、1992年4月，一期、二期工程建成投产。2001年5月，三期工程通过竣工验收。"
+        }
+      ],
+      "reviewedAt": "2026-12-16",
       "verification": "source-matched"
     },
     {
@@ -2303,6 +2339,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2007-12-23",
+      "title": "BEPCII直线加速器技术性能通过现场测试",
+      "category": "科技",
+      "location": "北京",
+      "summary": "2007年12月23日，中科院基础局组织专家对BEPCII直线加速器技术性能进行现场测试，结果表明其总体和各系统性能全面达到设计要求，运行稳定可靠，机器性能达到同类装置国际先进水平。",
+      "id": "history-3ca47b0a683871a9",
+      "sources": [
+        {
+          "name": "ihep.cas.cn",
+          "url": "https://ihep.cas.cn/gk/lsyg/",
+          "date": "2007-12-23",
+          "evidence": "2007年12月23日，中科院基础局组织专家对BEPCII直线加速器的技术性能进行了现场测试。测试结果表明，BEPCII直线加速器的总体和各系统的性能全面达到设计要求"
+        }
+      ],
+      "reviewedAt": "2026-12-16",
+      "verification": "source-matched"
+    },
+    {
       "id": "beijing-tianjin-rail",
       "date": "2008-08-01",
       "title": "京津城际铁路开通",
@@ -2800,6 +2854,24 @@
         }
       ],
       "reviewedAt": "2026-12-08",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2013-12-23",
+      "title": "嫦娥三号玉兔号粒子激发X射线谱仪首次加电成功",
+      "category": "科技",
+      "location": "月球",
+      "summary": "2013年12月23日，嫦娥三号玉兔号月球车的科学载荷粒子激发X射线谱仪在落月后首次加电成功，并完成月表标定打靶测试，设备工作稳定，性能指标与地面测试结果一致。",
+      "id": "history-ec9f7699b07f4fa1",
+      "sources": [
+        {
+          "name": "ihep.cas.cn",
+          "url": "https://ihep.cas.cn/gk/lsyg/",
+          "date": "2013-12-23",
+          "evidence": "2013年12月23日，嫦娥三号玉兔号月球车的科学载荷之一——粒子激发X射线谱仪在落月后首次加电成功，并完成了月表标定打靶测试。"
+        }
+      ],
+      "reviewedAt": "2026-12-16",
       "verification": "source-matched"
     },
     {
@@ -4367,6 +4439,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2025-12-16",
+      "title": "第10000台尊界S800在合肥尊界超级工厂下线",
+      "category": "科技",
+      "location": "安徽合肥",
+      "summary": "2025年12月16日，第10000台尊界S800在合肥尊界超级工厂下线。该工厂由超1800台智能机器人协同作业，采用5G全链路智能工厂模式，已接收到超过1.8万台尊界S800预订。",
+      "id": "history-4f20eb7ba48fa0a5",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/politics/leaders/20260110/a8bc32fedb2c418eb5b0b4701295b8f8/c.html",
+          "date": "2025-12-16",
+          "evidence": "2025年12月16日，第10000台尊界S800在合肥尊界超级工厂下线。"
+        }
+      ],
+      "reviewedAt": "2026-12-16",
+      "verification": "source-matched"
+    },
+    {
       "date": "2025-12-20",
       "title": "全球首台商用超临界二氧化碳发电机组并网商运",
       "category": "科技",
@@ -4401,11 +4491,29 @@
       ],
       "reviewedAt": "2026-12-14",
       "verification": "source-matched"
+    },
+    {
+      "date": "2025-12-23",
+      "title": "京雄高速二期项目主体工程建成",
+      "category": "民生",
+      "location": "河北涿州",
+      "summary": "2025年12月23日凌晨，京雄高速二期项目上跨京广高铁的两座各重1.6万吨转体桥完成转体对接，标志项目主体工程建成，为后续通车奠定基础。项目全长12.534公里，采用双向六车道标准。",
+      "id": "history-5467edec246395f9",
+      "sources": [
+        {
+          "name": "www.xiongan.gov.cn",
+          "url": "https://www.xiongan.gov.cn/20260106/8a0aedeb54454c97ae4105308f8f9024/c.html",
+          "date": "2025-12-23",
+          "evidence": "2025年12月23日0时40分，涿州市京雄高速公路支线义和庄枢纽至京港澳高速段（以下简称“京雄高速二期”）项目上跨京广高铁桥梁施工现场，两座各重达1.6万吨的转体桥，在牵引设备的精准操控下开始缓缓转动，65分钟后于京广高铁上方稳稳完成“牵手”对接。这标志着京雄高速二期项目主体工程顺利建成"
+        }
+      ],
+      "reviewedAt": "2026-12-16",
+      "verification": "source-matched"
     }
   ],
   "lastRun": {
-    "date": "2026-12-15",
-    "completedAt": "2026-12-15T12:59:45+08:00",
+    "date": "2026-12-16",
+    "completedAt": "2026-12-16T11:41:21+08:00",
     "sourceCount": 6,
     "addedCount": 1,
     "status": "ready"
