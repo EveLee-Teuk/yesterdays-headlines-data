@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "events": [
     {
       "date": "1893-11-29",
@@ -2195,6 +2195,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2005-12-24",
+      "title": "国务院发出深化农村义务教育经费保障机制改革通知",
+      "category": "民生",
+      "location": "全国",
+      "summary": "2005年12月24日，国务院发出《关于深化农村义务教育经费保障机制改革的通知》，部署深化农村义务教育经费保障机制改革。来源同时记载，2015年11月25日国务院又发出《关于进一步完善城乡义务教育经费保障机制的通知》。",
+      "id": "history-afca8f1ca842d9bb",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/24/content_35403431.htm",
+          "date": "2005-12-24",
+          "evidence": "2005年 12月24日　国务院发出《关于深化农村义务教育经费保障机制改革的通知》。"
+        }
+      ],
+      "reviewedAt": "2026-12-17",
+      "verification": "source-matched"
+    },
+    {
       "date": "2006-10-17",
       "title": "两岸农业合作论坛在博鳌举行",
       "category": "社会",
@@ -4205,6 +4223,42 @@
       "verification": "source-matched"
     },
     {
+      "date": "2024-12-17",
+      "title": "神舟十九号航天员完成9小时太空出舱活动",
+      "category": "科技",
+      "location": "中国空间站",
+      "summary": "2024年12月17日，航天员蔡旭哲与宋令东、王浩泽密切协同，完成长达9小时的太空出舱活动，刷新了单次出舱时长世界纪录。",
+      "id": "history-10804244cff7ec1f",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/tech/20250811/e4117d2484ea48c8a8f95ae628f99b39/c.html",
+          "date": "2024-12-17",
+          "evidence": "2024年12月17日，年近五旬的蔡旭哲，与“90”后航天员宋令东、王浩泽密切协同，完成了长达9小时的太空出舱活动，刷新了单次出舱时长世界纪录。"
+        }
+      ],
+      "reviewedAt": "2026-12-17",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2024-12-24",
+      "title": "南通海门区第八届新教育科学创意嘉年华活动举行",
+      "category": "社会",
+      "location": "江苏南通",
+      "summary": "2024年12月24日，江苏省南通市海门区第八届新教育科学创意嘉年华活动在海门科技馆举行。该活动属于面向学生的科学教育创意活动，来源仅记载活动举行的时间与地点。",
+      "id": "history-c1b23625b1f9faba",
+      "sources": [
+        {
+          "name": "gmsn.gmw.cn",
+          "url": "https://gmsn.gmw.cn/node_152314.htm",
+          "date": "2024-12-24",
+          "evidence": "2024年12月24日，江苏省南通市海门区第八届新教育科学创意嘉年华活动在海门科技馆隆重举行。"
+        }
+      ],
+      "reviewedAt": "2026-12-17",
+      "verification": "source-matched"
+    },
+    {
       "date": "2025-10-23",
       "title": "第22届中国计算机大会在哈尔滨开幕",
       "category": "科技",
@@ -4512,8 +4566,8 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-16",
-    "completedAt": "2026-12-16T11:41:21+08:00",
+    "date": "2026-12-17",
+    "completedAt": "2026-12-17T02:54:03+08:00",
     "sourceCount": 6,
     "addedCount": 1,
     "status": "ready"
