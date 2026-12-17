@@ -1,146 +1,154 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "failedDates": [],
   "coveragePolicyVersion": 2,
   "restoredDates": [
-    "2026-12-11",
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "todayMinimumMet": true,
   "preparedReadyDates": [
-    "2026-12-18",
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
   ],
   "preparedMissingDates": [],
   "attemptedDates": [
-    "2026-12-17"
+    "2026-12-18"
   ],
   "historicalRetries": {},
   "todayAttempt": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "outcome": "ready",
-    "generatedCount": 2,
-    "validationRejected": 3,
-    "repairCount": 1,
-    "repairGeneratedCount": 1,
-    "validatedCount": 0,
-    "reviewedCount": 0,
+    "generatedCount": 1,
+    "validationRejected": 0,
+    "repairCount": 0,
+    "repairGeneratedCount": 0,
+    "validatedCount": 1,
+    "reviewedCount": 1,
     "approvedCount": 0,
     "candidateResults": [
       {
         "layer": 0,
         "stage": "generated",
         "index": 0,
-        "date": "2026-12-17",
-        "title": "吉林大学科研团队公布超导转变温度新纪录",
-        "sourceId": "s4",
-        "result": "rejected",
-        "reason": "Not a historical event on the requested month/day"
-      },
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 1,
-        "date": "2020-12-17",
-        "title": "嫦娥五号返回器携带月球样品成功返回地面",
+        "date": "2025-12-18",
+        "title": "海南自贸港全岛封关运作正式启动",
         "sourceId": "s5",
-        "result": "rejected",
-        "reason": "Evidence does not contain the actual historical date"
-      },
-      {
-        "layer": 0,
-        "stage": "repair",
-        "index": 0,
-        "date": "2020-12-17",
-        "title": "嫦娥五号返回器携带月球样品成功返回地面",
-        "sourceId": "s5",
-        "result": "rejected",
-        "reason": "Evidence does not contain the actual historical date"
+        "result": "validated"
       }
     ],
-    "reviewResults": [],
+    "reviewResults": [
+      {
+        "layer": 0,
+        "date": "2025-12-18",
+        "title": "海南自贸港全岛封关运作正式启动",
+        "approved": false
+      }
+    ],
     "modelLayers": [
       {
         "index": 0,
         "sourceUsed": 6,
-        "generated": 2,
-        "validated": 0,
+        "generated": 1,
+        "validated": 1,
         "approved": 0
       }
     ],
     "modelCalls": 2,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-17T23:01:27+08:00",
-    "existingVerifiedCount": 3,
+    "attemptedAt": "2026-12-18T04:31:39+08:00",
+    "existingVerifiedCount": 2,
     "searchAttempted": 6,
-    "searchSucceeded": 4,
-    "searchResults": 32,
-    "sourceAttempted": 8,
-    "sourceReadable": 6,
+    "searchSucceeded": 6,
+    "searchResults": 39,
+    "sourceAttempted": 16,
+    "sourceReadable": 7,
     "supplementalSearches": 0,
     "sources": [
       {
         "id": "s1",
-        "url": "https://ihep.cas.cn/gk/lsyg/"
+        "url": "https://politics.gmw.cn/2021-12/18/content_35389887.htm"
       },
       {
         "id": "s2",
-        "url": "https://news.cctv.com/2020/12/28/ARTI0kywgB5X3Xx5fBqCFvAM201228.shtml"
+        "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10384420/content.html"
       },
       {
         "id": "s3",
-        "url": "https://www.news.cn/tech/20250811/e4117d2484ea48c8a8f95ae628f99b39/c.html"
+        "url": "https://www.news.cn/tech/20251218/2fb0bd33fb8b444eae431290d6319710/c.html"
       },
       {
         "id": "s4",
-        "url": "https://www.news.cn/tech/20261217/7f44c0ed23f04fc0aa8ce119fb2ada65/c.html"
+        "url": "https://uav.news.cn/"
       },
       {
         "id": "s5",
-        "url": "https://fms.news.cn/swf/2020_qmtt/12_17_2020_qm/index.html"
+        "url": "https://www.gov.cn/yaowen/liebiao/202507/content_7033543.htm"
       },
       {
         "id": "s6",
-        "url": "https://www.news.cn/politics/2022-04/23/c_1128588377.htm"
+        "url": "https://www.gov.cn/yaowen/liebiao/202507/content_7033538.htm"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 4,
-        "searchResults": 32,
-        "sourceAttempted": 8,
-        "sourceReadable": 6,
+        "searchSucceeded": 6,
+        "searchResults": 39,
+        "sourceAttempted": 16,
+        "sourceReadable": 7,
         "sourceUsed": 6,
-        "searchErrors": [
-          "DDGSException",
-          "DDGSException"
+        "searchErrors": [],
+        "sourceErrors": [
+          {
+            "host": "cs.house.news.cn",
+            "type": "SSLError"
+          },
+          {
+            "host": "www.sasac.gov.cn",
+            "type": "ConnectionError"
+          },
+          {
+            "host": "dofcom.hainan.gov.cn",
+            "type": "HTTPError"
+          },
+          {
+            "host": "www.hainan.gov.cn",
+            "type": "ConnectionError"
+          },
+          {
+            "host": "plan.hainan.gov.cn",
+            "type": "ConnectionError"
+          },
+          {
+            "host": "dangshi.people.com.cn",
+            "type": "SSLError"
+          }
         ],
-        "sourceErrors": [],
         "queries": [
-          "\"12月17日\" 中国 科技 突破 成功 site:news.cn",
-          "\"12月17日\" 中国 公共工程 建成 通车 site:gov.cn",
-          "\"12月17日\" 中国 文化 体育 首次 site:people.com.cn",
-          "\"12月17日\" 中国 医疗 民生 开通 site:chinanews.com",
-          "\"12月17日\" 中国 教育 学校 成立 site:gmw.cn",
-          "\"12月17日\" 中国 历史上的今天 site:cctv.com"
+          "\"12月18日\" 中国 科技 突破 成功 site:news.cn",
+          "\"12月18日\" 中国 公共工程 建成 通车 site:gov.cn",
+          "\"12月18日\" 中国 文化 体育 首次 site:people.com.cn",
+          "\"12月18日\" 中国 医疗 民生 开通 site:chinanews.com",
+          "\"12月18日\" 中国 教育 学校 成立 site:gmw.cn",
+          "\"12月18日\" 中国 历史上的今天 site:cctv.com"
         ]
       }
     ],
     "sourceUsed": 6,
-    "publishedVerifiedCount": 3,
-    "completedAt": "2026-12-17T23:01:37+08:00"
+    "publishedVerifiedCount": 2,
+    "completedAt": "2026-12-18T04:32:00+08:00"
   }
 }
