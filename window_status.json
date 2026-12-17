@@ -30,31 +30,32 @@
     "date": "2026-12-17",
     "outcome": "ready",
     "generatedCount": 2,
-    "validationRejected": 2,
+    "validationRejected": 3,
     "repairCount": 1,
     "repairGeneratedCount": 1,
-    "validatedCount": 1,
-    "reviewedCount": 1,
-    "approvedCount": 1,
+    "validatedCount": 0,
+    "reviewedCount": 0,
+    "approvedCount": 0,
     "candidateResults": [
       {
         "layer": 0,
         "stage": "generated",
         "index": 0,
-        "date": "2020-12-17",
-        "title": "嫦娥五号返回器携带月球样品成功返回地面",
-        "sourceId": "s3",
+        "date": "2026-12-17",
+        "title": "吉林大学科研团队公布超导转变温度新纪录",
+        "sourceId": "s4",
         "result": "rejected",
-        "reason": "Evidence does not contain the actual historical date"
+        "reason": "Not a historical event on the requested month/day"
       },
       {
         "layer": 0,
         "stage": "generated",
         "index": 1,
-        "date": "2024-12-17",
-        "title": "神舟十九号航天员完成9小时太空出舱活动",
+        "date": "2020-12-17",
+        "title": "嫦娥五号返回器携带月球样品成功返回地面",
         "sourceId": "s5",
-        "result": "validated"
+        "result": "rejected",
+        "reason": "Evidence does not contain the actual historical date"
       },
       {
         "layer": 0,
@@ -62,38 +63,31 @@
         "index": 0,
         "date": "2020-12-17",
         "title": "嫦娥五号返回器携带月球样品成功返回地面",
-        "sourceId": "s3",
+        "sourceId": "s5",
         "result": "rejected",
         "reason": "Evidence does not contain the actual historical date"
       }
     ],
-    "reviewResults": [
-      {
-        "layer": 0,
-        "date": "2024-12-17",
-        "title": "神舟十九号航天员完成9小时太空出舱活动",
-        "approved": true
-      }
-    ],
+    "reviewResults": [],
     "modelLayers": [
       {
         "index": 0,
         "sourceUsed": 6,
         "generated": 2,
-        "validated": 1,
-        "approved": 1
+        "validated": 0,
+        "approved": 0
       }
     ],
-    "modelCalls": 3,
+    "modelCalls": 2,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-17T02:53:33+08:00",
-    "existingVerifiedCount": 2,
+    "attemptedAt": "2026-12-17T13:42:46+08:00",
+    "existingVerifiedCount": 3,
     "searchAttempted": 6,
-    "searchSucceeded": 3,
-    "searchResults": 15,
+    "searchSucceeded": 5,
+    "searchResults": 35,
     "sourceAttempted": 16,
-    "sourceReadable": 9,
+    "sourceReadable": 8,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -106,55 +100,37 @@
       },
       {
         "id": "s3",
-        "url": "https://fms.news.cn/swf/2020_qmtt/12_17_2020_qm/index.html"
-      },
-      {
-        "id": "s4",
-        "url": "https://www.news.cn/politics/2022-04/23/c_1128588377.htm"
-      },
-      {
-        "id": "s5",
         "url": "https://www.news.cn/tech/20250811/e4117d2484ea48c8a8f95ae628f99b39/c.html"
       },
       {
+        "id": "s4",
+        "url": "https://www.news.cn/tech/20261217/7f44c0ed23f04fc0aa8ce119fb2ada65/c.html"
+      },
+      {
+        "id": "s5",
+        "url": "https://fms.news.cn/swf/2020_qmtt/12_17_2020_qm/index.html"
+      },
+      {
         "id": "s6",
-        "url": "https://www.news.cn/tech/20241223/6044ff7e93064b80995b82e66db3e3b4/c.html"
+        "url": "https://www.news.cn/politics/2022-04/23/c_1128588377.htm"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 3,
-        "searchResults": 15,
+        "searchSucceeded": 5,
+        "searchResults": 35,
         "sourceAttempted": 16,
-        "sourceReadable": 9,
+        "sourceReadable": 8,
         "sourceUsed": 6,
         "searchErrors": [
-          "DDGSException",
-          "DDGSException",
           "DDGSException"
         ],
         "sourceErrors": [
           {
             "host": "tj.news.cn",
             "type": "ReadTimeout"
-          },
-          {
-            "host": "politics.people.com.cn",
-            "type": "SSLError"
-          },
-          {
-            "host": "politics.people.com.cn",
-            "type": "SSLError"
-          },
-          {
-            "host": "dangshi.people.com.cn",
-            "type": "SSLError"
-          },
-          {
-            "host": "ent.people.com.cn",
-            "type": "SSLError"
           }
         ],
         "queries": [
@@ -169,6 +145,6 @@
     ],
     "sourceUsed": 6,
     "publishedVerifiedCount": 3,
-    "completedAt": "2026-12-17T02:54:03+08:00"
+    "completedAt": "2026-12-17T13:43:16+08:00"
   }
 }
