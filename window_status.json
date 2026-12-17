@@ -81,13 +81,13 @@
     "modelCalls": 2,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-17T13:42:46+08:00",
+    "attemptedAt": "2026-12-17T23:01:27+08:00",
     "existingVerifiedCount": 3,
     "searchAttempted": 6,
-    "searchSucceeded": 5,
-    "searchResults": 35,
-    "sourceAttempted": 16,
-    "sourceReadable": 8,
+    "searchSucceeded": 4,
+    "searchResults": 32,
+    "sourceAttempted": 8,
+    "sourceReadable": 6,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -119,20 +119,16 @@
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 5,
-        "searchResults": 35,
-        "sourceAttempted": 16,
-        "sourceReadable": 8,
+        "searchSucceeded": 4,
+        "searchResults": 32,
+        "sourceAttempted": 8,
+        "sourceReadable": 6,
         "sourceUsed": 6,
         "searchErrors": [
+          "DDGSException",
           "DDGSException"
         ],
-        "sourceErrors": [
-          {
-            "host": "tj.news.cn",
-            "type": "ReadTimeout"
-          }
-        ],
+        "sourceErrors": [],
         "queries": [
           "\"12月17日\" 中国 科技 突破 成功 site:news.cn",
           "\"12月17日\" 中国 公共工程 建成 通车 site:gov.cn",
@@ -145,6 +141,6 @@
     ],
     "sourceUsed": 6,
     "publishedVerifiedCount": 3,
-    "completedAt": "2026-12-17T13:43:16+08:00"
+    "completedAt": "2026-12-17T23:01:37+08:00"
   }
 }
