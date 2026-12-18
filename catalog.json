@@ -4583,6 +4583,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2025-12-18",
+      "title": "海南自贸港全岛封关运作正式启动",
+      "category": "民生",
+      "location": "海南",
+      "summary": "经党中央批准，海南自由贸易港全岛封关运作于2025年12月18日正式启动。封关后实施“一线放开、二线管住、岛内自由”的政策制度，进口“零关税”商品税目比例由21%提高至74%，享惠主体范围扩大，贸易管理和通行措施更加便利。",
+      "id": "history-61da372d8dd72562",
+      "sources": [
+        {
+          "name": "中国政府网",
+          "url": "https://www.gov.cn/yaowen/liebiao/202507/content_7033538.htm",
+          "date": "2025-12-18",
+          "evidence": "2025年12月18日，海南自贸港全岛封关将正式启动。"
+        }
+      ],
+      "reviewedAt": "2026-12-18",
+      "verification": "source-matched"
+    },
+    {
       "date": "2025-12-20",
       "title": "全球首台商用超临界二氧化碳发电机组并网商运",
       "category": "科技",
@@ -4639,9 +4657,9 @@
   ],
   "lastRun": {
     "date": "2026-12-18",
-    "completedAt": "2026-12-18T13:10:12+08:00",
-    "sourceCount": 2,
-    "addedCount": 0,
+    "completedAt": "2026-12-18T22:57:52+08:00",
+    "sourceCount": 6,
+    "addedCount": 1,
     "status": "ready"
   }
 }
