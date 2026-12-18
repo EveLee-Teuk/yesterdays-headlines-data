@@ -29,51 +29,34 @@
   "todayAttempt": {
     "date": "2026-12-18",
     "outcome": "ready",
-    "generatedCount": 1,
+    "generatedCount": 0,
     "validationRejected": 0,
     "repairCount": 0,
     "repairGeneratedCount": 0,
-    "validatedCount": 1,
-    "reviewedCount": 1,
+    "validatedCount": 0,
+    "reviewedCount": 0,
     "approvedCount": 0,
-    "candidateResults": [
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 0,
-        "date": "2025-12-18",
-        "title": "海南自贸港全岛封关运作正式启动",
-        "sourceId": "s5",
-        "result": "validated"
-      }
-    ],
-    "reviewResults": [
-      {
-        "layer": 0,
-        "date": "2025-12-18",
-        "title": "海南自贸港全岛封关运作正式启动",
-        "approved": false
-      }
-    ],
+    "candidateResults": [],
+    "reviewResults": [],
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 6,
-        "generated": 1,
-        "validated": 1,
+        "sourceUsed": 2,
+        "generated": 0,
+        "validated": 0,
         "approved": 0
       }
     ],
-    "modelCalls": 2,
+    "modelCalls": 1,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-18T04:31:39+08:00",
+    "attemptedAt": "2026-12-18T13:10:04+08:00",
     "existingVerifiedCount": 2,
     "searchAttempted": 6,
-    "searchSucceeded": 6,
-    "searchResults": 39,
-    "sourceAttempted": 16,
-    "sourceReadable": 7,
+    "searchSucceeded": 3,
+    "searchResults": 21,
+    "sourceAttempted": 4,
+    "sourceReadable": 2,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -83,60 +66,23 @@
       {
         "id": "s2",
         "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10384420/content.html"
-      },
-      {
-        "id": "s3",
-        "url": "https://www.news.cn/tech/20251218/2fb0bd33fb8b444eae431290d6319710/c.html"
-      },
-      {
-        "id": "s4",
-        "url": "https://uav.news.cn/"
-      },
-      {
-        "id": "s5",
-        "url": "https://www.gov.cn/yaowen/liebiao/202507/content_7033543.htm"
-      },
-      {
-        "id": "s6",
-        "url": "https://www.gov.cn/yaowen/liebiao/202507/content_7033538.htm"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 6,
-        "searchResults": 39,
-        "sourceAttempted": 16,
-        "sourceReadable": 7,
-        "sourceUsed": 6,
-        "searchErrors": [],
-        "sourceErrors": [
-          {
-            "host": "cs.house.news.cn",
-            "type": "SSLError"
-          },
-          {
-            "host": "www.sasac.gov.cn",
-            "type": "ConnectionError"
-          },
-          {
-            "host": "dofcom.hainan.gov.cn",
-            "type": "HTTPError"
-          },
-          {
-            "host": "www.hainan.gov.cn",
-            "type": "ConnectionError"
-          },
-          {
-            "host": "plan.hainan.gov.cn",
-            "type": "ConnectionError"
-          },
-          {
-            "host": "dangshi.people.com.cn",
-            "type": "SSLError"
-          }
+        "searchSucceeded": 3,
+        "searchResults": 21,
+        "sourceAttempted": 4,
+        "sourceReadable": 2,
+        "sourceUsed": 2,
+        "searchErrors": [
+          "DDGSException",
+          "DDGSException",
+          "DDGSException"
         ],
+        "sourceErrors": [],
         "queries": [
           "\"12月18日\" 中国 科技 突破 成功 site:news.cn",
           "\"12月18日\" 中国 公共工程 建成 通车 site:gov.cn",
@@ -147,8 +93,8 @@
         ]
       }
     ],
-    "sourceUsed": 6,
+    "sourceUsed": 2,
     "publishedVerifiedCount": 2,
-    "completedAt": "2026-12-18T04:32:00+08:00"
+    "completedAt": "2026-12-18T13:10:12+08:00"
   }
 }
