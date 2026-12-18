@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "events": [
     {
       "date": "1893-11-29",
@@ -540,6 +540,24 @@
         }
       ],
       "reviewedAt": "2026-12-04",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1953-12-26",
+      "title": "鞍钢三大工程举行开工生产典礼",
+      "category": "科技",
+      "location": "辽宁鞍山",
+      "summary": "1953年12月26日，鞍山钢铁公司大型轧钢厂、无缝钢管厂、七号炼铁炉三大工程举行开工生产典礼。这是新中国重工业建设中首批竣工投入生产的重要工程，加强了以鞍钢为中心的东北钢铁基地建设，为全国钢铁工业进一步发展奠定基础。",
+      "id": "history-e1430740f728638d",
+      "sources": [
+        {
+          "name": "cpc.people.com.cn",
+          "url": "https://cpc.people.com.cn/GB/64162/64165/74856/75015/index.html",
+          "date": "1953-12-26",
+          "evidence": "1953年12月26日　鞍山钢铁公司三大工程――大型轧钢厂、无缝钢管厂、七号炼铁炉举行开工生产典礼。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
       "verification": "source-matched"
     },
     {
@@ -1461,6 +1479,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "1989-12-26",
+      "title": "城市居民委员会组织法获通过",
+      "category": "民生",
+      "location": "北京",
+      "summary": "1989年12月26日，七届全国人大常委会第十一次会议通过《中华人民共和国城市居民委员会组织法》，为城市基层群众性自治组织建设提供法律依据。",
+      "id": "history-05cee1257d55f949",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/26/content_35404241.htm",
+          "date": "1989-12-26",
+          "evidence": "1989年 12月26日 七届全国人大常委会第十一次会议通过《中华人民共和国城市居民委员会组织法》。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    },
+    {
       "date": "1990-09-16",
       "title": "国务院建立国家专项粮食储备制度",
       "category": "民生",
@@ -1747,6 +1783,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "1996-12-19",
+      "title": "华中理工大学国内科技期刊论文数居首实现三连冠",
+      "category": "科技",
+      "location": "武汉",
+      "summary": "1996年12月19日，中国科技论文统计与分析显示，华中理工大学1995年在国内科技期刊上发表论文1550篇。该校继1993年、1994年蝉联榜首后，1995年再获第一，实现三连冠。",
+      "id": "history-ee2ff09cac5e298b",
+      "sources": [
+        {
+          "name": "news.hust.edu.cn",
+          "url": "https://news.hust.edu.cn/info/1003/47371.htm",
+          "date": "1996-12-19",
+          "evidence": "1996年12月19日，中国科技论文统计与分析显示，华中理工大学1995年在国内科技期刊上发表论文1550篇。学校继1993年、1994年蝉联榜首后，1995年又获第一，创造了三连冠的成绩。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    },
+    {
       "date": "1997-10-28",
       "title": "黄河小浪底水利枢纽工程成功实现截流",
       "category": "民生",
@@ -1780,6 +1834,24 @@
         }
       ],
       "reviewedAt": "2026-10-30",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1997-12-19",
+      "title": "华中理工大学国内期刊论文数居全国高校第二",
+      "category": "科技",
+      "location": "武汉",
+      "summary": "1997年12月19日，1996年中国科技论文统计与分析揭晓，华中理工大学在国内期刊发表论文数居全国高等院校第二名。",
+      "id": "history-3d226c7d811e4d1a",
+      "sources": [
+        {
+          "name": "news.hust.edu.cn",
+          "url": "https://news.hust.edu.cn/info/1003/47371.htm",
+          "date": "1997-12-19",
+          "evidence": "1997年12月19日，1996年中国科技论文统计与分析揭晓，华中理工大学在国内期刊发表论文数居全国高等院校第二名。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
       "verification": "source-matched"
     },
     {
@@ -2102,6 +2174,24 @@
         }
       ],
       "reviewedAt": "2026-12-10",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2003-12-19",
+      "title": "全国大学生电子设计竞赛颁奖典礼举行 华中科技大学获特等奖",
+      "category": "社会",
+      "location": "北京",
+      "summary": "2003年12月19日，“索尼杯”2003年全国大学生电子设计竞赛颁奖典礼在人民大会堂举行。华中科技大学代表队夺得唯一的特等奖，捧得“索尼杯”，另有7支队伍获一等奖，获奖数居全国第一。",
+      "id": "history-545a54309a8ffbff",
+      "sources": [
+        {
+          "name": "news.hust.edu.cn",
+          "url": "https://news.hust.edu.cn/info/1003/47371.htm",
+          "date": "2003-12-19",
+          "evidence": "2003年12月19日，“索尼杯”2003年全国大学生电子设计竞赛颁奖典礼在人民大会堂举行。华中科技大学代表队夺得唯一的特等奖，捧得“索尼杯”。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
       "verification": "source-matched"
     },
     {
@@ -2517,6 +2607,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2008-12-26",
+      "title": "中国海军首批舰艇编队赴亚丁湾护航",
+      "category": "社会",
+      "location": "亚丁湾、索马里海域",
+      "summary": "2008年12月26日，根据联合国安理会有关决议，中国人民解放军海军首批舰艇编队赴亚丁湾、索马里海域执行护航任务。这是中国海军首次组织海上作战力量赴海外履行国际人道主义义务，也是首次在远海保护重要运输线安全。",
+      "id": "history-4281ea3a762ed5a6",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/26/content_35404241.htm",
+          "date": "2008-12-26",
+          "evidence": "2008年 12月26日 根据联合国安理会有关决议，中国人民解放军海军首批舰艇编队赴亚丁湾、索马里海域执行护航任务。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    },
+    {
       "date": "2009-11-07",
       "title": "中国高等农林教育校（院）长联席会第九次会议举行",
       "category": "社会",
@@ -2929,6 +3037,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2013-12-19",
+      "title": "丁汉教授当选中国科学院院士",
+      "category": "科技",
+      "location": "武汉",
+      "summary": "2013年12月19日，华中科技大学机械学院丁汉教授当选中国科学院院士。",
+      "id": "history-f3aa87cf9484c1e3",
+      "sources": [
+        {
+          "name": "news.hust.edu.cn",
+          "url": "https://news.hust.edu.cn/info/1003/47371.htm",
+          "date": "2013-12-19",
+          "evidence": "2013年12月19日，华中科技大学机械学院丁汉教授当选中国科学院院士。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    },
+    {
       "date": "2013-12-23",
       "title": "嫦娥三号玉兔号粒子激发X射线谱仪首次加电成功",
       "category": "科技",
@@ -3181,6 +3307,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2016-12-26",
+      "title": "农村集体产权制度改革意见印发",
+      "category": "民生",
+      "location": "全国",
+      "summary": "2016年12月26日，中共中央、国务院印发《关于稳步推进农村集体产权制度改革的意见》，对推进农村集体产权制度改革作出部署。",
+      "id": "history-0940e1dd396dcf6b",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/26/content_35404241.htm",
+          "date": "2016-12-26",
+          "evidence": "2016年 12月26日 中共中央、国务院印发《关于稳步推进农村集体产权制度改革的意见》。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    },
+    {
       "date": "2017-10-10",
       "title": "中国天眼首次公布脉冲星发现成果",
       "category": "科技",
@@ -3394,6 +3538,24 @@
         }
       ],
       "reviewedAt": "2026-10-28",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2019-12-19",
+      "title": "华中科技大学一项目入选教育部高校思想政治工作精品项目",
+      "category": "社会",
+      "location": "武汉",
+      "summary": "2019年12月19日，根据教育部思想政治工作司公示的名单，华中科技大学《坚持以德立班，探索荣誉班级建设模式》项目成功入选教育部高校思想政治工作精品项目。",
+      "id": "history-b72790f9950709b7",
+      "sources": [
+        {
+          "name": "news.hust.edu.cn",
+          "url": "https://news.hust.edu.cn/info/1003/47371.htm",
+          "date": "2019-12-19",
+          "evidence": "2019年12月19日，根据教育部思想政治工作司公示的名单，华中科技大学《坚持以德立班，探索荣誉班级建设模式》项目成功入选教育部高校思想政治工作精品项目。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
       "verification": "source-matched"
     },
     {
@@ -3628,6 +3790,24 @@
         }
       ],
       "reviewedAt": "2026-12-10",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2020-12-26",
+      "title": "长江保护法获通过",
+      "category": "民生",
+      "location": "北京",
+      "summary": "2020年12月26日，十三届全国人大常委会第二十四次会议通过《中华人民共和国长江保护法》。这是首部全国性流域立法，为长江流域生态环境保护提供法律保障。",
+      "id": "history-168b866477ed364a",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/26/content_35404241.htm",
+          "date": "2020-12-26",
+          "evidence": "2020年 12月26日 十三届全国人大常委会第二十四次会议通过《中华人民共和国长江保护法》。这是首部全国性流域立法。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
       "verification": "source-matched"
     },
     {
@@ -4656,10 +4836,10 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-18",
-    "completedAt": "2026-12-18T22:57:52+08:00",
+    "date": "2026-12-19",
+    "completedAt": "2026-12-19T04:29:20+08:00",
     "sourceCount": 6,
-    "addedCount": 1,
+    "addedCount": 5,
     "status": "ready"
   }
 }

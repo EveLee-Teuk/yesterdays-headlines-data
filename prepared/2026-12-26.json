@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-26",
+  "timezone": "Asia/Shanghai",
+  "status": "ready",
+  "events": [
+    {
+      "date": "1953-12-26",
+      "title": "鞍钢三大工程举行开工生产典礼",
+      "category": "科技",
+      "location": "辽宁鞍山",
+      "summary": "1953年12月26日，鞍山钢铁公司大型轧钢厂、无缝钢管厂、七号炼铁炉三大工程举行开工生产典礼。这是新中国重工业建设中首批竣工投入生产的重要工程，加强了以鞍钢为中心的东北钢铁基地建设，为全国钢铁工业进一步发展奠定基础。",
+      "id": "history-e1430740f728638d",
+      "sources": [
+        {
+          "name": "cpc.people.com.cn",
+          "url": "https://cpc.people.com.cn/GB/64162/64165/74856/75015/index.html",
+          "date": "1953-12-26",
+          "evidence": "1953年12月26日　鞍山钢铁公司三大工程――大型轧钢厂、无缝钢管厂、七号炼铁炉举行开工生产典礼。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1989-12-26",
+      "title": "城市居民委员会组织法获通过",
+      "category": "民生",
+      "location": "北京",
+      "summary": "1989年12月26日，七届全国人大常委会第十一次会议通过《中华人民共和国城市居民委员会组织法》，为城市基层群众性自治组织建设提供法律依据。",
+      "id": "history-05cee1257d55f949",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/26/content_35404241.htm",
+          "date": "1989-12-26",
+          "evidence": "1989年 12月26日 七届全国人大常委会第十一次会议通过《中华人民共和国城市居民委员会组织法》。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2008-12-26",
+      "title": "中国海军首批舰艇编队赴亚丁湾护航",
+      "category": "社会",
+      "location": "亚丁湾、索马里海域",
+      "summary": "2008年12月26日，根据联合国安理会有关决议，中国人民解放军海军首批舰艇编队赴亚丁湾、索马里海域执行护航任务。这是中国海军首次组织海上作战力量赴海外履行国际人道主义义务，也是首次在远海保护重要运输线安全。",
+      "id": "history-4281ea3a762ed5a6",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/26/content_35404241.htm",
+          "date": "2008-12-26",
+          "evidence": "2008年 12月26日 根据联合国安理会有关决议，中国人民解放军海军首批舰艇编队赴亚丁湾、索马里海域执行护航任务。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2016-12-26",
+      "title": "农村集体产权制度改革意见印发",
+      "category": "民生",
+      "location": "全国",
+      "summary": "2016年12月26日，中共中央、国务院印发《关于稳步推进农村集体产权制度改革的意见》，对推进农村集体产权制度改革作出部署。",
+      "id": "history-0940e1dd396dcf6b",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/26/content_35404241.htm",
+          "date": "2016-12-26",
+          "evidence": "2016年 12月26日 中共中央、国务院印发《关于稳步推进农村集体产权制度改革的意见》。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2020-12-26",
+      "title": "长江保护法获通过",
+      "category": "民生",
+      "location": "北京",
+      "summary": "2020年12月26日，十三届全国人大常委会第二十四次会议通过《中华人民共和国长江保护法》。这是首部全国性流域立法，为长江流域生态环境保护提供法律保障。",
+      "id": "history-168b866477ed364a",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/26/content_35404241.htm",
+          "date": "2020-12-26",
+          "evidence": "2020年 12月26日 十三届全国人大常委会第二十四次会议通过《中华人民共和国长江保护法》。这是首部全国性流域立法。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    }
+  ]
+}

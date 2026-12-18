@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-19",
+  "timezone": "Asia/Shanghai",
+  "status": "ready",
+  "events": [
+    {
+      "date": "1989-12-19",
+      "title": "国内首次转柱舵实船应用试航成功",
+      "category": "科技",
+      "location": "湖北武汉",
+      "summary": "由华中理工大学船舶系与长航轮船总公司等单位共同完成的国内首次转柱舵实船应用项目，在江汉118号轮上试航成功，标志着转柱舵技术在国内实船应用上取得突破。",
+      "id": "history-7b3be80410ba594a",
+      "sources": [
+        {
+          "name": "news.hust.edu.cn",
+          "url": "https://news.hust.edu.cn/info/1003/47371.htm",
+          "date": "1989-12-19",
+          "evidence": "1989年12月19日，国内首次转柱舵实船应用江汉118号轮试航成功，该项目由华中理工大学船舶系与长航轮船总公司等单位共同完成。"
+        }
+      ],
+      "reviewedAt": "2026-12-12",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1992-12-19",
+      "title": "国内首家数据库与多媒体技术研究所成立",
+      "category": "科技",
+      "location": "湖北武汉",
+      "summary": "国内首家数据库与多媒体技术研究所在华中理工大学成立，聚焦数据库与多媒体技术方向开展研究，是国内该领域较早设立的专门科研机构。",
+      "id": "history-d47fef0c26e0ab00",
+      "sources": [
+        {
+          "name": "news.hust.edu.cn",
+          "url": "https://news.hust.edu.cn/info/1003/47371.htm",
+          "date": "1992-12-19",
+          "evidence": "1992年12月19日，国内首家数据库与多媒体技术研究所在华中理工大学成立。"
+        }
+      ],
+      "reviewedAt": "2026-12-12",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1994-12-19",
+      "title": "华中理工大学研制成功FMS故障诊断系统",
+      "category": "科技",
+      "location": "湖北武汉",
+      "summary": "华中理工大学在国家“863”高科技研究中取得新进展和较大突破，研制成功具有当时国际先进水平的柔性制造（FMS）环境下基于质量控制的故障诊断系统。",
+      "id": "history-43736aa9fc014e9b",
+      "sources": [
+        {
+          "name": "news.hust.edu.cn",
+          "url": "https://news.hust.edu.cn/info/1003/47371.htm",
+          "date": "1994-12-19",
+          "evidence": "1994年12月19日，华中理工大学开展国家“863”高科技研究有了新的进展和较大突破，研制成功具有当时国际先进水平的柔性制造（简称FMS）环境下基于质量控制的故障诊断系统。"
+        }
+      ],
+      "reviewedAt": "2026-12-12",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1996-12-19",
+      "title": "华中理工大学国内科技期刊论文数居首实现三连冠",
+      "category": "科技",
+      "location": "武汉",
+      "summary": "1996年12月19日，中国科技论文统计与分析显示，华中理工大学1995年在国内科技期刊上发表论文1550篇。该校继1993年、1994年蝉联榜首后，1995年再获第一，实现三连冠。",
+      "id": "history-ee2ff09cac5e298b",
+      "sources": [
+        {
+          "name": "news.hust.edu.cn",
+          "url": "https://news.hust.edu.cn/info/1003/47371.htm",
+          "date": "1996-12-19",
+          "evidence": "1996年12月19日，中国科技论文统计与分析显示，华中理工大学1995年在国内科技期刊上发表论文1550篇。学校继1993年、1994年蝉联榜首后，1995年又获第一，创造了三连冠的成绩。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1997-12-19",
+      "title": "华中理工大学国内期刊论文数居全国高校第二",
+      "category": "科技",
+      "location": "武汉",
+      "summary": "1997年12月19日，1996年中国科技论文统计与分析揭晓，华中理工大学在国内期刊发表论文数居全国高等院校第二名。",
+      "id": "history-3d226c7d811e4d1a",
+      "sources": [
+        {
+          "name": "news.hust.edu.cn",
+          "url": "https://news.hust.edu.cn/info/1003/47371.htm",
+          "date": "1997-12-19",
+          "evidence": "1997年12月19日，1996年中国科技论文统计与分析揭晓，华中理工大学在国内期刊发表论文数居全国高等院校第二名。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2003-12-19",
+      "title": "全国大学生电子设计竞赛颁奖典礼举行 华中科技大学获特等奖",
+      "category": "社会",
+      "location": "北京",
+      "summary": "2003年12月19日，“索尼杯”2003年全国大学生电子设计竞赛颁奖典礼在人民大会堂举行。华中科技大学代表队夺得唯一的特等奖，捧得“索尼杯”，另有7支队伍获一等奖，获奖数居全国第一。",
+      "id": "history-545a54309a8ffbff",
+      "sources": [
+        {
+          "name": "news.hust.edu.cn",
+          "url": "https://news.hust.edu.cn/info/1003/47371.htm",
+          "date": "2003-12-19",
+          "evidence": "2003年12月19日，“索尼杯”2003年全国大学生电子设计竞赛颁奖典礼在人民大会堂举行。华中科技大学代表队夺得唯一的特等奖，捧得“索尼杯”。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2008-12-19",
+      "title": "LAMOST通过工艺鉴定验收",
+      "category": "科技",
+      "location": "河北兴隆",
+      "summary": "国家重大科学工程——大天区面积多目标光纤光谱天文望远镜（LAMOST）项目，经专家测试组为期4天的现场测试后，顺利通过工艺鉴定验收。该望远镜由中科院国家天文台承担建设。",
+      "id": "history-df3b67f5a6e035bc",
+      "sources": [
+        {
+          "name": "nao.cas.cn",
+          "url": "https://nao.cas.cn/ndw/dsj/202203/t20220330_6409776.html",
+          "date": "2008-12-19",
+          "evidence": "2008年12月19日，在国家天文台兴隆观测基地，中科院基础科学局和计划财务局组织工艺（即项目的望远镜和仪器部分）鉴定验收专家测试组对国家重大科学工程－大天区面积多目标光纤光谱天文望远镜(简称LAMOST)”项目进行了为期4天的现场测试后，顺利并成功地通过了鉴定验收专家组对LAMOST进行了工艺鉴定验收。"
+        }
+      ],
+      "reviewedAt": "2026-12-12",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2012-12-19",
+      "title": "下一代互联网接入系统国家工程实验室通过验收",
+      "category": "科技",
+      "location": "湖北武汉",
+      "summary": "依托华中科技大学建设的首个国家工程实验室——下一代互联网接入系统国家工程实验室，以优秀成绩通过验收，成为该校首个通过验收的国家工程实验室。",
+      "id": "history-b02df29e6c46d54c",
+      "sources": [
+        {
+          "name": "news.hust.edu.cn",
+          "url": "https://news.hust.edu.cn/info/1003/47371.htm",
+          "date": "2012-12-19",
+          "evidence": "2012年12月19日，依托华中科技大学建设的首个国家工程实验室——下一代互联网接入系统国家工程实验室以优秀成绩通过验收。"
+        }
+      ],
+      "reviewedAt": "2026-12-12",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2013-12-19",
+      "title": "丁汉教授当选中国科学院院士",
+      "category": "科技",
+      "location": "武汉",
+      "summary": "2013年12月19日，华中科技大学机械学院丁汉教授当选中国科学院院士。",
+      "id": "history-f3aa87cf9484c1e3",
+      "sources": [
+        {
+          "name": "news.hust.edu.cn",
+          "url": "https://news.hust.edu.cn/info/1003/47371.htm",
+          "date": "2013-12-19",
+          "evidence": "2013年12月19日，华中科技大学机械学院丁汉教授当选中国科学院院士。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2019-12-19",
+      "title": "华中科技大学一项目入选教育部高校思想政治工作精品项目",
+      "category": "社会",
+      "location": "武汉",
+      "summary": "2019年12月19日，根据教育部思想政治工作司公示的名单，华中科技大学《坚持以德立班，探索荣誉班级建设模式》项目成功入选教育部高校思想政治工作精品项目。",
+      "id": "history-b72790f9950709b7",
+      "sources": [
+        {
+          "name": "news.hust.edu.cn",
+          "url": "https://news.hust.edu.cn/info/1003/47371.htm",
+          "date": "2019-12-19",
+          "evidence": "2019年12月19日，根据教育部思想政治工作司公示的名单，华中科技大学《坚持以德立班，探索荣誉班级建设模式》项目成功入选教育部高校思想政治工作精品项目。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    }
+  ]
+}
