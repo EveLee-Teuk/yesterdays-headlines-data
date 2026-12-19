@@ -1,108 +1,87 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "failedDates": [],
   "coveragePolicyVersion": 2,
   "restoredDates": [
-    "2026-12-13",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
   "todayMinimumMet": true,
   "preparedReadyDates": [
-    "2026-12-20",
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ],
   "preparedMissingDates": [],
   "attemptedDates": [
-    "2026-12-19"
+    "2026-12-20"
   ],
   "historicalRetries": {},
   "todayAttempt": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "outcome": "ready",
-    "generatedCount": 1,
-    "validationRejected": 2,
-    "repairCount": 1,
-    "repairGeneratedCount": 1,
+    "generatedCount": 0,
+    "validationRejected": 0,
+    "repairCount": 0,
+    "repairGeneratedCount": 0,
     "validatedCount": 0,
     "reviewedCount": 0,
     "approvedCount": 0,
-    "candidateResults": [
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 0,
-        "date": "2022-12-19",
-        "title": "大兴机场北线高速西延段与京雄高速支线通车",
-        "sourceId": "s5",
-        "result": "rejected",
-        "reason": "Evidence does not contain the actual historical date"
-      },
-      {
-        "layer": 0,
-        "stage": "repair",
-        "index": 0,
-        "date": "2022-12-19",
-        "title": "大兴机场北线高速西延段与京雄高速支线通车",
-        "sourceId": "s5",
-        "result": "rejected",
-        "reason": "Evidence does not contain the actual historical date"
-      }
-    ],
+    "candidateResults": [],
     "reviewResults": [],
     "modelLayers": [
       {
         "index": 0,
         "sourceUsed": 6,
-        "generated": 1,
+        "generated": 0,
         "validated": 0,
         "approved": 0
       }
     ],
-    "modelCalls": 2,
+    "modelCalls": 1,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-19T22:04:05+08:00",
-    "existingVerifiedCount": 11,
+    "attemptedAt": "2026-12-20T03:47:09+08:00",
+    "existingVerifiedCount": 4,
     "searchAttempted": 6,
     "searchSucceeded": 3,
-    "searchResults": 19,
-    "sourceAttempted": 16,
-    "sourceReadable": 8,
+    "searchResults": 22,
+    "sourceAttempted": 9,
+    "sourceReadable": 7,
     "supplementalSearches": 0,
     "sources": [
       {
         "id": "s1",
-        "url": "https://nao.cas.cn/ndw/dsj/202203/t20220330_6409779.html"
+        "url": "https://ihep.cas.cn/gk/lsyg/"
       },
       {
         "id": "s2",
-        "url": "https://news.hust.edu.cn/info/1003/47371.htm"
+        "url": "https://nao.cas.cn/ndw/dsj/202203/t20220330_6409779.html"
       },
       {
         "id": "s3",
-        "url": "https://nao.cas.cn/ndw/dsj/202203/t20220330_6409776.html"
+        "url": "https://www.news.cn/gangao/20241202/a5177a65aab440ff96901e3598f59e47/c.html"
       },
       {
         "id": "s4",
-        "url": "https://www.gz.gov.cn/zwfw/zxfw/jtfw/content/post_10600064.html"
+        "url": "https://www.news.cn/politics/20261002/50f179c71e254d4ca991150d49786e6e/c.html"
       },
       {
         "id": "s5",
-        "url": "https://www.beijing.gov.cn/ywdt/gzdt/202212/t20221219_2880561.html"
+        "url": "https://www.news.cn/tech/20260601/9071ed1302ee4ff1be462ae852fa3ee0/c.html"
       },
       {
         "id": "s6",
-        "url": "https://www.mot.gov.cn/"
+        "url": "https://www.news.cn/2023-05/30/c_1129657377.htm"
       }
     ],
     "layers": [
@@ -110,9 +89,9 @@
         "name": "themes",
         "searchAttempted": 6,
         "searchSucceeded": 3,
-        "searchResults": 19,
-        "sourceAttempted": 16,
-        "sourceReadable": 8,
+        "searchResults": 22,
+        "sourceAttempted": 9,
+        "sourceReadable": 7,
         "sourceUsed": 6,
         "searchErrors": [
           "DDGSException",
@@ -121,34 +100,26 @@
         ],
         "sourceErrors": [
           {
-            "host": "jtj.liaocheng.gov.cn",
-            "type": "SSLError"
+            "host": "gx.news.cn",
+            "type": "ReadTimeout"
           },
           {
-            "host": "jt.guizhou.gov.cn",
-            "type": "ConnectionError"
-          },
-          {
-            "host": "ent.people.com.cn",
-            "type": "SSLError"
-          },
-          {
-            "host": "politics.people.com.cn",
-            "type": "SSLError"
+            "host": "gz.news.cn",
+            "type": "ReadTimeout"
           }
         ],
         "queries": [
-          "\"12月19日\" 中国 科技 突破 成功 site:news.cn",
-          "\"12月19日\" 中国 公共工程 建成 通车 site:gov.cn",
-          "\"12月19日\" 中国 文化 体育 首次 site:people.com.cn",
-          "\"12月19日\" 中国 医疗 民生 开通 site:chinanews.com",
-          "\"12月19日\" 中国 教育 学校 成立 site:gmw.cn",
-          "\"12月19日\" 中国 历史上的今天 site:cctv.com"
+          "\"12月20日\" 中国 科技 突破 成功 site:news.cn",
+          "\"12月20日\" 中国 公共工程 建成 通车 site:gov.cn",
+          "\"12月20日\" 中国 文化 体育 首次 site:people.com.cn",
+          "\"12月20日\" 中国 医疗 民生 开通 site:chinanews.com",
+          "\"12月20日\" 中国 教育 学校 成立 site:gmw.cn",
+          "\"12月20日\" 中国 历史上的今天 site:cctv.com"
         ]
       }
     ],
     "sourceUsed": 6,
-    "publishedVerifiedCount": 11,
-    "completedAt": "2026-12-19T22:04:24+08:00"
+    "publishedVerifiedCount": 4,
+    "completedAt": "2026-12-20T03:47:36+08:00"
   }
 }
