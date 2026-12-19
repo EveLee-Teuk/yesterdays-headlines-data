@@ -3793,6 +3793,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2020-12-19",
+      "title": "嫦娥五号任务月球样品交接仪式举行",
+      "category": "科技",
+      "location": "北京",
+      "summary": "2020年12月19日，嫦娥五号任务月球样品接收活动在国家天文台举行。中科院院长侯建国将国家航天局移交的嫦娥五号任务月球样品正式交接给国家天文台，并向台长常进颁发月球样品责任状。",
+      "id": "history-e277bc7080406305",
+      "sources": [
+        {
+          "name": "nao.cas.cn",
+          "url": "https://nao.cas.cn/ndw/dsj/202203/t20220330_6409779.html",
+          "date": "2020-12-19",
+          "evidence": "2020.12.19 嫦娥五号任务月球样品接收活动在国家天文台举行。中科院院长、党组书记侯建国将国家航天局移交的嫦娥五号任务月球样品正式交接给国家天文台"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    },
+    {
       "date": "2020-12-26",
       "title": "长江保护法获通过",
       "category": "民生",
@@ -4837,9 +4855,9 @@
   ],
   "lastRun": {
     "date": "2026-12-19",
-    "completedAt": "2026-12-19T04:29:20+08:00",
-    "sourceCount": 6,
-    "addedCount": 5,
+    "completedAt": "2026-12-19T13:00:02+08:00",
+    "sourceCount": 4,
+    "addedCount": 1,
     "status": "ready"
   }
 }

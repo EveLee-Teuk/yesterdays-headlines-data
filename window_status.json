@@ -29,111 +29,51 @@
   "todayAttempt": {
     "date": "2026-12-19",
     "outcome": "ready",
-    "generatedCount": 5,
+    "generatedCount": 1,
     "validationRejected": 0,
     "repairCount": 0,
     "repairGeneratedCount": 0,
-    "validatedCount": 5,
-    "reviewedCount": 5,
-    "approvedCount": 5,
+    "validatedCount": 1,
+    "reviewedCount": 1,
+    "approvedCount": 1,
     "candidateResults": [
       {
         "layer": 0,
         "stage": "generated",
         "index": 0,
-        "date": "1996-12-19",
-        "title": "华中理工大学国内科技期刊论文数居首实现三连冠",
-        "sourceId": "s2",
-        "result": "validated"
-      },
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 1,
-        "date": "1997-12-19",
-        "title": "华中理工大学国内期刊论文数居全国高校第二",
-        "sourceId": "s2",
-        "result": "validated"
-      },
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 2,
-        "date": "2003-12-19",
-        "title": "全国大学生电子设计竞赛颁奖典礼举行 华中科技大学获特等奖",
-        "sourceId": "s2",
-        "result": "validated"
-      },
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 3,
-        "date": "2013-12-19",
-        "title": "丁汉教授当选中国科学院院士",
-        "sourceId": "s2",
-        "result": "validated"
-      },
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 4,
-        "date": "2019-12-19",
-        "title": "华中科技大学一项目入选教育部高校思想政治工作精品项目",
-        "sourceId": "s2",
+        "date": "2020-12-19",
+        "title": "嫦娥五号任务月球样品交接仪式举行",
+        "sourceId": "s1",
         "result": "validated"
       }
     ],
     "reviewResults": [
       {
         "layer": 0,
-        "date": "1996-12-19",
-        "title": "华中理工大学国内科技期刊论文数居首实现三连冠",
-        "approved": true
-      },
-      {
-        "layer": 0,
-        "date": "1997-12-19",
-        "title": "华中理工大学国内期刊论文数居全国高校第二",
-        "approved": true
-      },
-      {
-        "layer": 0,
-        "date": "2003-12-19",
-        "title": "全国大学生电子设计竞赛颁奖典礼举行 华中科技大学获特等奖",
-        "approved": true
-      },
-      {
-        "layer": 0,
-        "date": "2013-12-19",
-        "title": "丁汉教授当选中国科学院院士",
-        "approved": true
-      },
-      {
-        "layer": 0,
-        "date": "2019-12-19",
-        "title": "华中科技大学一项目入选教育部高校思想政治工作精品项目",
+        "date": "2020-12-19",
+        "title": "嫦娥五号任务月球样品交接仪式举行",
         "approved": true
       }
     ],
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 6,
-        "generated": 5,
-        "validated": 5,
-        "approved": 5
+        "sourceUsed": 4,
+        "generated": 1,
+        "validated": 1,
+        "approved": 1
       }
     ],
     "modelCalls": 2,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-19T04:29:06+08:00",
-    "existingVerifiedCount": 5,
+    "attemptedAt": "2026-12-19T12:59:49+08:00",
+    "existingVerifiedCount": 10,
     "searchAttempted": 6,
-    "searchSucceeded": 4,
-    "searchResults": 24,
+    "searchSucceeded": 3,
+    "searchResults": 15,
     "sourceAttempted": 16,
-    "sourceReadable": 10,
+    "sourceReadable": 4,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -150,37 +90,38 @@
       },
       {
         "id": "s4",
-        "url": "https://www.gz.gov.cn/zwfw/zxfw/jtfw/content/post_10600064.html"
-      },
-      {
-        "id": "s5",
-        "url": "https://www.beijing.gov.cn/ywdt/gzdt/202212/t20221219_2880561.html"
-      },
-      {
-        "id": "s6",
-        "url": "https://www.mot.gov.cn/"
+        "url": "https://tv.cctv.com/2018/12/19/VIDEh0GJ5VObiHgE8zKKzIei181219.shtml"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 4,
-        "searchResults": 24,
+        "searchSucceeded": 3,
+        "searchResults": 15,
         "sourceAttempted": 16,
-        "sourceReadable": 10,
-        "sourceUsed": 6,
+        "sourceReadable": 4,
+        "sourceUsed": 4,
         "searchErrors": [
+          "DDGSException",
           "DDGSException",
           "DDGSException"
         ],
         "sourceErrors": [
           {
-            "host": "jtj.liaocheng.gov.cn",
+            "host": "ent.people.com.cn",
             "type": "SSLError"
           },
           {
-            "host": "www.scio.gov.cn",
+            "host": "politics.people.com.cn",
+            "type": "SSLError"
+          },
+          {
+            "host": "ent.people.com.cn",
+            "type": "SSLError"
+          },
+          {
+            "host": "politics.people.com.cn",
             "type": "SSLError"
           }
         ],
@@ -194,8 +135,8 @@
         ]
       }
     ],
-    "sourceUsed": 6,
-    "publishedVerifiedCount": 10,
-    "completedAt": "2026-12-19T04:29:20+08:00"
+    "sourceUsed": 4,
+    "publishedVerifiedCount": 11,
+    "completedAt": "2026-12-19T13:00:02+08:00"
   }
 }
