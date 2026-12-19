@@ -30,50 +30,54 @@
     "date": "2026-12-19",
     "outcome": "ready",
     "generatedCount": 1,
-    "validationRejected": 0,
-    "repairCount": 0,
-    "repairGeneratedCount": 0,
-    "validatedCount": 1,
-    "reviewedCount": 1,
-    "approvedCount": 1,
+    "validationRejected": 2,
+    "repairCount": 1,
+    "repairGeneratedCount": 1,
+    "validatedCount": 0,
+    "reviewedCount": 0,
+    "approvedCount": 0,
     "candidateResults": [
       {
         "layer": 0,
         "stage": "generated",
         "index": 0,
-        "date": "2020-12-19",
-        "title": "嫦娥五号任务月球样品交接仪式举行",
-        "sourceId": "s1",
-        "result": "validated"
-      }
-    ],
-    "reviewResults": [
+        "date": "2022-12-19",
+        "title": "大兴机场北线高速西延段与京雄高速支线通车",
+        "sourceId": "s5",
+        "result": "rejected",
+        "reason": "Evidence does not contain the actual historical date"
+      },
       {
         "layer": 0,
-        "date": "2020-12-19",
-        "title": "嫦娥五号任务月球样品交接仪式举行",
-        "approved": true
+        "stage": "repair",
+        "index": 0,
+        "date": "2022-12-19",
+        "title": "大兴机场北线高速西延段与京雄高速支线通车",
+        "sourceId": "s5",
+        "result": "rejected",
+        "reason": "Evidence does not contain the actual historical date"
       }
     ],
+    "reviewResults": [],
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 4,
+        "sourceUsed": 6,
         "generated": 1,
-        "validated": 1,
-        "approved": 1
+        "validated": 0,
+        "approved": 0
       }
     ],
     "modelCalls": 2,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-19T12:59:49+08:00",
-    "existingVerifiedCount": 10,
+    "attemptedAt": "2026-12-19T22:04:05+08:00",
+    "existingVerifiedCount": 11,
     "searchAttempted": 6,
     "searchSucceeded": 3,
-    "searchResults": 15,
+    "searchResults": 19,
     "sourceAttempted": 16,
-    "sourceReadable": 4,
+    "sourceReadable": 8,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -90,7 +94,15 @@
       },
       {
         "id": "s4",
-        "url": "https://tv.cctv.com/2018/12/19/VIDEh0GJ5VObiHgE8zKKzIei181219.shtml"
+        "url": "https://www.gz.gov.cn/zwfw/zxfw/jtfw/content/post_10600064.html"
+      },
+      {
+        "id": "s5",
+        "url": "https://www.beijing.gov.cn/ywdt/gzdt/202212/t20221219_2880561.html"
+      },
+      {
+        "id": "s6",
+        "url": "https://www.mot.gov.cn/"
       }
     ],
     "layers": [
@@ -98,10 +110,10 @@
         "name": "themes",
         "searchAttempted": 6,
         "searchSucceeded": 3,
-        "searchResults": 15,
+        "searchResults": 19,
         "sourceAttempted": 16,
-        "sourceReadable": 4,
-        "sourceUsed": 4,
+        "sourceReadable": 8,
+        "sourceUsed": 6,
         "searchErrors": [
           "DDGSException",
           "DDGSException",
@@ -109,12 +121,12 @@
         ],
         "sourceErrors": [
           {
-            "host": "ent.people.com.cn",
+            "host": "jtj.liaocheng.gov.cn",
             "type": "SSLError"
           },
           {
-            "host": "politics.people.com.cn",
-            "type": "SSLError"
+            "host": "jt.guizhou.gov.cn",
+            "type": "ConnectionError"
           },
           {
             "host": "ent.people.com.cn",
@@ -135,8 +147,8 @@
         ]
       }
     ],
-    "sourceUsed": 4,
+    "sourceUsed": 6,
     "publishedVerifiedCount": 11,
-    "completedAt": "2026-12-19T13:00:02+08:00"
+    "completedAt": "2026-12-19T22:04:24+08:00"
   }
 }
