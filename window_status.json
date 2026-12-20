@@ -50,13 +50,13 @@
     "modelCalls": 1,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-20T12:51:07+08:00",
+    "attemptedAt": "2026-12-20T22:26:58+08:00",
     "existingVerifiedCount": 4,
     "searchAttempted": 6,
     "searchSucceeded": 5,
-    "searchResults": 37,
+    "searchResults": 38,
     "sourceAttempted": 16,
-    "sourceReadable": 7,
+    "sourceReadable": 10,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -89,25 +89,29 @@
         "name": "themes",
         "searchAttempted": 6,
         "searchSucceeded": 5,
-        "searchResults": 37,
+        "searchResults": 38,
         "sourceAttempted": 16,
-        "sourceReadable": 7,
+        "sourceReadable": 10,
         "sourceUsed": 6,
         "searchErrors": [
           "DDGSException"
         ],
         "sourceErrors": [
           {
+            "host": "jx.news.cn",
+            "type": "ReadTimeout"
+          },
+          {
+            "host": "tj.news.cn",
+            "type": "ReadTimeout"
+          },
+          {
             "host": "gx.news.cn",
             "type": "ReadTimeout"
           },
           {
-            "host": "www.cnsa.gov.cn",
-            "type": "ConnectTimeout"
-          },
-          {
-            "host": "www.cqna.gov.cn",
-            "type": "ConnectionError"
+            "host": "gz.news.cn",
+            "type": "ReadTimeout"
           }
         ],
         "queries": [
@@ -122,6 +126,6 @@
     ],
     "sourceUsed": 6,
     "publishedVerifiedCount": 4,
-    "completedAt": "2026-12-20T12:51:33+08:00"
+    "completedAt": "2026-12-20T22:27:33+08:00"
   }
 }
