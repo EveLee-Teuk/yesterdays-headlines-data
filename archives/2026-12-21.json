@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-21",
+  "timezone": "Asia/Shanghai",
+  "status": "ready",
+  "events": [
+    {
+      "date": "2025-12-21",
+      "title": "G219昭苏至温宿公路西天山隧道平导洞出口端掘进任务完成",
+      "category": "民生",
+      "location": "新疆",
+      "summary": "据新疆维吾尔自治区交通运输厅消息，2025年12月21日，G219昭苏至温宿公路西天山隧道平导洞出口端掘进任务完成。该隧道属于纵贯天山的快速公路通道组成部分，建成后将强化新疆作为向西开放桥头堡的功能支点，为亚欧黄金通道提供新的高等级承载路径。",
+      "id": "history-316165c22da6d8d4",
+      "sources": [
+        {
+          "name": "jtyst.xinjiang.gov.cn",
+          "url": "https://jtyst.xinjiang.gov.cn/xjjtysj/mtkjt/202512/decfd8962bed4b5ab7520808f01b6370.shtml",
+          "date": "2025-12-21",
+          "evidence": "2025年12月21日，G219昭苏至温宿公路西天山隧道平导洞出口端掘进任务完成。"
+        }
+      ],
+      "reviewedAt": "2026-12-14",
+      "verification": "source-matched"
+    }
+  ]
+}

@@ -1,79 +1,25 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "timezone": "Asia/Shanghai",
   "status": "ready",
   "events": [
     {
-      "date": "1999-12-20",
-      "title": "中国政府恢复对澳门行使主权",
-      "category": "社会",
-      "location": "澳门",
-      "summary": "1999年12月20日，中国政府恢复对澳门行使主权，澳门重新纳入国家治理体系，开启历史发展新纪元，也成为世界观察“一国两制”伟大创举的窗口。",
-      "id": "history-cf6ebfee028772e2",
+      "date": "2025-12-21",
+      "title": "G219昭苏至温宿公路西天山隧道平导洞出口端掘进任务完成",
+      "category": "民生",
+      "location": "新疆",
+      "summary": "据新疆维吾尔自治区交通运输厅消息，2025年12月21日，G219昭苏至温宿公路西天山隧道平导洞出口端掘进任务完成。该隧道属于纵贯天山的快速公路通道组成部分，建成后将强化新疆作为向西开放桥头堡的功能支点，为亚欧黄金通道提供新的高等级承载路径。",
+      "id": "history-316165c22da6d8d4",
       "sources": [
         {
-          "name": "新华网",
-          "url": "https://www.news.cn/gangao/20241202/a5177a65aab440ff96901e3598f59e47/c.html",
-          "date": "1999-12-20",
-          "evidence": "1999年12月20日，中国政府恢复对澳门行使主权，澳门重新纳入国家治理体系，开启了历史发展的新纪元。"
+          "name": "jtyst.xinjiang.gov.cn",
+          "url": "https://jtyst.xinjiang.gov.cn/xjjtysj/mtkjt/202512/decfd8962bed4b5ab7520808f01b6370.shtml",
+          "date": "2025-12-21",
+          "evidence": "2025年12月21日，G219昭苏至温宿公路西天山隧道平导洞出口端掘进任务完成。"
         }
       ],
-      "reviewedAt": "2026-12-13",
-      "verification": "source-matched"
-    },
-    {
-      "date": "2012-12-20",
-      "title": "大亚湾中微子实验成果入选《科学》年度十大科学突破",
-      "category": "科技",
-      "location": "广东大亚湾",
-      "summary": "2012年12月20日，大亚湾中微子实验成果入选美国《科学》杂志评选的年度十大科学突破。该实验此前精确测量到中微子振荡几率，是中微子研究领域里程碑式成果，在国内外学术界引起强烈反响。",
-      "id": "history-2d241c8f699ef444",
-      "sources": [
-        {
-          "name": "ihep.cas.cn",
-          "url": "https://ihep.cas.cn/gk/lsyg/",
-          "date": "2012-12-20",
-          "evidence": "2012年12月20日，大亚湾中微子实验成果入选美国《科学》评选的年度十大科学突破。"
-        }
-      ],
-      "reviewedAt": "2026-12-13",
-      "verification": "source-matched"
-    },
-    {
-      "date": "2022-12-20",
-      "title": "白鹤滩水电站最后一台机组投入商业运行",
-      "category": "科技",
-      "location": "白鹤滩",
-      "summary": "2022年12月20日，哈电集团研制的白鹤滩右岸最后一台9号机组高质量投入商业运行。白鹤滩水电站是“西电东送”国家重大工程，年平均发电量约624亿千瓦时，每年可节约标煤约1968万吨。",
-      "id": "history-32af2fd04d777ba9",
-      "sources": [
-        {
-          "name": "新华网",
-          "url": "https://www.news.cn/politics/20261002/50f179c71e254d4ca991150d49786e6e/c.html",
-          "date": "2022-12-20",
-          "evidence": "到2022年12月20日最后一台9号机组高质量投入商业运行，哈电集团研制的白鹤滩右岸8台机组台台精品、件件一流。"
-        }
-      ],
-      "reviewedAt": "2026-12-13",
-      "verification": "source-matched"
-    },
-    {
-      "date": "2025-12-20",
-      "title": "全球首台商用超临界二氧化碳发电机组并网商运",
-      "category": "科技",
-      "location": "贵州六盘水",
-      "summary": "2025年12月20日，贵州六盘水首钢水钢集团内，全球首台商用超临界二氧化碳发电机组“超碳一号”成功并网商运，控制中心大屏显示最后一组数据达标。这标志着中国科学家在超临界二氧化碳发电技术领域完成“从0到1”的突破。",
-      "id": "history-94ca159068996a59",
-      "sources": [
-        {
-          "name": "新华网",
-          "url": "https://www.news.cn/tech/20260601/9071ed1302ee4ff1be462ae852fa3ee0/c.html",
-          "date": "2025-12-20",
-          "evidence": "2025年12月20日，贵州六盘水首钢水钢集团内，随着控制中心大屏显示最后一组数据达标，全球首台商用超临界二氧化碳发电机组“超碳一号”成功并网商运"
-        }
-      ],
-      "reviewedAt": "2026-12-13",
+      "reviewedAt": "2026-12-14",
       "verification": "source-matched"
     }
   ]

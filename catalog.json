@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "events": [
     {
       "date": "1893-11-29",
@@ -3433,6 +3433,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2018-12-28",
+      "title": "国家发展改革委批复高能同步辐射光源可行性研究报告",
+      "category": "科技",
+      "location": "北京",
+      "summary": "2018年12月28日，国家发展改革委批复了高能同步辐射光源（HEPS）国家重大科学基础设施可行性研究报告，为该装置后续建设提供了立项依据。",
+      "id": "history-7a55f6cfc2e853aa",
+      "sources": [
+        {
+          "name": "ihep.cas.cn",
+          "url": "https://ihep.cas.cn/gk/lsyg/",
+          "date": "2018-12-28",
+          "evidence": "2018年12月28日，国家发展改革委批复了高能同步辐射光源（HEPS）国家重大科学基础设施可行性研究报告。"
+        }
+      ],
+      "reviewedAt": "2026-12-21",
+      "verification": "source-matched"
+    },
+    {
       "date": "2019-09-16",
       "title": "北屯市双渠镇丰庆镇海川镇揭牌成立",
       "category": "社会",
@@ -4908,9 +4926,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-20",
-    "completedAt": "2026-12-20T22:27:33+08:00",
-    "sourceCount": 6,
+    "date": "2026-12-21",
+    "completedAt": "2026-12-21T03:58:53+08:00",
+    "sourceCount": 2,
     "addedCount": 0,
     "status": "ready"
   }
