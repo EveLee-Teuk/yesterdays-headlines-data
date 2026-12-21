@@ -1,22 +1,82 @@
 [
   {
-    "date": "2025-12-21",
-    "title": "G219昭苏至温宿公路西天山隧道平导洞出口端掘进任务完成",
-    "category": "民生",
-    "location": "新疆",
-    "summary": "据新疆维吾尔自治区交通运输厅消息，2025年12月21日，G219昭苏至温宿公路西天山隧道平导洞出口端掘进任务完成。该隧道属于纵贯天山的快速公路通道组成部分，建成后将强化新疆作为向西开放桥头堡的功能支点，为亚欧黄金通道提供新的高等级承载路径。",
-    "id": "history-316165c22da6d8d4",
+    "date": "1916-12-22",
+    "title": "蔡元培出任北京大学校长",
+    "category": "社会",
+    "location": "北京",
+    "summary": "1916年12月22日，蔡元培出任北京大学校长。他推行改革旧制、扶植社团、延聘名师等举措，聘请陈独秀、胡适、李大钊等新派人物，也聘任辜鸿铭、刘师培等旧派学者，倡导“思想自由，兼容并包”，使北大成为新文化运动的重要阵地。",
+    "id": "history-3e92ef4ae804e42c",
     "sources": [
       {
-        "name": "jtyst.xinjiang.gov.cn",
-        "url": "https://jtyst.xinjiang.gov.cn/xjjtysj/mtkjt/202512/decfd8962bed4b5ab7520808f01b6370.shtml",
-        "date": "2025-12-21",
-        "evidence": "2025年12月21日，G219昭苏至温宿公路西天山隧道平导洞出口端掘进任务完成。"
+        "name": "news.pku.edu.cn",
+        "url": "https://news.pku.edu.cn/info/2901/830281.htm",
+        "date": "1916-12-22",
+        "evidence": "1916年12月22日，北京大学迎来了一位新校长——蔡元培。"
       }
     ],
-    "reviewedAt": "2026-12-14",
+    "reviewedAt": "2026-12-15",
     "verification": "source-matched",
-    "year": 2025,
-    "subtitle": "2025年 新疆"
+    "year": 1916,
+    "subtitle": "1916年 北京"
+  },
+  {
+    "date": "1956-12-22",
+    "title": "中共中央同意征求十二年科技规划纲要修正草案意见",
+    "category": "科技",
+    "location": "北京",
+    "summary": "1956年12月22日，中共中央同意国务院科学规划委员会党组《关于征求〈1956－1967年科学技术发展远景规划纲要（修正草案）〉意见的报告》，为新中国科学技术长远发展作出规划安排。",
+    "id": "history-cea3a23f5ec19c73",
+    "sources": [
+      {
+        "name": "politics.gmw.cn",
+        "url": "https://politics.gmw.cn/2021-12/22/content_35396708.htm",
+        "date": "1956-12-22",
+        "evidence": "1956年 12月22日 中共中央同意国务院科学规划委员会党组《关于征求〈1956－1967年科学技术发展远景规划纲要（修正草案）〉意见的报告》。"
+      }
+    ],
+    "reviewedAt": "2026-12-22",
+    "verification": "source-matched",
+    "year": 1956,
+    "subtitle": "1956年 北京"
+  },
+  {
+    "date": "2018-12-22",
+    "title": "中国证券博物馆在上海揭牌成立",
+    "category": "社会",
+    "location": "上海",
+    "summary": "2018年12月22日，中国证券博物馆在上海原浦江饭店（前身礼查饭店）建筑内揭牌成立，该建筑为上海市优秀历史保护建筑，曾见证上海证券交易所开市等中国资本市场发展历程。",
+    "id": "history-f148971418bf7234",
+    "sources": [
+      {
+        "name": "topics.gmw.cn",
+        "url": "https://topics.gmw.cn/node_137985.htm",
+        "date": "2018-12-22",
+        "evidence": "直至1997年12月19日，上海证券交易所迁至陆家嘴上海证券大厦，中国证券博物馆则于2018年12月22日在此揭牌成立。"
+      }
+    ],
+    "reviewedAt": "2026-12-22",
+    "verification": "source-matched",
+    "year": 2018,
+    "subtitle": "2018年 上海"
+  },
+  {
+    "date": "2023-12-22",
+    "title": "北京公布琉璃河遗址人骨DNA研究成果",
+    "category": "科技",
+    "location": "北京",
+    "summary": "“考古北京（2023）——北京市最新考古研究成果发布会”召开，琉璃河遗址人骨DNA研究成果首次公布。研究人员对城北墓葬出土的9具人骨进行DNA检测，重建家族树，初步表明古代人群中存在近亲结婚现象，为理解西周燕国古代人群社会结构提供科学依据。",
+    "id": "history-f54bcd99bd505862",
+    "sources": [
+      {
+        "name": "央视网",
+        "url": "https://news.cctv.com/2023/12/22/ARTIM23On09iWsCnFSg5lQeF231222.shtml",
+        "date": "2023-12-22",
+        "evidence": "2023年12月22日 19:57:56 北京晚报 | 2023年12月22日 19:57:56 原标题：琉璃河遗址人骨DNA检测有新发现"
+      }
+    ],
+    "reviewedAt": "2026-12-15",
+    "verification": "source-matched",
+    "year": 2023,
+    "subtitle": "2023年 北京"
   }
 ]

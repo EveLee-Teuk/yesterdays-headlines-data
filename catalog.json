@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "events": [
     {
       "date": "1893-11-29",
@@ -633,6 +633,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "1956-12-22",
+      "title": "中共中央同意征求十二年科技规划纲要修正草案意见",
+      "category": "科技",
+      "location": "北京",
+      "summary": "1956年12月22日，中共中央同意国务院科学规划委员会党组《关于征求〈1956－1967年科学技术发展远景规划纲要（修正草案）〉意见的报告》，为新中国科学技术长远发展作出规划安排。",
+      "id": "history-cea3a23f5ec19c73",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/22/content_35396708.htm",
+          "date": "1956-12-22",
+          "evidence": "1956年 12月22日 中共中央同意国务院科学规划委员会党组《关于征求〈1956－1967年科学技术发展远景规划纲要（修正草案）〉意见的报告》。"
+        }
+      ],
+      "reviewedAt": "2026-12-22",
+      "verification": "source-matched"
+    },
+    {
       "date": "1957-10-15",
       "title": "武汉长江大桥正式通车",
       "category": "民生",
@@ -898,6 +916,24 @@
         }
       ],
       "reviewedAt": "2026-10-20",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1968-12-29",
+      "title": "南京长江大桥全面建成通车",
+      "category": "民生",
+      "location": "南京",
+      "summary": "1968年12月29日，南京长江大桥全面建成通车。该桥是当时中国自行设计建造的最大的铁路、公路两用桥，建成通车后连通长江两岸，改善了南北交通条件。",
+      "id": "history-b4de2178beab74cc",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/29/content_35412148.htm",
+          "date": "1968-12-29",
+          "evidence": "1968年 12月29日 南京长江大桥全面建成通车。这是当时中国自行设计建造的最大的铁路、公路两用桥。"
+        }
+      ],
+      "reviewedAt": "2026-12-22",
       "verification": "source-matched"
     },
     {
@@ -2339,6 +2375,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2005-12-29",
+      "title": "全国人大常委会决定废止农业税条例",
+      "category": "民生",
+      "location": "北京",
+      "summary": "2005年12月29日，十届全国人大常委会第十九次会议决定，自2006年1月1日起废止《中华人民共和国农业税条例》。在中国延续两千多年的农业税正式成为历史，农民负担进一步减轻。",
+      "id": "history-43d28d29ee4d5a9d",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/29/content_35412148.htm",
+          "date": "2005-12-29",
+          "evidence": "2005年 12月29日 十届全国人大常委会第十九次会议决定，自2006年1月1日起废止《中华人民共和国农业税条例》。在中国延续两千多年的农业税正式成为历史。"
+        }
+      ],
+      "reviewedAt": "2026-12-22",
+      "verification": "source-matched"
+    },
+    {
       "date": "2006-10-17",
       "title": "两岸农业合作论坛在博鳌举行",
       "category": "社会",
@@ -3430,6 +3484,24 @@
         }
       ],
       "reviewedAt": "2026-12-05",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2018-12-22",
+      "title": "中国证券博物馆在上海揭牌成立",
+      "category": "社会",
+      "location": "上海",
+      "summary": "2018年12月22日，中国证券博物馆在上海原浦江饭店（前身礼查饭店）建筑内揭牌成立，该建筑为上海市优秀历史保护建筑，曾见证上海证券交易所开市等中国资本市场发展历程。",
+      "id": "history-f148971418bf7234",
+      "sources": [
+        {
+          "name": "topics.gmw.cn",
+          "url": "https://topics.gmw.cn/node_137985.htm",
+          "date": "2018-12-22",
+          "evidence": "直至1997年12月19日，上海证券交易所迁至陆家嘴上海证券大厦，中国证券博物馆则于2018年12月22日在此揭牌成立。"
+        }
+      ],
+      "reviewedAt": "2026-12-22",
       "verification": "source-matched"
     },
     {
@@ -4601,6 +4673,42 @@
       "verification": "source-matched"
     },
     {
+      "date": "2024-12-29",
+      "title": "“探索三号”科考船在三亚入列",
+      "category": "科技",
+      "location": "海南三亚",
+      "summary": "2024年12月29日，我国自主设计建造的首艘深远海“科考+考古”船“探索三号”在海南三亚入列。该船入列后，中国载人深潜能力将从全海深拓展到全海域，为深海科考与考古提供新的平台支撑。",
+      "id": "history-7deae82a6b17859d",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/tech/20241229/9287e3e6903a41869e62be2f710e6f0b/c.html",
+          "date": "2024-12-29",
+          "evidence": "2024年12月29日，我国自主设计建造的首艘深远海“科考+考古”船“探索三号”在海南三亚入列，中国载人深潜能力将从全海深拓展到全海域。"
+        }
+      ],
+      "reviewedAt": "2026-12-22",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2024-12-29",
+      "title": "CR450动车组样车在北京发布",
+      "category": "科技",
+      "location": "北京",
+      "summary": "2024年12月29日，运营时速400公里的CR450动车组样车在北京发布。该动车组在CR400基础上实现技术突破，运行时速由350公里提升至400公里，试验时速达450公里，标志着CR450科技创新工程取得重大进展。",
+      "id": "history-b22f53ef4be88bbf",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/tech/20260226/97d96bbc25f2479aa7bdfa5f0b16474f/c.html",
+          "date": "2024-12-29",
+          "evidence": "2024年12月29日，运营时速400公里的CR450动车组样车在北京发布。"
+        }
+      ],
+      "reviewedAt": "2026-12-22",
+      "verification": "source-matched"
+    },
+    {
       "date": "2025-10-23",
       "title": "第22届中国计算机大会在哈尔滨开幕",
       "category": "科技",
@@ -4926,10 +5034,10 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-21",
-    "completedAt": "2026-12-21T13:25:34+08:00",
+    "date": "2026-12-22",
+    "completedAt": "2026-12-22T01:51:59+08:00",
     "sourceCount": 6,
-    "addedCount": 0,
+    "addedCount": 2,
     "status": "ready"
   }
 }
