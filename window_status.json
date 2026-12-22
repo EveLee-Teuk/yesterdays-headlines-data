@@ -29,59 +29,44 @@
   "todayAttempt": {
     "date": "2026-12-22",
     "outcome": "ready",
-    "generatedCount": 3,
+    "generatedCount": 2,
     "validationRejected": 0,
     "repairCount": 0,
     "repairGeneratedCount": 0,
-    "validatedCount": 3,
-    "reviewedCount": 3,
-    "approvedCount": 2,
+    "validatedCount": 2,
+    "reviewedCount": 2,
+    "approvedCount": 1,
     "candidateResults": [
       {
         "layer": 0,
         "stage": "generated",
         "index": 0,
         "date": "1981-12-22",
-        "title": "邓小平批示批准北京正负电子对撞机建设报告",
-        "sourceId": "s4",
+        "title": "邓小平批示赞成批准北京正负电子对撞机建设",
+        "sourceId": "s2",
         "result": "validated"
       },
       {
         "layer": 0,
         "stage": "generated",
         "index": 1,
-        "date": "1956-12-22",
-        "title": "中共中央同意征求十二年科技规划纲要修正草案意见",
-        "sourceId": "s4",
-        "result": "validated"
-      },
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 2,
-        "date": "2018-12-22",
-        "title": "中国证券博物馆在上海揭牌成立",
-        "sourceId": "s5",
+        "date": "2007-12-22",
+        "title": "石太客运专线太行山隧道全线贯通",
+        "sourceId": "s6",
         "result": "validated"
       }
     ],
     "reviewResults": [
       {
         "layer": 0,
-        "date": "1956-12-22",
-        "title": "中共中央同意征求十二年科技规划纲要修正草案意见",
-        "approved": true
-      },
-      {
-        "layer": 0,
         "date": "1981-12-22",
-        "title": "邓小平批示批准北京正负电子对撞机建设报告",
+        "title": "邓小平批示赞成批准北京正负电子对撞机建设",
         "approved": false
       },
       {
         "layer": 0,
-        "date": "2018-12-22",
-        "title": "中国证券博物馆在上海揭牌成立",
+        "date": "2007-12-22",
+        "title": "石太客运专线太行山隧道全线贯通",
         "approved": true
       }
     ],
@@ -89,16 +74,16 @@
       {
         "index": 0,
         "sourceUsed": 6,
-        "generated": 3,
-        "validated": 3,
-        "approved": 2
+        "generated": 2,
+        "validated": 2,
+        "approved": 1
       }
     ],
     "modelCalls": 2,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-22T01:51:46+08:00",
-    "existingVerifiedCount": 2,
+    "attemptedAt": "2026-12-22T14:37:22+08:00",
+    "existingVerifiedCount": 4,
     "searchAttempted": 6,
     "searchSucceeded": 4,
     "searchResults": 23,
@@ -112,23 +97,23 @@
       },
       {
         "id": "s2",
-        "url": "https://news.cctv.com/2023/12/22/ARTIM23On09iWsCnFSg5lQeF231222.shtml"
-      },
-      {
-        "id": "s3",
-        "url": "https://cpc.people.com.cn/GB/64162/64165/74856/75006/index.html"
-      },
-      {
-        "id": "s4",
         "url": "https://politics.gmw.cn/2021-12/22/content_35396708.htm"
       },
       {
-        "id": "s5",
+        "id": "s3",
         "url": "https://topics.gmw.cn/node_137985.htm"
       },
       {
+        "id": "s4",
+        "url": "https://news.cctv.com/2023/12/22/ARTIM23On09iWsCnFSg5lQeF231222.shtml"
+      },
+      {
+        "id": "s5",
+        "url": "https://www.mot.gov.cn/"
+      },
+      {
         "id": "s6",
-        "url": "https://difang.gmw.cn/fj/2026-09/21/content_39013336.htm"
+        "url": "https://www.nra.gov.cn/ztzl/hy/gcjs2023/"
       }
     ],
     "layers": [
@@ -141,24 +126,24 @@
         "sourceReadable": 7,
         "sourceUsed": 6,
         "searchErrors": [
-          "DDGSException",
+          "TimeoutException",
           "DDGSException"
         ],
         "sourceErrors": [
+          {
+            "host": "www.jiangcheng.gov.cn",
+            "type": "ConnectionError"
+          },
+          {
+            "host": "www.shaanxi.gov.cn",
+            "type": "ConnectionError"
+          },
           {
             "host": "ent.people.com.cn",
             "type": "SSLError"
           },
           {
-            "host": "politics.people.com.cn",
-            "type": "SSLError"
-          },
-          {
-            "host": "media.people.com.cn",
-            "type": "SSLError"
-          },
-          {
-            "host": "dangshi.people.com.cn",
+            "host": "ent.people.com.cn",
             "type": "SSLError"
           }
         ],
@@ -173,7 +158,7 @@
       }
     ],
     "sourceUsed": 6,
-    "publishedVerifiedCount": 4,
-    "completedAt": "2026-12-22T01:51:59+08:00"
+    "publishedVerifiedCount": 5,
+    "completedAt": "2026-12-22T14:38:09+08:00"
   }
 }

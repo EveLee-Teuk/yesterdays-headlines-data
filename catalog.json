@@ -2555,6 +2555,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2007-12-22",
+      "title": "石太客运专线太行山隧道全线贯通",
+      "category": "民生",
+      "location": "河北、山西",
+      "summary": "太行山特长隧道位于石太客运专线井陉北至阳泉北区间、河北与山西两省交界处，全长27.839公里，2005年6月11日开工，2007年12月22日全线贯通，是中国最长的铁路隧道。",
+      "id": "history-8397aa089c27d6d8",
+      "sources": [
+        {
+          "name": "www.nra.gov.cn",
+          "url": "https://www.nra.gov.cn/ztzl/hy/gcjs2023/",
+          "date": "2007-12-22",
+          "evidence": "太行山特长隧道位于石太客运专线井陉北-阳泉北区间，河北-山西两省交界处。它是目前中国最长的铁路隧道，全长27.839公里，开工于2005年6月11日，全线贯通于2007年12月22日。"
+        }
+      ],
+      "reviewedAt": "2026-12-22",
+      "verification": "source-matched"
+    },
+    {
       "date": "2007-12-23",
       "title": "BEPCII直线加速器技术性能通过现场测试",
       "category": "科技",
@@ -5035,9 +5053,9 @@
   ],
   "lastRun": {
     "date": "2026-12-22",
-    "completedAt": "2026-12-22T01:51:59+08:00",
+    "completedAt": "2026-12-22T14:38:09+08:00",
     "sourceCount": 6,
-    "addedCount": 2,
+    "addedCount": 1,
     "status": "ready"
   }
 }
