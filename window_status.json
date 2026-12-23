@@ -29,94 +29,32 @@
   "todayAttempt": {
     "date": "2026-12-23",
     "outcome": "ready",
-    "generatedCount": 4,
+    "generatedCount": 0,
     "validationRejected": 0,
     "repairCount": 0,
     "repairGeneratedCount": 0,
-    "validatedCount": 4,
-    "reviewedCount": 4,
-    "approvedCount": 1,
-    "candidateResults": [
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 0,
-        "date": "1999-12-23",
-        "title": "江泽民为《院士科普书系》作序提出弘扬科学精神",
-        "sourceId": "s2",
-        "result": "validated"
-      },
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 1,
-        "date": "2005-12-23",
-        "title": "中共中央、国务院印发深化文化体制改革意见",
-        "sourceId": "s2",
-        "result": "validated"
-      },
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 2,
-        "date": "2008-12-23",
-        "title": "中办转发海外高层次人才引进计划意见",
-        "sourceId": "s2",
-        "result": "validated"
-      },
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 3,
-        "date": "2025-12-23",
-        "title": "750千伏汉中输变电工程建成投运",
-        "sourceId": "s6",
-        "result": "validated"
-      }
-    ],
-    "reviewResults": [
-      {
-        "layer": 0,
-        "date": "1999-12-23",
-        "title": "江泽民为《院士科普书系》作序提出弘扬科学精神",
-        "approved": false
-      },
-      {
-        "layer": 0,
-        "date": "2005-12-23",
-        "title": "中共中央、国务院印发深化文化体制改革意见",
-        "approved": false
-      },
-      {
-        "layer": 0,
-        "date": "2008-12-23",
-        "title": "中办转发海外高层次人才引进计划意见",
-        "approved": false
-      },
-      {
-        "layer": 0,
-        "date": "2025-12-23",
-        "title": "750千伏汉中输变电工程建成投运",
-        "approved": true
-      }
-    ],
+    "validatedCount": 0,
+    "reviewedCount": 0,
+    "approvedCount": 0,
+    "candidateResults": [],
+    "reviewResults": [],
     "modelLayers": [
       {
         "index": 0,
         "sourceUsed": 6,
-        "generated": 4,
-        "validated": 4,
-        "approved": 1
+        "generated": 0,
+        "validated": 0,
+        "approved": 0
       }
     ],
-    "modelCalls": 2,
+    "modelCalls": 1,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-23T13:52:23+08:00",
-    "existingVerifiedCount": 6,
+    "attemptedAt": "2026-12-23T23:44:51+08:00",
+    "existingVerifiedCount": 7,
     "searchAttempted": 6,
     "searchSucceeded": 5,
-    "searchResults": 39,
+    "searchResults": 38,
     "sourceAttempted": 16,
     "sourceReadable": 9,
     "supplementalSearches": 0,
@@ -131,19 +69,19 @@
       },
       {
         "id": "s3",
-        "url": "https://www.xiongan.gov.cn/20260106/8a0aedeb54454c97ae4105308f8f9024/c.html"
+        "url": "https://www.hanzhong.gov.cn/hzszf/zwgk/zdjsxm/202612/8feeeb18b118475bbb0ee5ef7ecaf424.shtml"
       },
       {
         "id": "s4",
-        "url": "https://www.news.cn/politics/20261223/cb7617ea2c6a4964b4cb36fbaf376273/c.html"
+        "url": "https://www.xiongan.gov.cn/20260106/8a0aedeb54454c97ae4105308f8f9024/c.html"
       },
       {
         "id": "s5",
-        "url": "https://www.news.cn/liangzi/20261112/eade6252593d4488b8ed8994f03ececf/c.html"
+        "url": "https://www.news.cn/local/20261223/8c6832bbc28b4708bdc8450ab81fca7f/c.html"
       },
       {
         "id": "s6",
-        "url": "https://www.hanzhong.gov.cn/hzszf/zwgk/zdjsxm/202612/8feeeb18b118475bbb0ee5ef7ecaf424.shtml"
+        "url": "https://www.news.cn/fortune/20261223/73d44fcacd9047ab8cae145e4716e7ad/c.html"
       }
     ],
     "layers": [
@@ -151,31 +89,14 @@
         "name": "themes",
         "searchAttempted": 6,
         "searchSucceeded": 5,
-        "searchResults": 39,
+        "searchResults": 38,
         "sourceAttempted": 16,
         "sourceReadable": 9,
         "sourceUsed": 6,
         "searchErrors": [
           "DDGSException"
         ],
-        "sourceErrors": [
-          {
-            "host": "yn.news.cn",
-            "type": "ReadTimeout"
-          },
-          {
-            "host": "www.hebei.gov.cn",
-            "type": "ConnectionError"
-          },
-          {
-            "host": "gzw.gansu.gov.cn",
-            "type": "HTTPError"
-          },
-          {
-            "host": "ent.people.com.cn",
-            "type": "SSLError"
-          }
-        ],
+        "sourceErrors": [],
         "queries": [
           "\"12月23日\" 中国 科技 突破 成功 site:news.cn",
           "\"12月23日\" 中国 公共工程 建成 通车 site:gov.cn",
@@ -188,6 +109,6 @@
     ],
     "sourceUsed": 6,
     "publishedVerifiedCount": 7,
-    "completedAt": "2026-12-23T13:52:54+08:00"
+    "completedAt": "2026-12-23T23:45:07+08:00"
   }
 }
