@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "today": "2026-12-23",
+  "today": "2026-12-24",
   "retentionDays": 7,
   "dates": [
-    "2026-12-17",
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "lastRun": {
-    "date": "2026-12-23",
-    "completedAt": "2026-12-23T23:45:07+08:00",
-    "sourceCount": 6,
+    "date": "2026-12-24",
+    "completedAt": "2026-12-24T05:17:51+08:00",
+    "sourceCount": 4,
     "addedCount": 0,
     "status": "ready"
   },
   "lastAttempt": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "outcome": "ready",
-    "completedAt": "2026-12-23T23:45:07+08:00"
+    "completedAt": "2026-12-24T05:17:51+08:00"
   }
 }

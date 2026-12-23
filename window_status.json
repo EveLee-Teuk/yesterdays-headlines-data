@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "failedDates": [],
   "coveragePolicyVersion": 2,
   "restoredDates": [
-    "2026-12-17",
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "todayMinimumMet": true,
   "preparedReadyDates": [
-    "2026-12-24",
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "preparedMissingDates": [],
   "attemptedDates": [
-    "2026-12-23"
+    "2026-12-24"
   ],
   "historicalRetries": {},
   "todayAttempt": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "outcome": "ready",
     "generatedCount": 0,
     "validationRejected": 0,
@@ -41,7 +41,7 @@
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 6,
+        "sourceUsed": 4,
         "generated": 0,
         "validated": 0,
         "approved": 0
@@ -50,65 +50,73 @@
     "modelCalls": 1,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-23T23:44:51+08:00",
-    "existingVerifiedCount": 7,
+    "attemptedAt": "2026-12-24T05:17:24+08:00",
+    "existingVerifiedCount": 2,
     "searchAttempted": 6,
-    "searchSucceeded": 5,
-    "searchResults": 38,
+    "searchSucceeded": 2,
+    "searchResults": 13,
     "sourceAttempted": 16,
-    "sourceReadable": 9,
+    "sourceReadable": 4,
     "supplementalSearches": 0,
     "sources": [
       {
         "id": "s1",
-        "url": "https://ihep.cas.cn/gk/lsyg/"
+        "url": "https://politics.gmw.cn/2021-12/24/content_35403431.htm"
       },
       {
         "id": "s2",
-        "url": "https://politics.gmw.cn/2021-12/23/content_35400101.htm"
+        "url": "https://gmsn.gmw.cn/node_152314.htm"
       },
       {
         "id": "s3",
-        "url": "https://www.hanzhong.gov.cn/hzszf/zwgk/zdjsxm/202612/8feeeb18b118475bbb0ee5ef7ecaf424.shtml"
+        "url": "https://www.news.cn/tech/20241224/f7c08fce5c2b4f9190ae4f989b31a554/c.html"
       },
       {
         "id": "s4",
-        "url": "https://www.xiongan.gov.cn/20260106/8a0aedeb54454c97ae4105308f8f9024/c.html"
-      },
-      {
-        "id": "s5",
-        "url": "https://www.news.cn/local/20261223/8c6832bbc28b4708bdc8450ab81fca7f/c.html"
-      },
-      {
-        "id": "s6",
-        "url": "https://www.news.cn/fortune/20261223/73d44fcacd9047ab8cae145e4716e7ad/c.html"
+        "url": "https://www.news.cn/politics/2022-10/11/c_1129060682.htm"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 5,
-        "searchResults": 38,
+        "searchSucceeded": 2,
+        "searchResults": 13,
         "sourceAttempted": 16,
-        "sourceReadable": 9,
-        "sourceUsed": 6,
+        "sourceReadable": 4,
+        "sourceUsed": 4,
         "searchErrors": [
+          "DDGSException",
+          "DDGSException",
+          "DDGSException",
           "DDGSException"
         ],
-        "sourceErrors": [],
+        "sourceErrors": [
+          {
+            "host": "ah.news.cn",
+            "type": "ReadTimeout"
+          },
+          {
+            "host": "ws.cq.gov.cn",
+            "type": "ConnectionError"
+          },
+          {
+            "host": "www.shaanxi.gov.cn",
+            "type": "ConnectionError"
+          }
+        ],
         "queries": [
-          "\"12月23日\" 中国 科技 突破 成功 site:news.cn",
-          "\"12月23日\" 中国 公共工程 建成 通车 site:gov.cn",
-          "\"12月23日\" 中国 文化 体育 首次 site:people.com.cn",
-          "\"12月23日\" 中国 医疗 民生 开通 site:chinanews.com",
-          "\"12月23日\" 中国 教育 学校 成立 site:gmw.cn",
-          "\"12月23日\" 中国 历史上的今天 site:cctv.com"
+          "\"12月24日\" 中国 科技 突破 成功 site:news.cn",
+          "\"12月24日\" 中国 公共工程 建成 通车 site:gov.cn",
+          "\"12月24日\" 中国 文化 体育 首次 site:people.com.cn",
+          "\"12月24日\" 中国 医疗 民生 开通 site:chinanews.com",
+          "\"12月24日\" 中国 教育 学校 成立 site:gmw.cn",
+          "\"12月24日\" 中国 历史上的今天 site:cctv.com"
         ]
       }
     ],
-    "sourceUsed": 6,
-    "publishedVerifiedCount": 7,
-    "completedAt": "2026-12-23T23:45:07+08:00"
+    "sourceUsed": 4,
+    "publishedVerifiedCount": 2,
+    "completedAt": "2026-12-24T05:17:51+08:00"
   }
 }

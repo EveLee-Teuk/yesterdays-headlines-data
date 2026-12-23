@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "events": [
     {
       "date": "1893-11-29",
@@ -3433,6 +3433,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2015-12-31",
+      "title": "高海拔宇宙线观测站获批立项",
+      "category": "科技",
+      "location": "中国",
+      "summary": "2015年12月31日，国家重大科技基础设施“高海拔宇宙线观测站”由国家发改委批准立项。该观测站是用于宇宙线物理研究的大型科学装置，立项标志着这一重大科技基础设施进入建设推进阶段。",
+      "id": "history-8debb7e519cc8daa",
+      "sources": [
+        {
+          "name": "ihep.cas.cn",
+          "url": "https://ihep.cas.cn/gk/lsyg/",
+          "date": "2015-12-31",
+          "evidence": "2015年12月31日，国家重大科技基础设施“高海拔宇宙线观测站”由国家发改委批准立项。"
+        }
+      ],
+      "reviewedAt": "2026-12-24",
+      "verification": "source-matched"
+    },
+    {
       "date": "2016-10-19",
       "title": "神舟十一号与天宫二号成功对接",
       "category": "科技",
@@ -4349,6 +4367,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2022-12-31",
+      "title": "中国空间站全面建成",
+      "category": "科技",
+      "location": "中国",
+      "summary": "2022年12月31日，国家主席习近平在新年贺词中向全世界郑重宣布，中国空间站全面建成。中国载人航天工程完成“三步走”发展战略，空间站实现基本构型在轨组装，产品、原材料全部国产化，关键核心元器件100%自主可控。",
+      "id": "history-6a8e676e47297cb4",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/tech/20250811/e4117d2484ea48c8a8f95ae628f99b39/c.html",
+          "date": "2022-12-31",
+          "evidence": "2022年12月31日，习近平主席在新年贺词中向全世界郑重宣布：“中国空间站全面建成，我们的‘太空之家’遨游苍穹。”"
+        }
+      ],
+      "reviewedAt": "2026-12-24",
+      "verification": "source-matched"
+    },
+    {
       "date": "2023-10-02",
       "title": "雅万高铁正式启用",
       "category": "科技",
@@ -5178,9 +5214,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-23",
-    "completedAt": "2026-12-23T23:45:07+08:00",
-    "sourceCount": 6,
+    "date": "2026-12-24",
+    "completedAt": "2026-12-24T05:17:51+08:00",
+    "sourceCount": 4,
     "addedCount": 0,
     "status": "ready"
   }

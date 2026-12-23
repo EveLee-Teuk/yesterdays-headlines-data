@@ -1,142 +1,42 @@
 [
   {
-    "date": "1949-12-23",
-    "title": "第一次全国教育工作会议召开",
+    "date": "2005-12-24",
+    "title": "国务院发出深化农村义务教育经费保障机制改革通知",
+    "category": "民生",
+    "location": "全国",
+    "summary": "2005年12月24日，国务院发出《关于深化农村义务教育经费保障机制改革的通知》，部署深化农村义务教育经费保障机制改革。来源同时记载，2015年11月25日国务院又发出《关于进一步完善城乡义务教育经费保障机制的通知》。",
+    "id": "history-afca8f1ca842d9bb",
+    "sources": [
+      {
+        "name": "politics.gmw.cn",
+        "url": "https://politics.gmw.cn/2021-12/24/content_35403431.htm",
+        "date": "2005-12-24",
+        "evidence": "2005年 12月24日　国务院发出《关于深化农村义务教育经费保障机制改革的通知》。"
+      }
+    ],
+    "reviewedAt": "2026-12-17",
+    "verification": "source-matched",
+    "year": 2005,
+    "subtitle": "2005年 全国"
+  },
+  {
+    "date": "2024-12-24",
+    "title": "南通海门区第八届新教育科学创意嘉年华活动举行",
     "category": "社会",
-    "location": "北京",
-    "summary": "1949年12月23日至31日，第一次全国教育工作会议召开。会议提出教育必须为国家建设服务，学校必须为工农开门，明确了新中国教育工作的基本方向。",
-    "id": "history-9c45924820fed8ce",
+    "location": "江苏南通",
+    "summary": "2024年12月24日，江苏省南通市海门区第八届新教育科学创意嘉年华活动在海门科技馆举行。该活动属于面向学生的科学教育创意活动，来源仅记载活动举行的时间与地点。",
+    "id": "history-c1b23625b1f9faba",
     "sources": [
       {
-        "name": "politics.gmw.cn",
-        "url": "https://politics.gmw.cn/2021-12/23/content_35400101.htm",
-        "date": "1949-12-23",
-        "evidence": "1949年 12月23日－31日 第一次全国教育工作会议召开。会议提出教育必须为国家建设服务，学校必须为工农开门。"
+        "name": "gmsn.gmw.cn",
+        "url": "https://gmsn.gmw.cn/node_152314.htm",
+        "date": "2024-12-24",
+        "evidence": "2024年12月24日，江苏省南通市海门区第八届新教育科学创意嘉年华活动在海门科技馆隆重举行。"
       }
     ],
-    "reviewedAt": "2026-12-23",
+    "reviewedAt": "2026-12-17",
     "verification": "source-matched",
-    "year": 1949,
-    "subtitle": "1949年 北京"
-  },
-  {
-    "date": "1975-12-23",
-    "title": "周恩来、邓小平批准“七五三”工程启动",
-    "category": "科技",
-    "location": "北京",
-    "summary": "1975年12月23日，周恩来总理和邓小平副总理批准国家计委《关于加速器预制研究和建造问题的报告》，高能加速器预制研究“七五三”工程由此启动。",
-    "id": "history-fdb411f0eea2961e",
-    "sources": [
-      {
-        "name": "ihep.cas.cn",
-        "url": "https://ihep.cas.cn/gk/lsyg/",
-        "date": "1975-12-23",
-        "evidence": "1975年12月23日，周恩来总理和邓小平副总理批准国家计委的《关于加速器预制研究和建造问题的报告》，“七五三”工程启动。"
-      }
-    ],
-    "reviewedAt": "2026-12-16",
-    "verification": "source-matched",
-    "year": 1975,
-    "subtitle": "1975年 北京"
-  },
-  {
-    "date": "1978-12-23",
-    "title": "上海宝山钢铁总厂举行动工典礼",
-    "category": "民生",
-    "location": "上海",
-    "summary": "1978年12月23日，上海宝山钢铁总厂举行动工典礼。该厂一期、二期工程分别于1985年11月和1992年4月建成投产，三期工程于2001年5月通过竣工验收。",
-    "id": "history-9eb8e45995a3bad6",
-    "sources": [
-      {
-        "name": "politics.gmw.cn",
-        "url": "https://politics.gmw.cn/2021-12/23/content_35400101.htm",
-        "date": "1978-12-23",
-        "evidence": "1978年 12月23日 上海宝山钢铁总厂举行动工典礼。到1985年11月、1992年4月，一期、二期工程建成投产。2001年5月，三期工程通过竣工验收。"
-      }
-    ],
-    "reviewedAt": "2026-12-16",
-    "verification": "source-matched",
-    "year": 1978,
-    "subtitle": "1978年 上海"
-  },
-  {
-    "date": "2007-12-23",
-    "title": "BEPCII直线加速器技术性能通过现场测试",
-    "category": "科技",
-    "location": "北京",
-    "summary": "2007年12月23日，中科院基础局组织专家对BEPCII直线加速器技术性能进行现场测试，结果表明其总体和各系统性能全面达到设计要求，运行稳定可靠，机器性能达到同类装置国际先进水平。",
-    "id": "history-3ca47b0a683871a9",
-    "sources": [
-      {
-        "name": "ihep.cas.cn",
-        "url": "https://ihep.cas.cn/gk/lsyg/",
-        "date": "2007-12-23",
-        "evidence": "2007年12月23日，中科院基础局组织专家对BEPCII直线加速器的技术性能进行了现场测试。测试结果表明，BEPCII直线加速器的总体和各系统的性能全面达到设计要求"
-      }
-    ],
-    "reviewedAt": "2026-12-16",
-    "verification": "source-matched",
-    "year": 2007,
-    "subtitle": "2007年 北京"
-  },
-  {
-    "date": "2013-12-23",
-    "title": "嫦娥三号玉兔号粒子激发X射线谱仪首次加电成功",
-    "category": "科技",
-    "location": "月球",
-    "summary": "2013年12月23日，嫦娥三号玉兔号月球车的科学载荷粒子激发X射线谱仪在落月后首次加电成功，并完成月表标定打靶测试，设备工作稳定，性能指标与地面测试结果一致。",
-    "id": "history-ec9f7699b07f4fa1",
-    "sources": [
-      {
-        "name": "ihep.cas.cn",
-        "url": "https://ihep.cas.cn/gk/lsyg/",
-        "date": "2013-12-23",
-        "evidence": "2013年12月23日，嫦娥三号玉兔号月球车的科学载荷之一——粒子激发X射线谱仪在落月后首次加电成功，并完成了月表标定打靶测试。"
-      }
-    ],
-    "reviewedAt": "2026-12-16",
-    "verification": "source-matched",
-    "year": 2013,
-    "subtitle": "2013年 月球"
-  },
-  {
-    "date": "2025-12-23",
-    "title": "750千伏汉中输变电工程建成投运",
-    "category": "民生",
-    "location": "陕西汉中",
-    "summary": "2025年12月23日，国内首个南北纵向跨越秦岭的750千伏输变电工程——750千伏汉中输变电工程建成投运。该工程可大幅提升区域供电保障能力，年可减排二氧化碳约1500万吨。",
-    "id": "history-4042c07bf7d29550",
-    "sources": [
-      {
-        "name": "www.hanzhong.gov.cn",
-        "url": "https://www.hanzhong.gov.cn/hzszf/zwgk/zdjsxm/202612/8feeeb18b118475bbb0ee5ef7ecaf424.shtml",
-        "date": "2025-12-23",
-        "evidence": "2025年12月23日，国内首个南北纵向跨越秦岭的750千伏输变电工程——750千伏汉中输变电工程建成投运，大幅提升区域供电保障能力，年可减排二氧化碳约1500万吨。"
-      }
-    ],
-    "reviewedAt": "2026-12-23",
-    "verification": "source-matched",
-    "year": 2025,
-    "subtitle": "2025年 陕西汉中"
-  },
-  {
-    "date": "2025-12-23",
-    "title": "京雄高速二期项目主体工程建成",
-    "category": "民生",
-    "location": "河北涿州",
-    "summary": "2025年12月23日凌晨，京雄高速二期项目上跨京广高铁的两座各重1.6万吨转体桥完成转体对接，标志项目主体工程建成，为后续通车奠定基础。项目全长12.534公里，采用双向六车道标准。",
-    "id": "history-5467edec246395f9",
-    "sources": [
-      {
-        "name": "www.xiongan.gov.cn",
-        "url": "https://www.xiongan.gov.cn/20260106/8a0aedeb54454c97ae4105308f8f9024/c.html",
-        "date": "2025-12-23",
-        "evidence": "2025年12月23日0时40分，涿州市京雄高速公路支线义和庄枢纽至京港澳高速段（以下简称“京雄高速二期”）项目上跨京广高铁桥梁施工现场，两座各重达1.6万吨的转体桥，在牵引设备的精准操控下开始缓缓转动，65分钟后于京广高铁上方稳稳完成“牵手”对接。这标志着京雄高速二期项目主体工程顺利建成"
-      }
-    ],
-    "reviewedAt": "2026-12-16",
-    "verification": "source-matched",
-    "year": 2025,
-    "subtitle": "2025年 河北涿州"
+    "year": 2024,
+    "subtitle": "2024年 江苏南通"
   }
 ]
