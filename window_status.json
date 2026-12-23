@@ -18,11 +18,10 @@
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
-  ],
-  "preparedMissingDates": [
+    "2026-12-29",
     "2026-12-30"
   ],
+  "preparedMissingDates": [],
   "attemptedDates": [
     "2026-12-23"
   ],
@@ -30,20 +29,20 @@
   "todayAttempt": {
     "date": "2026-12-23",
     "outcome": "ready",
-    "generatedCount": 2,
+    "generatedCount": 4,
     "validationRejected": 0,
     "repairCount": 0,
     "repairGeneratedCount": 0,
-    "validatedCount": 2,
-    "reviewedCount": 2,
+    "validatedCount": 4,
+    "reviewedCount": 4,
     "approvedCount": 1,
     "candidateResults": [
       {
         "layer": 0,
         "stage": "generated",
         "index": 0,
-        "date": "1949-12-23",
-        "title": "第一次全国教育工作会议召开",
+        "date": "1999-12-23",
+        "title": "江泽民为《院士科普书系》作序提出弘扬科学精神",
         "sourceId": "s2",
         "result": "validated"
       },
@@ -51,45 +50,75 @@
         "layer": 0,
         "stage": "generated",
         "index": 1,
-        "date": "1999-12-23",
-        "title": "江泽民为《院士科普书系》作序提出弘扬科学精神",
+        "date": "2005-12-23",
+        "title": "中共中央、国务院印发深化文化体制改革意见",
         "sourceId": "s2",
+        "result": "validated"
+      },
+      {
+        "layer": 0,
+        "stage": "generated",
+        "index": 2,
+        "date": "2008-12-23",
+        "title": "中办转发海外高层次人才引进计划意见",
+        "sourceId": "s2",
+        "result": "validated"
+      },
+      {
+        "layer": 0,
+        "stage": "generated",
+        "index": 3,
+        "date": "2025-12-23",
+        "title": "750千伏汉中输变电工程建成投运",
+        "sourceId": "s6",
         "result": "validated"
       }
     ],
     "reviewResults": [
       {
         "layer": 0,
-        "date": "1949-12-23",
-        "title": "第一次全国教育工作会议召开",
-        "approved": true
-      },
-      {
-        "layer": 0,
         "date": "1999-12-23",
         "title": "江泽民为《院士科普书系》作序提出弘扬科学精神",
         "approved": false
+      },
+      {
+        "layer": 0,
+        "date": "2005-12-23",
+        "title": "中共中央、国务院印发深化文化体制改革意见",
+        "approved": false
+      },
+      {
+        "layer": 0,
+        "date": "2008-12-23",
+        "title": "中办转发海外高层次人才引进计划意见",
+        "approved": false
+      },
+      {
+        "layer": 0,
+        "date": "2025-12-23",
+        "title": "750千伏汉中输变电工程建成投运",
+        "approved": true
       }
     ],
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 3,
-        "generated": 2,
-        "validated": 2,
+        "sourceUsed": 6,
+        "generated": 4,
+        "validated": 4,
         "approved": 1
       }
     ],
     "modelCalls": 2,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-23T05:25:21+08:00",
-    "existingVerifiedCount": 5,
+    "attemptedAt": "2026-12-23T13:52:23+08:00",
+    "existingVerifiedCount": 6,
     "searchAttempted": 6,
-    "searchSucceeded": 3,
-    "searchResults": 23,
-    "sourceAttempted": 4,
-    "sourceReadable": 3,
+    "searchSucceeded": 5,
+    "searchResults": 39,
+    "sourceAttempted": 16,
+    "sourceReadable": 9,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -103,23 +132,50 @@
       {
         "id": "s3",
         "url": "https://www.xiongan.gov.cn/20260106/8a0aedeb54454c97ae4105308f8f9024/c.html"
+      },
+      {
+        "id": "s4",
+        "url": "https://www.news.cn/politics/20261223/cb7617ea2c6a4964b4cb36fbaf376273/c.html"
+      },
+      {
+        "id": "s5",
+        "url": "https://www.news.cn/liangzi/20261112/eade6252593d4488b8ed8994f03ececf/c.html"
+      },
+      {
+        "id": "s6",
+        "url": "https://www.hanzhong.gov.cn/hzszf/zwgk/zdjsxm/202612/8feeeb18b118475bbb0ee5ef7ecaf424.shtml"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 3,
-        "searchResults": 23,
-        "sourceAttempted": 4,
-        "sourceReadable": 3,
-        "sourceUsed": 3,
+        "searchSucceeded": 5,
+        "searchResults": 39,
+        "sourceAttempted": 16,
+        "sourceReadable": 9,
+        "sourceUsed": 6,
         "searchErrors": [
-          "DDGSException",
-          "DDGSException",
           "DDGSException"
         ],
-        "sourceErrors": [],
+        "sourceErrors": [
+          {
+            "host": "yn.news.cn",
+            "type": "ReadTimeout"
+          },
+          {
+            "host": "www.hebei.gov.cn",
+            "type": "ConnectionError"
+          },
+          {
+            "host": "gzw.gansu.gov.cn",
+            "type": "HTTPError"
+          },
+          {
+            "host": "ent.people.com.cn",
+            "type": "SSLError"
+          }
+        ],
         "queries": [
           "\"12月23日\" 中国 科技 突破 成功 site:news.cn",
           "\"12月23日\" 中国 公共工程 建成 通车 site:gov.cn",
@@ -130,8 +186,8 @@
         ]
       }
     ],
-    "sourceUsed": 3,
-    "publishedVerifiedCount": 6,
-    "completedAt": "2026-12-23T05:25:30+08:00"
+    "sourceUsed": 6,
+    "publishedVerifiedCount": 7,
+    "completedAt": "2026-12-23T13:52:54+08:00"
   }
 }

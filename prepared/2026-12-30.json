@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-30",
+  "timezone": "Asia/Shanghai",
+  "status": "ready",
+  "events": [
+    {
+      "date": "2000-12-30",
+      "title": "国家统计局宣布2000年国内生产总值首次突破1万亿美元",
+      "category": "民生",
+      "location": "北京",
+      "summary": "2000年12月30日，国家统计局宣布，2000年我国国内生产总值首次突破1万亿美元，国有大中型企业改革和三年脱困目标基本实现。",
+      "id": "history-8cc4d54b351562fb",
+      "sources": [
+        {
+          "name": "cpc.people.com.cn",
+          "url": "https://cpc.people.com.cn/GB/64162/64165/74856/75020/index.html",
+          "date": "2000-12-30",
+          "evidence": "2000年12月30日    国家统计局宣布，2000年我国国内生产总值首次突破1万亿美元，国有大中型企业改革和三年脱困目标基本实现。"
+        }
+      ],
+      "reviewedAt": "2026-12-23",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2002-12-30",
+      "title": "神舟四号无人飞船发射升空",
+      "category": "科技",
+      "location": "甘肃酒泉",
+      "summary": "2002年12月30日，神舟四号无人飞船在酒泉卫星发射中心由长征二号F运载火箭发射升空，飞船按计划进入预定轨道。",
+      "id": "history-bc9f97b5e7c27d42",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/tech/20261125/d46374e7422e4d9a9c04213487f8ef32/c.html",
+          "date": "2002-12-30",
+          "evidence": "2002年12月30日，神舟四号无人飞船在酒泉卫星发射中心由长征二号F运载火箭发射升空。飞船按计划进入预定轨道。"
+        }
+      ],
+      "reviewedAt": "2026-12-23",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2004-12-30",
+      "title": "西气东输工程全线建成并正式运营",
+      "category": "民生",
+      "location": "新疆轮南至上海",
+      "summary": "2004年12月30日，西气东输工程（新疆轮南至上海）全线建成并正式运营。该工程全长约4000公里，设计年输气量120亿立方米。",
+      "id": "history-4a81e7cf2705e62e",
+      "sources": [
+        {
+          "name": "cpc.people.com.cn",
+          "url": "https://cpc.people.com.cn/GB/64162/64165/74856/75020/index.html",
+          "date": "2004-12-30",
+          "evidence": "2004年12月30日   西气东输工程（新疆轮南至上海）全线建成并正式运营。该工程全长约4000公里，设计年输气量120亿立方米。"
+        }
+      ],
+      "reviewedAt": "2026-12-23",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2024-12-30",
+      "title": "中国载人航天工程办公室首次公开发布空间站科研应用进展报告",
+      "category": "科技",
+      "location": "北京",
+      "summary": "2024年12月30日，中国载人航天工程办公室首次公开发布《中国空间站科学研究与应用进展报告》（2024年），对两年来中国空间站科学研究与应用进展进行系统性总结。报告显示，截至2024年12月1日，空间站已在轨实施181项科学与应用项目。",
+      "id": "history-8ba390e65e36551b",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/milpro/20241231/ef26f2ef0cea499daf20b6c1bca40251/c.html",
+          "date": "2024-12-30",
+          "evidence": "2024年12月30日，在即将迎来中国空间站全面建成两周年之际，中国载人航天工程办公室首次公开发布《中国空间站科学研究与应用进展报告》（2024年）"
+        }
+      ],
+      "reviewedAt": "2026-12-23",
+      "verification": "source-matched"
+    }
+  ]
+}

@@ -96,6 +96,24 @@
     },
     {
       "date": "2025-12-23",
+      "title": "750千伏汉中输变电工程建成投运",
+      "category": "民生",
+      "location": "陕西汉中",
+      "summary": "2025年12月23日，国内首个南北纵向跨越秦岭的750千伏输变电工程——750千伏汉中输变电工程建成投运。该工程可大幅提升区域供电保障能力，年可减排二氧化碳约1500万吨。",
+      "id": "history-4042c07bf7d29550",
+      "sources": [
+        {
+          "name": "www.hanzhong.gov.cn",
+          "url": "https://www.hanzhong.gov.cn/hzszf/zwgk/zdjsxm/202612/8feeeb18b118475bbb0ee5ef7ecaf424.shtml",
+          "date": "2025-12-23",
+          "evidence": "2025年12月23日，国内首个南北纵向跨越秦岭的750千伏输变电工程——750千伏汉中输变电工程建成投运，大幅提升区域供电保障能力，年可减排二氧化碳约1500万吨。"
+        }
+      ],
+      "reviewedAt": "2026-12-23",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2025-12-23",
       "title": "京雄高速二期项目主体工程建成",
       "category": "民生",
       "location": "河北涿州",
