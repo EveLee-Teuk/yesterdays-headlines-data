@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "failedDates": [],
   "coveragePolicyVersion": 2,
   "restoredDates": [
-    "2026-12-18",
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
   ],
   "todayMinimumMet": true,
   "preparedReadyDates": [
-    "2026-12-25",
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "preparedMissingDates": [],
   "attemptedDates": [
-    "2026-12-24"
+    "2026-12-25"
   ],
   "historicalRetries": {},
   "todayAttempt": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "outcome": "ready",
     "generatedCount": 0,
     "validationRejected": 0,
@@ -41,7 +41,7 @@
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 6,
+        "sourceUsed": 5,
         "generated": 0,
         "validated": 0,
         "approved": 0
@@ -50,91 +50,80 @@
     "modelCalls": 1,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-24T23:39:12+08:00",
-    "existingVerifiedCount": 2,
+    "attemptedAt": "2026-12-25T05:15:23+08:00",
+    "existingVerifiedCount": 4,
     "searchAttempted": 6,
-    "searchSucceeded": 4,
-    "searchResults": 29,
+    "searchSucceeded": 6,
+    "searchResults": 34,
     "sourceAttempted": 16,
-    "sourceReadable": 6,
+    "sourceReadable": 5,
     "supplementalSearches": 0,
     "sources": [
       {
         "id": "s1",
-        "url": "https://politics.gmw.cn/2021-12/24/content_35403431.htm"
+        "url": "https://ihep.cas.cn/gk/lsyg/"
       },
       {
         "id": "s2",
-        "url": "https://gmsn.gmw.cn/node_152314.htm"
+        "url": "https://nao.cas.cn/ndw/dsj/202203/t20220330_6409779.html"
       },
       {
         "id": "s3",
-        "url": "https://jtyst.yn.gov.cn/xyxw/202612/t20261224_4402284.html"
+        "url": "https://cpc.people.com.cn/GB/64162/64165/74856/75014/index.html"
       },
       {
         "id": "s4",
-        "url": "https://www.ndrc.gov.cn/"
+        "url": "https://www.news.cn/auto/20251231/c1ad371196794dc289c5a6966750c195/c.html"
       },
       {
         "id": "s5",
-        "url": "https://cpc.people.com.cn/GB/64162/64165/74856/75013/index.html"
-      },
-      {
-        "id": "s6",
-        "url": "https://data.people.com.cn/rmrb/s?qs={\"obs\":[{\"fld\":\"dataTime\",\"drt\":\"DESC\"}]}&type=2"
+        "url": "https://www.chinanews.com/cj/2026/12-22/10752975.shtml"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 4,
-        "searchResults": 29,
+        "searchSucceeded": 6,
+        "searchResults": 34,
         "sourceAttempted": 16,
-        "sourceReadable": 6,
-        "sourceUsed": 6,
-        "searchErrors": [
-          "DDGSException",
-          "DDGSException"
-        ],
+        "sourceReadable": 5,
+        "sourceUsed": 5,
+        "searchErrors": [],
         "sourceErrors": [
           {
-            "host": "ws.cq.gov.cn",
-            "type": "ConnectionError"
+            "host": "gx.news.cn",
+            "type": "ReadTimeout"
           },
           {
-            "host": "www.shaanxi.gov.cn",
-            "type": "ConnectionError"
+            "host": "www.wugang.gov.cn",
+            "type": "HTTPError"
           },
           {
-            "host": "www.sasac.gov.cn",
-            "type": "ConnectionError"
-          },
-          {
-            "host": "ent.people.com.cn",
+            "host": "yjt.hunan.gov.cn",
             "type": "SSLError"
           },
           {
-            "host": "ent.people.com.cn",
-            "type": "SSLError"
+            "host": "www.fushan.gov.cn",
+            "type": "ConnectTimeout"
           },
           {
-            "host": "edu.people.com.cn",
-            "type": "SSLError"
+            "host": "admin.cq.gov.cn",
+            "type": "ConnectionError"
           }
         ],
         "queries": [
-          "\"12月24日\" 中国 科技 突破 成功 site:news.cn",
-          "\"12月24日\" 中国 公共工程 建成 通车 site:gov.cn",
-          "\"12月24日\" 中国 文化 体育 首次 site:people.com.cn",
-          "\"12月24日\" 中国 医疗 民生 开通 site:chinanews.com",
-          "\"12月24日\" 中国 教育 学校 成立 site:gmw.cn",
-          "\"12月24日\" 中国 历史上的今天 site:cctv.com"
+          "\"12月25日\" 中国 科技 突破 成功 site:news.cn",
+          "\"12月25日\" 中国 公共工程 建成 通车 site:gov.cn",
+          "\"12月25日\" 中国 文化 体育 首次 site:people.com.cn",
+          "\"12月25日\" 中国 医疗 民生 开通 site:chinanews.com",
+          "\"12月25日\" 中国 教育 学校 成立 site:gmw.cn",
+          "\"12月25日\" 中国 历史上的今天 site:cctv.com"
         ]
       }
     ],
-    "sourceUsed": 6,
-    "publishedVerifiedCount": 2,
-    "completedAt": "2026-12-24T23:39:38+08:00"
+    "sourceUsed": 5,
+    "publishedVerifiedCount": 4,
+    "completedAt": "2026-12-25T05:15:49+08:00"
   }
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "events": [
     {
       "date": "1893-11-29",
@@ -54,6 +54,24 @@
         }
       ],
       "reviewedAt": "2026-12-15",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1923-01-01",
+      "title": "广东海丰县农会成立",
+      "category": "社会",
+      "location": "广东海丰",
+      "summary": "1923年1月1日，广东海丰县农会成立，这是我国第一个县农会，内设教育、卫生、财政、农业、仲裁等部，彭湃任会长，会员约10万人，占海丰全县人口的四分之一。",
+      "id": "history-df6da6328f109ad5",
+      "sources": [
+        {
+          "name": "cpc.people.com.cn",
+          "url": "https://cpc.people.com.cn/GB/64162/64165/76621/76622/index.html",
+          "date": "1923-01-01",
+          "evidence": "1923年1月1日　广东海丰县农会成立。这是我国第一个县农会，内设教育、卫生、财政、农业、仲裁等部。"
+        }
+      ],
+      "reviewedAt": "2026-12-25",
       "verification": "source-matched"
     },
     {
@@ -522,6 +540,24 @@
         }
       ],
       "reviewedAt": "2026-11-16",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1953-01-01",
+      "title": "我国开始执行第一个五年计划",
+      "category": "民生",
+      "location": "全国",
+      "summary": "1953年1月1日，我国开始执行发展国民经济的第一个五年计划，标志着国家进入有计划的大规模经济建设时期。",
+      "id": "history-fed2d8988a0e783b",
+      "sources": [
+        {
+          "name": "cpc.people.com.cn",
+          "url": "https://cpc.people.com.cn/GB/64162/64165/76621/76622/index.html",
+          "date": "1953-01-01",
+          "evidence": "1953年1月1日　我国开始执行发展国民经济的第一个五年计划。"
+        }
+      ],
+      "reviewedAt": "2026-12-25",
       "verification": "source-matched"
     },
     {
@@ -1170,6 +1206,24 @@
         }
       ],
       "reviewedAt": "2026-12-16",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1979-01-01",
+      "title": "全国人大常委会发表《告台湾同胞书》",
+      "category": "社会",
+      "location": "北京",
+      "summary": "1979年1月1日，全国人大常委会发表《告台湾同胞书》，指出实现中国的统一是人心所向、大势所趋，并建议双方首先结束军事对峙状态，尽快实现通航通邮，发展贸易，进行经济交流。",
+      "id": "history-4fb69a6ccc6d14e5",
+      "sources": [
+        {
+          "name": "cpc.people.com.cn",
+          "url": "https://cpc.people.com.cn/GB/64162/64165/76621/76622/index.html",
+          "date": "1979-01-01",
+          "evidence": "1979年1月1日　全国人大常委会发表《告台湾同胞书》，指出：实现中国的统一，是人心所向，大势所趋。"
+        }
+      ],
+      "reviewedAt": "2026-12-25",
       "verification": "source-matched"
     },
     {
@@ -1870,6 +1924,24 @@
         }
       ],
       "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1997-01-01",
+      "title": "人民网正式上线",
+      "category": "社会",
+      "location": "北京",
+      "summary": "1997年1月1日，人民网正式上线。人民网是《人民日报》建设的大型网上信息交互平台，也是人民日报社控股的传媒文化上市公司，为国际互联网上最大的综合性网络媒体之一。",
+      "id": "history-4d2d264812e653eb",
+      "sources": [
+        {
+          "name": "人民网",
+          "url": "https://www.people.com.cn/",
+          "date": "1997-01-01",
+          "evidence": "1997年1月1日，人民网正式上线。"
+        }
+      ],
+      "reviewedAt": "2026-12-25",
       "verification": "source-matched"
     },
     {
@@ -5214,9 +5286,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-24",
-    "completedAt": "2026-12-24T23:39:38+08:00",
-    "sourceCount": 6,
+    "date": "2026-12-25",
+    "completedAt": "2026-12-25T05:15:49+08:00",
+    "sourceCount": 5,
     "addedCount": 0,
     "status": "ready"
   }

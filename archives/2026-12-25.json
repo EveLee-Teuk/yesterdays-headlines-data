@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-25",
+  "timezone": "Asia/Shanghai",
+  "status": "ready",
+  "events": [
+    {
+      "date": "1970-12-25",
+      "title": "中共中央批准兴建长江葛洲坝水利枢纽工程",
+      "category": "民生",
+      "location": "湖北宜昌",
+      "summary": "1970年12月25日，中共中央批准兴建长江葛洲坝水利枢纽工程。该工程于1989年1月全部建成。",
+      "id": "history-3bb35ef474758729",
+      "sources": [
+        {
+          "name": "cpc.people.com.cn",
+          "url": "https://cpc.people.com.cn/GB/64162/64165/74856/75014/index.html",
+          "date": "1970-12-25",
+          "evidence": "1970年12月25日　中共中央批准兴建长江葛洲坝水利枢纽工程。1989年１月，工程全部建成。"
+        }
+      ],
+      "reviewedAt": "2026-12-18",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1988-12-25",
+      "title": "中共中央发出《关于改革和加强中小学德育工作的通知》",
+      "category": "社会",
+      "location": "全国",
+      "summary": "1988年12月25日，中共中央发出《关于改革和加强中小学德育工作的通知》，提出中小学德育工作以爱祖国、爱人民、爱劳动、爱科学、爱社会主义为基本内容，以培养遵纪守法的好公民为基本任务。",
+      "id": "history-96f7e033f765b682",
+      "sources": [
+        {
+          "name": "cpc.people.com.cn",
+          "url": "https://cpc.people.com.cn/GB/64162/64165/74856/75014/index.html",
+          "date": "1988-12-25",
+          "evidence": "1988年12月25日　中共中央发出《关于改革和加强中小学德育工作的通知》。《通知》指出：中小学德育工作，要以爱祖国、爱人民、爱劳动、爱科学、爱社会主义为基本内容，以把全体学生培养成为爱国的具有社会公德、文明行为习惯的遵纪守法的好公民为基本任务。"
+        }
+      ],
+      "reviewedAt": "2026-12-18",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2006-12-25",
+      "title": "BEPCII开始为用户提供同步辐射光",
+      "category": "科技",
+      "location": "北京",
+      "summary": "北京正负电子对撞机重大改造工程（BEPCII）于2006年12月25日正式开始为用户提供同步辐射光，按计划实现了年底为同步辐射用户供束的目标，完成了第二阶段任务。",
+      "id": "history-58345aa9ba6ce847",
+      "sources": [
+        {
+          "name": "ihep.cas.cn",
+          "url": "https://ihep.cas.cn/gk/lsyg/",
+          "date": "2006-12-25",
+          "evidence": "2006年12月25日，BEPCII正式开始为用户提供同步辐射光，按计划实现了年底为同步辐射用户供束的目标，圆满完成了第二阶段的任务。"
+        }
+      ],
+      "reviewedAt": "2026-12-18",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2013-12-25",
+      "title": "嫦娥三号粒子激发X射线谱仪完成首次月面元素就位分析",
+      "category": "科技",
+      "location": "月球",
+      "summary": "2013年12月25日，嫦娥三号玉兔号月球车搭载的粒子激发X射线谱仪完成首次月面元素就位分析，从探测能谱中识别出11种月球主量和微量元素，能谱分辨达到国际先进水平。",
+      "id": "history-4adb95d8ac379837",
+      "sources": [
+        {
+          "name": "ihep.cas.cn",
+          "url": "https://ihep.cas.cn/gk/lsyg/",
+          "date": "2013-12-25",
+          "evidence": "2013年12月25日，粒子激发X射线谱仪完成了首次月面元素的就位分析。从探测能谱中识别出11种月球主量(Mg、Al、Si、K、Ca、Ti、Cr和Fe)和微量(Sr、Y和Zr)元素，能谱分辨( ~135eV@5.9keV )达到国际先进水平。"
+        }
+      ],
+      "reviewedAt": "2026-12-18",
+      "verification": "source-matched"
+    }
+  ]
+}
