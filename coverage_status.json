@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T05:18:17+08:00",
+  "updatedAt": "2026-12-24T13:57:20+08:00",
   "upcomingDates": [
     "2026-12-25",
     "2026-12-26",
@@ -21,9 +21,7 @@
     "2026-12-31"
   ],
   "missingDates": [],
-  "attemptedDates": [
-    "2026-12-31"
-  ],
+  "attemptedDates": [],
   "failedDates": [],
   "calendarCoveredDays": 103,
   "calendarTotalDays": 366,

@@ -41,7 +41,7 @@
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 4,
+        "sourceUsed": 6,
         "generated": 0,
         "validated": 0,
         "approved": 0
@@ -50,13 +50,13 @@
     "modelCalls": 1,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-24T05:17:24+08:00",
+    "attemptedAt": "2026-12-24T13:56:24+08:00",
     "existingVerifiedCount": 2,
     "searchAttempted": 6,
-    "searchSucceeded": 2,
-    "searchResults": 13,
+    "searchSucceeded": 6,
+    "searchResults": 40,
     "sourceAttempted": 16,
-    "sourceReadable": 4,
+    "sourceReadable": 8,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -69,31 +69,38 @@
       },
       {
         "id": "s3",
-        "url": "https://www.news.cn/tech/20241224/f7c08fce5c2b4f9190ae4f989b31a554/c.html"
+        "url": "https://www.news.cn/tech/20261224/fcb2f925a08c40a78ccf69127ef24ff0/c.html"
       },
       {
         "id": "s4",
-        "url": "https://www.news.cn/politics/2022-10/11/c_1129060682.htm"
+        "url": "https://www.news.cn/politics/20261224/1bc590e105d4446e995c64963de66ac8/c.html"
+      },
+      {
+        "id": "s5",
+        "url": "https://www.news.cn/tech/20241224/f7c08fce5c2b4f9190ae4f989b31a554/c.html"
+      },
+      {
+        "id": "s6",
+        "url": "https://js.news.cn/news/jsyw/"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 2,
-        "searchResults": 13,
+        "searchSucceeded": 6,
+        "searchResults": 40,
         "sourceAttempted": 16,
-        "sourceReadable": 4,
-        "sourceUsed": 4,
-        "searchErrors": [
-          "DDGSException",
-          "DDGSException",
-          "DDGSException",
-          "DDGSException"
-        ],
+        "sourceReadable": 8,
+        "sourceUsed": 6,
+        "searchErrors": [],
         "sourceErrors": [
           {
             "host": "ah.news.cn",
+            "type": "ReadTimeout"
+          },
+          {
+            "host": "tj.news.cn",
             "type": "ReadTimeout"
           },
           {
@@ -115,8 +122,8 @@
         ]
       }
     ],
-    "sourceUsed": 4,
+    "sourceUsed": 6,
     "publishedVerifiedCount": 2,
-    "completedAt": "2026-12-24T05:17:51+08:00"
+    "completedAt": "2026-12-24T13:57:20+08:00"
   }
 }
