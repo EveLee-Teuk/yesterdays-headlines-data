@@ -50,13 +50,13 @@
     "modelCalls": 1,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-24T13:56:24+08:00",
+    "attemptedAt": "2026-12-24T23:39:12+08:00",
     "existingVerifiedCount": 2,
     "searchAttempted": 6,
-    "searchSucceeded": 6,
-    "searchResults": 40,
+    "searchSucceeded": 4,
+    "searchResults": 29,
     "sourceAttempted": 16,
-    "sourceReadable": 8,
+    "sourceReadable": 6,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -69,40 +69,35 @@
       },
       {
         "id": "s3",
-        "url": "https://www.news.cn/tech/20261224/fcb2f925a08c40a78ccf69127ef24ff0/c.html"
+        "url": "https://jtyst.yn.gov.cn/xyxw/202612/t20261224_4402284.html"
       },
       {
         "id": "s4",
-        "url": "https://www.news.cn/politics/20261224/1bc590e105d4446e995c64963de66ac8/c.html"
+        "url": "https://www.ndrc.gov.cn/"
       },
       {
         "id": "s5",
-        "url": "https://www.news.cn/tech/20241224/f7c08fce5c2b4f9190ae4f989b31a554/c.html"
+        "url": "https://cpc.people.com.cn/GB/64162/64165/74856/75013/index.html"
       },
       {
         "id": "s6",
-        "url": "https://js.news.cn/news/jsyw/"
+        "url": "https://data.people.com.cn/rmrb/s?qs={\"obs\":[{\"fld\":\"dataTime\",\"drt\":\"DESC\"}]}&type=2"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 6,
-        "searchResults": 40,
+        "searchSucceeded": 4,
+        "searchResults": 29,
         "sourceAttempted": 16,
-        "sourceReadable": 8,
+        "sourceReadable": 6,
         "sourceUsed": 6,
-        "searchErrors": [],
+        "searchErrors": [
+          "DDGSException",
+          "DDGSException"
+        ],
         "sourceErrors": [
-          {
-            "host": "ah.news.cn",
-            "type": "ReadTimeout"
-          },
-          {
-            "host": "tj.news.cn",
-            "type": "ReadTimeout"
-          },
           {
             "host": "ws.cq.gov.cn",
             "type": "ConnectionError"
@@ -110,6 +105,22 @@
           {
             "host": "www.shaanxi.gov.cn",
             "type": "ConnectionError"
+          },
+          {
+            "host": "www.sasac.gov.cn",
+            "type": "ConnectionError"
+          },
+          {
+            "host": "ent.people.com.cn",
+            "type": "SSLError"
+          },
+          {
+            "host": "ent.people.com.cn",
+            "type": "SSLError"
+          },
+          {
+            "host": "edu.people.com.cn",
+            "type": "SSLError"
           }
         ],
         "queries": [
@@ -124,6 +135,6 @@
     ],
     "sourceUsed": 6,
     "publishedVerifiedCount": 2,
-    "completedAt": "2026-12-24T13:57:20+08:00"
+    "completedAt": "2026-12-24T23:39:38+08:00"
   }
 }
