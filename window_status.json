@@ -29,34 +29,81 @@
   "todayAttempt": {
     "date": "2026-12-25",
     "outcome": "ready",
-    "generatedCount": 0,
+    "generatedCount": 3,
     "validationRejected": 0,
     "repairCount": 0,
     "repairGeneratedCount": 0,
-    "validatedCount": 0,
-    "reviewedCount": 0,
-    "approvedCount": 0,
-    "candidateResults": [],
-    "reviewResults": [],
+    "validatedCount": 3,
+    "reviewedCount": 3,
+    "approvedCount": 3,
+    "candidateResults": [
+      {
+        "layer": 0,
+        "stage": "generated",
+        "index": 0,
+        "date": "1954-12-25",
+        "title": "康藏公路和青藏公路全线通车",
+        "sourceId": "s5",
+        "result": "validated"
+      },
+      {
+        "layer": 0,
+        "stage": "generated",
+        "index": 1,
+        "date": "2016-12-25",
+        "title": "全国人大常委会通过《中华人民共和国公共文化服务保障法》",
+        "sourceId": "s5",
+        "result": "validated"
+      },
+      {
+        "layer": 0,
+        "stage": "generated",
+        "index": 2,
+        "date": "2002-12-25",
+        "title": "国家计委办公会审议通过BEPCII项目建议书",
+        "sourceId": "s1",
+        "result": "validated"
+      }
+    ],
+    "reviewResults": [
+      {
+        "layer": 0,
+        "date": "1954-12-25",
+        "title": "康藏公路和青藏公路全线通车",
+        "approved": true
+      },
+      {
+        "layer": 0,
+        "date": "2002-12-25",
+        "title": "国家计委办公会审议通过BEPCII项目建议书",
+        "approved": true
+      },
+      {
+        "layer": 0,
+        "date": "2016-12-25",
+        "title": "全国人大常委会通过《中华人民共和国公共文化服务保障法》",
+        "approved": true
+      }
+    ],
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 5,
-        "generated": 0,
-        "validated": 0,
-        "approved": 0
+        "sourceUsed": 6,
+        "generated": 3,
+        "validated": 3,
+        "approved": 3
       }
     ],
-    "modelCalls": 1,
+    "modelCalls": 2,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-25T05:15:23+08:00",
+    "attemptedAt": "2026-12-25T13:50:49+08:00",
     "existingVerifiedCount": 4,
     "searchAttempted": 6,
-    "searchSucceeded": 6,
-    "searchResults": 34,
+    "searchSucceeded": 3,
+    "searchResults": 15,
     "sourceAttempted": 16,
-    "sourceReadable": 5,
+    "sourceReadable": 9,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -73,43 +120,43 @@
       },
       {
         "id": "s4",
-        "url": "https://www.news.cn/auto/20251231/c1ad371196794dc289c5a6966750c195/c.html"
+        "url": "https://data.people.com.cn/rmrb/s?qs={\"obs\":[{\"fld\":\"dataTime\",\"drt\":\"DESC\"}]}&type=2"
       },
       {
         "id": "s5",
-        "url": "https://www.chinanews.com/cj/2026/12-22/10752975.shtml"
+        "url": "https://politics.gmw.cn/2021-12/25/content_35404208.htm"
+      },
+      {
+        "id": "s6",
+        "url": "https://topics.gmw.cn/node_165053.htm"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 6,
-        "searchResults": 34,
+        "searchSucceeded": 3,
+        "searchResults": 15,
         "sourceAttempted": 16,
-        "sourceReadable": 5,
-        "sourceUsed": 5,
-        "searchErrors": [],
+        "sourceReadable": 9,
+        "sourceUsed": 6,
+        "searchErrors": [
+          "DDGSException",
+          "DDGSException",
+          "DDGSException"
+        ],
         "sourceErrors": [
           {
-            "host": "gx.news.cn",
-            "type": "ReadTimeout"
-          },
-          {
-            "host": "www.wugang.gov.cn",
-            "type": "HTTPError"
-          },
-          {
-            "host": "yjt.hunan.gov.cn",
+            "host": "hi.people.com.cn",
             "type": "SSLError"
           },
           {
-            "host": "www.fushan.gov.cn",
-            "type": "ConnectTimeout"
+            "host": "ent.people.com.cn",
+            "type": "SSLError"
           },
           {
-            "host": "admin.cq.gov.cn",
-            "type": "ConnectionError"
+            "host": "ent.people.com.cn",
+            "type": "SSLError"
           }
         ],
         "queries": [
@@ -122,8 +169,8 @@
         ]
       }
     ],
-    "sourceUsed": 5,
-    "publishedVerifiedCount": 4,
-    "completedAt": "2026-12-25T05:15:49+08:00"
+    "sourceUsed": 6,
+    "publishedVerifiedCount": 7,
+    "completedAt": "2026-12-25T13:51:01+08:00"
   }
 }

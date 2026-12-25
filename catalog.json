@@ -633,6 +633,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "1954-12-25",
+      "title": "康藏公路和青藏公路全线通车",
+      "category": "民生",
+      "location": "西藏、青海",
+      "summary": "1954年12月25日，康藏（后改为川藏）公路和青藏公路全线通车。此前毛泽东题词庆贺两公路通车，强调巩固各民族人民团结、建设祖国。此后新藏、滇藏等公路陆续建成。",
+      "id": "history-2ef907c5a98c9e6e",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/25/content_35404208.htm",
+          "date": "1954-12-25",
+          "evidence": "1954年 12月25日 康藏（后改为川藏）公路和青藏公路全线通车。"
+        }
+      ],
+      "reviewedAt": "2026-12-25",
+      "verification": "source-matched"
+    },
+    {
       "date": "1955-12-07",
       "title": "新中国航空机轮刹车专业化工厂在陕西兴平开建",
       "category": "科技",
@@ -2267,6 +2285,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2002-12-25",
+      "title": "国家计委办公会审议通过BEPCII项目建议书",
+      "category": "科技",
+      "location": "北京",
+      "summary": "2002年12月25日，国家计委办公会审议通过《北京正负电子对撞机重大改造工程项目建议书》，为北京正负电子对撞机重大改造工程（BEPCII）立项推进奠定基础。",
+      "id": "history-5e3c260e3e13905b",
+      "sources": [
+        {
+          "name": "ihep.cas.cn",
+          "url": "https://ihep.cas.cn/gk/lsyg/",
+          "date": "2002-12-25",
+          "evidence": "2002年12月25日，国家计委办公会审议通过《北京正负电子对撞机重大改造工程项目建议书》。"
+        }
+      ],
+      "reviewedAt": "2026-12-25",
+      "verification": "source-matched"
+    },
+    {
       "date": "2002-12-30",
       "title": "神舟四号无人飞船发射升空",
       "category": "科技",
@@ -3574,6 +3610,24 @@
         }
       ],
       "reviewedAt": "2026-11-28",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2016-12-25",
+      "title": "全国人大常委会通过《中华人民共和国公共文化服务保障法》",
+      "category": "社会",
+      "location": "北京",
+      "summary": "2016年12月25日，十二届全国人大常委会第二十五次会议通过《中华人民共和国公共文化服务保障法》，为公共文化服务体系建设提供法律保障。",
+      "id": "history-bcb6bc744f6e3e6a",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/25/content_35404208.htm",
+          "date": "2016-12-25",
+          "evidence": "2016年 12月25日 十二届全国人大常委会第二十五次会议通过《中华人民共和国公共文化服务保障法》。"
+        }
+      ],
+      "reviewedAt": "2026-12-25",
       "verification": "source-matched"
     },
     {
@@ -5287,9 +5341,9 @@
   ],
   "lastRun": {
     "date": "2026-12-25",
-    "completedAt": "2026-12-25T05:15:49+08:00",
-    "sourceCount": 5,
-    "addedCount": 0,
+    "completedAt": "2026-12-25T13:51:01+08:00",
+    "sourceCount": 6,
+    "addedCount": 3,
     "status": "ready"
   }
 }
