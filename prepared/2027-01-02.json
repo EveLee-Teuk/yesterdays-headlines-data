@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "date": "2027-01-02",
+  "timezone": "Asia/Shanghai",
+  "status": "ready",
+  "events": [
+    {
+      "date": "2001-01-02",
+      "title": "金门、马祖乡亲直航厦门、福州",
+      "category": "社会",
+      "location": "福建",
+      "summary": "2001年1月2日，179名金门乡亲搭乘“太武号”“浯江号”轮船从金门料罗港启航抵达厦门和平码头；同日，马祖进香团507名乡亲乘“台马轮”抵达福州马尾港，沉寂半个多世纪的航道迎来直航时刻。",
+      "id": "history-e751bcf2c20c3c17",
+      "sources": [
+        {
+          "name": "paper.people.com.cn",
+          "url": "https://paper.people.com.cn/rmrbhwb/pc/content/202601/05/content_30129252.html",
+          "date": "2001-01-02",
+          "evidence": "2001年1月2日，179名金门乡亲搭乘“太武号”“浯江号”轮船从金门料罗港启航，顺利抵达厦门和平码头；同一天，马祖进香团507名乡亲乘坐“台马轮”直接抵达福州马尾港。"
+        }
+      ],
+      "reviewedAt": "2026-12-26",
+      "verification": "source-matched"
+    }
+  ]
+}

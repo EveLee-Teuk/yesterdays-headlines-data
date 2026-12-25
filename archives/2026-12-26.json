@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-26",
+  "timezone": "Asia/Shanghai",
+  "status": "ready",
+  "events": [
+    {
+      "date": "1953-12-26",
+      "title": "鞍钢三大工程举行开工生产典礼",
+      "category": "科技",
+      "location": "辽宁鞍山",
+      "summary": "1953年12月26日，鞍山钢铁公司大型轧钢厂、无缝钢管厂、七号炼铁炉三大工程举行开工生产典礼。这是新中国重工业建设中首批竣工投入生产的重要工程，加强了以鞍钢为中心的东北钢铁基地建设，为全国钢铁工业进一步发展奠定基础。",
+      "id": "history-e1430740f728638d",
+      "sources": [
+        {
+          "name": "cpc.people.com.cn",
+          "url": "https://cpc.people.com.cn/GB/64162/64165/74856/75015/index.html",
+          "date": "1953-12-26",
+          "evidence": "1953年12月26日　鞍山钢铁公司三大工程――大型轧钢厂、无缝钢管厂、七号炼铁炉举行开工生产典礼。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1970-12-26",
+      "title": "中国第一艘核潜艇下水",
+      "category": "科技",
+      "location": "中国",
+      "summary": "1970年12月26日，中国第一艘核潜艇下水。艇上4.6万个零部件、1300多种材料均由中国自主研制。1974年8月1日，中央军委将其命名为“长征一号”，中国由此成为当时世界上第五个拥有核潜艇的国家。",
+      "id": "history-8a9b6544c411f45c",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/politics/20261012/1a16e21c260b4ae2aa693923614b8a5b/c.html",
+          "date": "1970-12-26",
+          "evidence": "1970年12月26日，中国第一艘核潜艇下水，艇上4.6万个零部件、1300多种材料，“没有一颗外国螺丝钉”。"
+        }
+      ],
+      "reviewedAt": "2026-12-26",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1989-12-26",
+      "title": "城市居民委员会组织法获通过",
+      "category": "民生",
+      "location": "北京",
+      "summary": "1989年12月26日，七届全国人大常委会第十一次会议通过《中华人民共和国城市居民委员会组织法》，为城市基层群众性自治组织建设提供法律依据。",
+      "id": "history-05cee1257d55f949",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/26/content_35404241.htm",
+          "date": "1989-12-26",
+          "evidence": "1989年 12月26日 七届全国人大常委会第十一次会议通过《中华人民共和国城市居民委员会组织法》。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2008-12-26",
+      "title": "中国海军首批舰艇编队赴亚丁湾护航",
+      "category": "社会",
+      "location": "亚丁湾、索马里海域",
+      "summary": "2008年12月26日，根据联合国安理会有关决议，中国人民解放军海军首批舰艇编队赴亚丁湾、索马里海域执行护航任务。这是中国海军首次组织海上作战力量赴海外履行国际人道主义义务，也是首次在远海保护重要运输线安全。",
+      "id": "history-4281ea3a762ed5a6",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/26/content_35404241.htm",
+          "date": "2008-12-26",
+          "evidence": "2008年 12月26日 根据联合国安理会有关决议，中国人民解放军海军首批舰艇编队赴亚丁湾、索马里海域执行护航任务。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2015-12-26",
+      "title": "国内首台30兆瓦级国产燃驱压缩机组点火测试成功",
+      "category": "科技",
+      "location": "新疆烟墩作业区",
+      "summary": "2015年12月26日，国内首台30兆瓦级国产燃驱压缩机组在烟墩作业区点火测试一次成功，由此开启核心装备国产化探索。天然气压缩机组是保障天然气管网安全运行的核心装备，此次点火测试为后续自主运维积累经验。",
+      "id": "history-1b58b4879f369462",
+      "sources": [
+        {
+          "name": "xj.news.cn",
+          "url": "https://xj.news.cn/20240801/69c4765e690b4bf6b7ba14d62517dd9e/c.html",
+          "date": "2015-12-26",
+          "evidence": "2015年12月26日，国内首台30兆瓦级国产燃驱压缩机组在烟墩作业区点火测试一次成功，自此踏上了核心装备国产化的探索之路。"
+        }
+      ],
+      "reviewedAt": "2026-12-26",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2016-12-26",
+      "title": "农村集体产权制度改革意见印发",
+      "category": "民生",
+      "location": "全国",
+      "summary": "2016年12月26日，中共中央、国务院印发《关于稳步推进农村集体产权制度改革的意见》，对推进农村集体产权制度改革作出部署。",
+      "id": "history-0940e1dd396dcf6b",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/26/content_35404241.htm",
+          "date": "2016-12-26",
+          "evidence": "2016年 12月26日 中共中央、国务院印发《关于稳步推进农村集体产权制度改革的意见》。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2020-12-26",
+      "title": "长江保护法获通过",
+      "category": "民生",
+      "location": "北京",
+      "summary": "2020年12月26日，十三届全国人大常委会第二十四次会议通过《中华人民共和国长江保护法》。这是首部全国性流域立法，为长江流域生态环境保护提供法律保障。",
+      "id": "history-168b866477ed364a",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/26/content_35404241.htm",
+          "date": "2020-12-26",
+          "evidence": "2020年 12月26日 十三届全国人大常委会第二十四次会议通过《中华人民共和国长江保护法》。这是首部全国性流域立法。"
+        }
+      ],
+      "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    }
+  ]
+}
