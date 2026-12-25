@@ -1801,6 +1801,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "1993-12-25",
+      "title": "国务院作出《关于金融体制改革的决定》",
+      "category": "民生",
+      "location": "北京",
+      "summary": "1993年12月25日，国务院作出《关于金融体制改革的决定》，提出建立中央银行宏观调控体系、政策性金融与商业性金融分离的金融组织体系，以及统一开放、有序竞争、严格管理的金融市场体系。",
+      "id": "history-0a57bfee42203dfa",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/25/content_35404208.htm",
+          "date": "1993-12-25",
+          "evidence": "1993年 12月25日 国务院作出《关于金融体制改革的决定》。提出，建立在国务院领导下，独立执行货币政策的中央银行宏观调控体系；建立政策性金融与商业性金融分离，以国有商业银行为主体、多种金融机构并存的金融组织体系；建立统一开放、有序竞争、严格管理的金融市场体系。"
+        }
+      ],
+      "reviewedAt": "2026-12-25",
+      "verification": "source-matched"
+    },
+    {
       "date": "1994-12-14",
       "title": "三峡工程正式开工",
       "category": "民生",
@@ -5341,9 +5359,9 @@
   ],
   "lastRun": {
     "date": "2026-12-25",
-    "completedAt": "2026-12-25T13:51:01+08:00",
+    "completedAt": "2026-12-25T23:40:13+08:00",
     "sourceCount": 6,
-    "addedCount": 3,
+    "addedCount": 1,
     "status": "ready"
   }
 }

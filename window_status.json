@@ -30,58 +30,48 @@
     "date": "2026-12-25",
     "outcome": "ready",
     "generatedCount": 3,
-    "validationRejected": 0,
-    "repairCount": 0,
+    "validationRejected": 2,
+    "repairCount": 1,
     "repairGeneratedCount": 0,
-    "validatedCount": 3,
-    "reviewedCount": 3,
-    "approvedCount": 3,
+    "validatedCount": 1,
+    "reviewedCount": 1,
+    "approvedCount": 1,
     "candidateResults": [
       {
         "layer": 0,
         "stage": "generated",
         "index": 0,
-        "date": "1954-12-25",
-        "title": "康藏公路和青藏公路全线通车",
-        "sourceId": "s5",
+        "date": "1993-12-25",
+        "title": "国务院作出《关于金融体制改革的决定》",
+        "sourceId": "s3",
         "result": "validated"
       },
       {
         "layer": 0,
         "stage": "generated",
         "index": 1,
-        "date": "2016-12-25",
-        "title": "全国人大常委会通过《中华人民共和国公共文化服务保障法》",
-        "sourceId": "s5",
-        "result": "validated"
+        "date": "1993-12-25",
+        "title": "国务院批转工商税制改革实施方案",
+        "sourceId": "s3",
+        "result": "rejected",
+        "reason": "Evidence does not contain the actual historical date"
       },
       {
         "layer": 0,
         "stage": "generated",
         "index": 2,
-        "date": "2002-12-25",
-        "title": "国家计委办公会审议通过BEPCII项目建议书",
-        "sourceId": "s1",
-        "result": "validated"
+        "date": "2015-12-25",
+        "title": "亚洲基础设施投资银行正式成立",
+        "sourceId": "s3",
+        "result": "rejected",
+        "reason": "Evidence does not contain the actual historical date"
       }
     ],
     "reviewResults": [
       {
         "layer": 0,
-        "date": "1954-12-25",
-        "title": "康藏公路和青藏公路全线通车",
-        "approved": true
-      },
-      {
-        "layer": 0,
-        "date": "2002-12-25",
-        "title": "国家计委办公会审议通过BEPCII项目建议书",
-        "approved": true
-      },
-      {
-        "layer": 0,
-        "date": "2016-12-25",
-        "title": "全国人大常委会通过《中华人民共和国公共文化服务保障法》",
+        "date": "1993-12-25",
+        "title": "国务院作出《关于金融体制改革的决定》",
         "approved": true
       }
     ],
@@ -90,20 +80,20 @@
         "index": 0,
         "sourceUsed": 6,
         "generated": 3,
-        "validated": 3,
-        "approved": 3
+        "validated": 1,
+        "approved": 1
       }
     ],
-    "modelCalls": 2,
+    "modelCalls": 3,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-25T13:50:49+08:00",
-    "existingVerifiedCount": 4,
+    "attemptedAt": "2026-12-25T23:39:46+08:00",
+    "existingVerifiedCount": 7,
     "searchAttempted": 6,
-    "searchSucceeded": 3,
-    "searchResults": 15,
+    "searchSucceeded": 4,
+    "searchResults": 30,
     "sourceAttempted": 16,
-    "sourceReadable": 9,
+    "sourceReadable": 7,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -116,46 +106,41 @@
       },
       {
         "id": "s3",
-        "url": "https://cpc.people.com.cn/GB/64162/64165/74856/75014/index.html"
-      },
-      {
-        "id": "s4",
-        "url": "https://data.people.com.cn/rmrb/s?qs={\"obs\":[{\"fld\":\"dataTime\",\"drt\":\"DESC\"}]}&type=2"
-      },
-      {
-        "id": "s5",
         "url": "https://politics.gmw.cn/2021-12/25/content_35404208.htm"
       },
       {
+        "id": "s4",
+        "url": "https://cpc.people.com.cn/GB/64162/64165/74856/75014/index.html"
+      },
+      {
+        "id": "s5",
+        "url": "https://www.news.cn/auto/20251231/c1ad371196794dc289c5a6966750c195/c.html"
+      },
+      {
         "id": "s6",
-        "url": "https://topics.gmw.cn/node_165053.htm"
+        "url": "https://www.chinanews.com/cj/2026/12-22/10752975.shtml"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 3,
-        "searchResults": 15,
+        "searchSucceeded": 4,
+        "searchResults": 30,
         "sourceAttempted": 16,
-        "sourceReadable": 9,
+        "sourceReadable": 7,
         "sourceUsed": 6,
         "searchErrors": [
-          "DDGSException",
           "DDGSException",
           "DDGSException"
         ],
         "sourceErrors": [
           {
-            "host": "hi.people.com.cn",
-            "type": "SSLError"
+            "host": "fj.news.cn",
+            "type": "ReadTimeout"
           },
           {
-            "host": "ent.people.com.cn",
-            "type": "SSLError"
-          },
-          {
-            "host": "ent.people.com.cn",
+            "host": "www.hn.news.cn",
             "type": "SSLError"
           }
         ],
@@ -170,7 +155,7 @@
       }
     ],
     "sourceUsed": 6,
-    "publishedVerifiedCount": 7,
-    "completedAt": "2026-12-25T13:51:01+08:00"
+    "publishedVerifiedCount": 8,
+    "completedAt": "2026-12-25T23:40:13+08:00"
   }
 }
