@@ -29,10 +29,10 @@
   "todayAttempt": {
     "date": "2026-12-26",
     "outcome": "ready",
-    "generatedCount": 3,
-    "validationRejected": 2,
-    "repairCount": 1,
-    "repairGeneratedCount": 1,
+    "generatedCount": 2,
+    "validationRejected": 0,
+    "repairCount": 0,
+    "repairGeneratedCount": 0,
     "validatedCount": 2,
     "reviewedCount": 2,
     "approvedCount": 2,
@@ -41,52 +41,32 @@
         "layer": 0,
         "stage": "generated",
         "index": 0,
-        "date": "1970-12-26",
-        "title": "中国第一艘核潜艇下水",
-        "sourceId": "s6",
+        "date": "1971-12-26",
+        "title": "中共中央发出《关于农村人民公社分配问题的指示》",
+        "sourceId": "s1",
         "result": "validated"
       },
       {
         "layer": 0,
         "stage": "generated",
         "index": 1,
-        "date": "2015-12-26",
-        "title": "国内首台30兆瓦级国产燃驱压缩机组点火测试成功",
-        "sourceId": "s5",
+        "date": "2003-12-26",
+        "title": "中共中央、国务院发布《关于进一步加强人才工作的决定》",
+        "sourceId": "s1",
         "result": "validated"
-      },
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 2,
-        "date": "2025-12-26",
-        "title": "西安至延安高铁开通运营",
-        "sourceId": "s3",
-        "result": "rejected",
-        "reason": "Evidence does not contain the actual historical date"
-      },
-      {
-        "layer": 0,
-        "stage": "repair",
-        "index": 0,
-        "date": "2025-12-26",
-        "title": "西安至延安高铁开通运营",
-        "sourceId": "s3",
-        "result": "rejected",
-        "reason": "Evidence does not contain the actual historical date"
       }
     ],
     "reviewResults": [
       {
         "layer": 0,
-        "date": "1970-12-26",
-        "title": "中国第一艘核潜艇下水",
+        "date": "1971-12-26",
+        "title": "中共中央发出《关于农村人民公社分配问题的指示》",
         "approved": true
       },
       {
         "layer": 0,
-        "date": "2015-12-26",
-        "title": "国内首台30兆瓦级国产燃驱压缩机组点火测试成功",
+        "date": "2003-12-26",
+        "title": "中共中央、国务院发布《关于进一步加强人才工作的决定》",
         "approved": true
       }
     ],
@@ -94,21 +74,21 @@
       {
         "index": 0,
         "sourceUsed": 6,
-        "generated": 3,
+        "generated": 2,
         "validated": 2,
         "approved": 2
       }
     ],
-    "modelCalls": 3,
+    "modelCalls": 2,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-26T05:16:54+08:00",
-    "existingVerifiedCount": 5,
+    "attemptedAt": "2026-12-26T13:43:50+08:00",
+    "existingVerifiedCount": 7,
     "searchAttempted": 6,
-    "searchSucceeded": 2,
-    "searchResults": 14,
+    "searchSucceeded": 3,
+    "searchResults": 20,
     "sourceAttempted": 16,
-    "sourceReadable": 9,
+    "sourceReadable": 7,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -117,44 +97,47 @@
       },
       {
         "id": "s2",
-        "url": "https://politics.gmw.cn/2021-12/26/content_35404241.htm"
+        "url": "https://www.news.cn/politics/20261012/1a16e21c260b4ae2aa693923614b8a5b/c.html"
       },
       {
         "id": "s3",
-        "url": "https://www.news.cn/politics/20251226/6af833e288cb4b5db57577d4efecee89/c.html"
+        "url": "https://politics.gmw.cn/2021-12/26/content_35404241.htm"
       },
       {
         "id": "s4",
-        "url": "https://fms.news.cn/swf/2017qmtt/6_8_2017_sh/index.html"
-      },
-      {
-        "id": "s5",
         "url": "https://xj.news.cn/20240801/69c4765e690b4bf6b7ba14d62517dd9e/c.html"
       },
       {
+        "id": "s5",
+        "url": "https://www.news.cn/liangzi/20260105/bcced1ad365f4b93b0e0394a611eea85/c.html"
+      },
+      {
         "id": "s6",
-        "url": "https://www.news.cn/politics/20261012/1a16e21c260b4ae2aa693923614b8a5b/c.html"
+        "url": "https://www.news.cn/politics/leaders/20231226/6764e2fe36354fef84f447081ad85934/c.html"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 2,
-        "searchResults": 14,
+        "searchSucceeded": 3,
+        "searchResults": 20,
         "sourceAttempted": 16,
-        "sourceReadable": 9,
+        "sourceReadable": 7,
         "sourceUsed": 6,
         "searchErrors": [
-          "DDGSException",
           "DDGSException",
           "DDGSException",
           "DDGSException"
         ],
         "sourceErrors": [
           {
-            "host": "sn.news.cn",
-            "type": "ReadTimeout"
+            "host": "ent.people.com.cn",
+            "type": "SSLError"
+          },
+          {
+            "host": "ent.people.com.cn",
+            "type": "SSLError"
           }
         ],
         "queries": [
@@ -168,7 +151,7 @@
       }
     ],
     "sourceUsed": 6,
-    "publishedVerifiedCount": 7,
-    "completedAt": "2026-12-26T05:17:23+08:00"
+    "publishedVerifiedCount": 9,
+    "completedAt": "2026-12-26T13:44:06+08:00"
   }
 }
