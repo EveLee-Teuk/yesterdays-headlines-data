@@ -29,64 +29,32 @@
   "todayAttempt": {
     "date": "2026-12-26",
     "outcome": "ready",
-    "generatedCount": 2,
+    "generatedCount": 0,
     "validationRejected": 0,
     "repairCount": 0,
     "repairGeneratedCount": 0,
-    "validatedCount": 2,
-    "reviewedCount": 2,
-    "approvedCount": 2,
-    "candidateResults": [
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 0,
-        "date": "1971-12-26",
-        "title": "中共中央发出《关于农村人民公社分配问题的指示》",
-        "sourceId": "s1",
-        "result": "validated"
-      },
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 1,
-        "date": "2003-12-26",
-        "title": "中共中央、国务院发布《关于进一步加强人才工作的决定》",
-        "sourceId": "s1",
-        "result": "validated"
-      }
-    ],
-    "reviewResults": [
-      {
-        "layer": 0,
-        "date": "1971-12-26",
-        "title": "中共中央发出《关于农村人民公社分配问题的指示》",
-        "approved": true
-      },
-      {
-        "layer": 0,
-        "date": "2003-12-26",
-        "title": "中共中央、国务院发布《关于进一步加强人才工作的决定》",
-        "approved": true
-      }
-    ],
+    "validatedCount": 0,
+    "reviewedCount": 0,
+    "approvedCount": 0,
+    "candidateResults": [],
+    "reviewResults": [],
     "modelLayers": [
       {
         "index": 0,
         "sourceUsed": 6,
-        "generated": 2,
-        "validated": 2,
-        "approved": 2
+        "generated": 0,
+        "validated": 0,
+        "approved": 0
       }
     ],
-    "modelCalls": 2,
+    "modelCalls": 1,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-26T13:43:50+08:00",
-    "existingVerifiedCount": 7,
+    "attemptedAt": "2026-12-26T22:51:54+08:00",
+    "existingVerifiedCount": 9,
     "searchAttempted": 6,
-    "searchSucceeded": 3,
-    "searchResults": 20,
+    "searchSucceeded": 4,
+    "searchResults": 28,
     "sourceAttempted": 16,
     "sourceReadable": 7,
     "supplementalSearches": 0,
@@ -120,26 +88,16 @@
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 3,
-        "searchResults": 20,
+        "searchSucceeded": 4,
+        "searchResults": 28,
         "sourceAttempted": 16,
         "sourceReadable": 7,
         "sourceUsed": 6,
         "searchErrors": [
           "DDGSException",
-          "DDGSException",
           "DDGSException"
         ],
-        "sourceErrors": [
-          {
-            "host": "ent.people.com.cn",
-            "type": "SSLError"
-          },
-          {
-            "host": "ent.people.com.cn",
-            "type": "SSLError"
-          }
-        ],
+        "sourceErrors": [],
         "queries": [
           "\"12月26日\" 中国 科技 突破 成功 site:news.cn",
           "\"12月26日\" 中国 公共工程 建成 通车 site:gov.cn",
@@ -152,6 +110,6 @@
     ],
     "sourceUsed": 6,
     "publishedVerifiedCount": 9,
-    "completedAt": "2026-12-26T13:44:06+08:00"
+    "completedAt": "2026-12-26T22:52:04+08:00"
   }
 }
