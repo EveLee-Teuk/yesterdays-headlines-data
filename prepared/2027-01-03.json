@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "date": "2027-01-03",
+  "timezone": "Asia/Shanghai",
+  "status": "ready",
+  "events": [
+    {
+      "date": "2019-01-03",
+      "title": "嫦娥四号实现人类探测器首次月背软着陆",
+      "category": "科技",
+      "location": "月球背面",
+      "summary": "2019年1月3日10时26分，嫦娥四号探测器成功在月球背面软着陆，并通过“鹊桥”中继星传回世界第一张近距离拍摄的月背影像图，这是人类第一次探访月背。",
+      "id": "history-6660da061e09c21d",
+      "sources": [
+        {
+          "name": "央视网",
+          "url": "https://news.cctv.com/2019/08/15/ARTI68Bs5V3RAb3C3ddNcNrU190815.shtml",
+          "date": "2019-01-03",
+          "evidence": "2019年1月3日10时26分，嫦娥四号探测器成功在月球背面软着陆，并通过“鹊桥”中继星传回世界第一张近距离拍摄的月背影像图，这是人类第一次探访“谜之月背”。"
+        }
+      ],
+      "reviewedAt": "2026-12-27",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2019-01-03",
+      "title": "中国历史研究院在京挂牌成立",
+      "category": "社会",
+      "location": "北京",
+      "summary": "2019年1月3日，中国社会科学院中国历史研究院在北京挂牌成立。该机构承担系统研究中国历史和文化、把握人类发展历史规律的任务，为新时代中国史学研究提供组织支撑。",
+      "id": "history-a7701674367061de",
+      "sources": [
+        {
+          "name": "ghrp.cctv.com",
+          "url": "https://ghrp.cctv.com/2020/02/17/ARTI3LUd9rEfYvK5H8X19BWB200217.shtml",
+          "date": "2019-01-03",
+          "evidence": "2019年1月3日，中国社会科学院中国历史研究院在京挂牌成立。"
+        }
+      ],
+      "reviewedAt": "2026-12-27",
+      "verification": "source-matched"
+    }
+  ]
+}
