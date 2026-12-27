@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-28",
+  "timezone": "Asia/Shanghai",
+  "status": "ready",
+  "events": [
+    {
+      "date": "2018-12-28",
+      "title": "国家发展改革委批复高能同步辐射光源可行性研究报告",
+      "category": "科技",
+      "location": "北京",
+      "summary": "2018年12月28日，国家发展改革委批复了高能同步辐射光源（HEPS）国家重大科学基础设施可行性研究报告，为该装置后续建设提供了立项依据。",
+      "id": "history-7a55f6cfc2e853aa",
+      "sources": [
+        {
+          "name": "ihep.cas.cn",
+          "url": "https://ihep.cas.cn/gk/lsyg/",
+          "date": "2018-12-28",
+          "evidence": "2018年12月28日，国家发展改革委批复了高能同步辐射光源（HEPS）国家重大科学基础设施可行性研究报告。"
+        }
+      ],
+      "reviewedAt": "2026-12-21",
+      "verification": "source-matched"
+    }
+  ]
+}

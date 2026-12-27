@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "events": [
     {
       "date": "1893-11-29",
@@ -54,6 +54,42 @@
         }
       ],
       "reviewedAt": "2026-12-15",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1917-01-04",
+      "title": "蔡元培就任北京大学校长",
+      "category": "社会",
+      "location": "北京",
+      "summary": "1917年1月4日，蔡元培就任北京大学校长。他赴任前，多数友人认为北京大学校方历来由官僚主持校务，劝其不要就任；也有少数友人认为可借此机会树立新校风、整顿教学秩序。蔡元培最终慨然出任，改造学校领导作风，充实学科、学制，倡导平民教育，首行男女同校。",
+      "id": "history-49bb0852c58175f2",
+      "sources": [
+        {
+          "name": "epaper.gmw.cn",
+          "url": "https://epaper.gmw.cn/wzb/html/2016-05/07/nw.D110000wzb_20160507_1-08.htm",
+          "date": "1917-01-04",
+          "evidence": "1917年1月4日，蔡元培就任北京大学校长。"
+        }
+      ],
+      "reviewedAt": "2026-12-28",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1921-01-04",
+      "title": "文学研究会在北京成立",
+      "category": "社会",
+      "location": "北京",
+      "summary": "1921年1月4日，文学研究会在北京成立。该会成立后，全部革新后的《小说月报》成为其代理会刊，12卷1号的创作均为文学研究会成员所作，其中包括叶圣陶的短篇《母》。",
+      "id": "history-9963bcd745b2d96e",
+      "sources": [
+        {
+          "name": "epaper.gmw.cn",
+          "url": "https://epaper.gmw.cn/gmrb/html/2021-04/12/nw.D110000gmrb_20210412_1-11.htm",
+          "date": "1921-01-04",
+          "evidence": "“文学研究会”恰好于1921年1月4日在北京成立，于是“全部革新”后的《小说月报》就成了文学研究会代理会刊。"
+        }
+      ],
+      "reviewedAt": "2026-12-28",
       "verification": "source-matched"
     },
     {
@@ -126,6 +162,24 @@
         }
       ],
       "reviewedAt": "2026-11-20",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1936-01-04",
+      "title": "南下扩大宣传团第三团在蓝靛厂汇合",
+      "category": "社会",
+      "location": "北京",
+      "summary": "1936年1月4日上午，南下扩大宣传团第三团的同学们在蓝靛厂汇合，沿平汉线南下，在沿途市镇、农村进行抗日救亡宣传。",
+      "id": "history-d498e891f5101446",
+      "sources": [
+        {
+          "name": "epaper.gmw.cn",
+          "url": "https://epaper.gmw.cn/zhdsb/html/2023-11/29/nw.D110000zhdsb_20231129_2-06.htm",
+          "date": "1936-01-04",
+          "evidence": "南下扩大宣传团第三团的同学们，于1936年1月4日上午在蓝靛厂汇合，沿平汉线南下，在沿途的市镇、农村，进行抗日救亡的宣传。"
+        }
+      ],
+      "reviewedAt": "2026-12-28",
       "verification": "source-matched"
     },
     {
@@ -5520,10 +5574,10 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-27",
-    "completedAt": "2026-12-27T23:16:52+08:00",
-    "sourceCount": 6,
-    "addedCount": 2,
+    "date": "2026-12-28",
+    "completedAt": "2026-12-28T04:37:09+08:00",
+    "sourceCount": 4,
+    "addedCount": 0,
     "status": "ready"
   }
 }
