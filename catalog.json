@@ -453,6 +453,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "1950-12-27",
+      "title": "中央文学研究所成立",
+      "category": "社会",
+      "location": "北京",
+      "summary": "1950年12月27日，中央文学研究所在北京成立，文化部批复同意设立。该机构旨在选调全国各地文学青年，经过专门学习研究，提高政治与业务水平，培养文学创作、文学运动组织、编辑、教育、理论批评等方面的干部，为新中国文化建设准备文学人才。",
+      "id": "history-b77ccfdc6cc6b906",
+      "sources": [
+        {
+          "name": "epaper.gmw.cn",
+          "url": "https://epaper.gmw.cn/gmrb/html/2020-10/16/nw.D110000gmrb_20201016_1-14.htm",
+          "date": "1950-12-27",
+          "evidence": "1950年12月27日，中央文学研究所在北京成立。"
+        }
+      ],
+      "reviewedAt": "2026-12-27",
+      "verification": "source-matched"
+    },
+    {
       "date": "1951-11-29",
       "title": "中南民族学院举行开学典礼",
       "category": "社会",
@@ -2372,6 +2390,24 @@
         }
       ],
       "reviewedAt": "2026-12-25",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2002-12-27",
+      "title": "南水北调工程开工",
+      "category": "民生",
+      "location": "北京、江苏、山东",
+      "summary": "2002年12月27日，南水北调工程开工典礼在北京人民大会堂和江苏省、山东省施工现场同时举行，标志着这一跨流域调水工程正式开工。来源同时记载，东线一期工程于2013年11月15日正式通水，中线一期工程于2014年12月12日正式通水。",
+      "id": "history-71375182843046e2",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/27/content_35407694.htm",
+          "date": "2002-12-27",
+          "evidence": "2002年 12月27日 南水北调工程开工典礼在北京人民大会堂和江苏省、山东省施工现场同时举行。"
+        }
+      ],
+      "reviewedAt": "2026-12-27",
       "verification": "source-matched"
     },
     {
@@ -5485,9 +5521,9 @@
   ],
   "lastRun": {
     "date": "2026-12-27",
-    "completedAt": "2026-12-27T13:34:56+08:00",
+    "completedAt": "2026-12-27T23:16:52+08:00",
     "sourceCount": 6,
-    "addedCount": 0,
+    "addedCount": 2,
     "status": "ready"
   }
 }

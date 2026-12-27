@@ -29,34 +29,81 @@
   "todayAttempt": {
     "date": "2026-12-27",
     "outcome": "ready",
-    "generatedCount": 0,
+    "generatedCount": 3,
     "validationRejected": 0,
     "repairCount": 0,
     "repairGeneratedCount": 0,
-    "validatedCount": 0,
-    "reviewedCount": 0,
-    "approvedCount": 0,
-    "candidateResults": [],
-    "reviewResults": [],
+    "validatedCount": 3,
+    "reviewedCount": 3,
+    "approvedCount": 2,
+    "candidateResults": [
+      {
+        "layer": 0,
+        "stage": "generated",
+        "index": 0,
+        "date": "1950-12-27",
+        "title": "中央文学研究所成立",
+        "sourceId": "s6",
+        "result": "validated"
+      },
+      {
+        "layer": 0,
+        "stage": "generated",
+        "index": 1,
+        "date": "1994-12-27",
+        "title": "全国城镇企业职工养老保险制度改革试点工作会议召开",
+        "sourceId": "s5",
+        "result": "validated"
+      },
+      {
+        "layer": 0,
+        "stage": "generated",
+        "index": 2,
+        "date": "2002-12-27",
+        "title": "南水北调工程开工",
+        "sourceId": "s5",
+        "result": "validated"
+      }
+    ],
+    "reviewResults": [
+      {
+        "layer": 0,
+        "date": "1950-12-27",
+        "title": "中央文学研究所成立",
+        "approved": true
+      },
+      {
+        "layer": 0,
+        "date": "1994-12-27",
+        "title": "全国城镇企业职工养老保险制度改革试点工作会议召开",
+        "approved": false
+      },
+      {
+        "layer": 0,
+        "date": "2002-12-27",
+        "title": "南水北调工程开工",
+        "approved": true
+      }
+    ],
     "modelLayers": [
       {
         "index": 0,
         "sourceUsed": 6,
-        "generated": 0,
-        "validated": 0,
-        "approved": 0
+        "generated": 3,
+        "validated": 3,
+        "approved": 2
       }
     ],
-    "modelCalls": 1,
+    "modelCalls": 2,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-27T13:34:30+08:00",
+    "attemptedAt": "2026-12-27T23:16:36+08:00",
     "existingVerifiedCount": 3,
     "searchAttempted": 6,
-    "searchSucceeded": 4,
-    "searchResults": 28,
+    "searchSucceeded": 3,
+    "searchResults": 22,
     "sourceAttempted": 16,
-    "sourceReadable": 7,
+    "sourceReadable": 11,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -77,44 +124,28 @@
       },
       {
         "id": "s5",
-        "url": "https://www.news.cn/politics/leaders/20261227/a14dcf1ff774453f8eb49943ba31b15c/c.html"
+        "url": "https://politics.gmw.cn/2021-12/27/content_35407694.htm"
       },
       {
         "id": "s6",
-        "url": "https://www.news.cn/world/20251227/c8f23ad539654c8087734d6c40c8ab9b/c.html"
+        "url": "https://epaper.gmw.cn/gmrb/html/2020-10/16/nw.D110000gmrb_20201016_1-14.htm"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 4,
-        "searchResults": 28,
+        "searchSucceeded": 3,
+        "searchResults": 22,
         "sourceAttempted": 16,
-        "sourceReadable": 7,
+        "sourceReadable": 11,
         "sourceUsed": 6,
         "searchErrors": [
           "DDGSException",
+          "DDGSException",
           "DDGSException"
         ],
-        "sourceErrors": [
-          {
-            "host": "jx.news.cn",
-            "type": "ReadTimeout"
-          },
-          {
-            "host": "gz.news.cn",
-            "type": "ReadTimeout"
-          },
-          {
-            "host": "sc.people.com.cn",
-            "type": "SSLError"
-          },
-          {
-            "host": "cq.people.com.cn",
-            "type": "SSLError"
-          }
-        ],
+        "sourceErrors": [],
         "queries": [
           "\"12月27日\" 中国 科技 突破 成功 site:news.cn",
           "\"12月27日\" 中国 公共工程 建成 通车 site:gov.cn",
@@ -126,7 +157,7 @@
       }
     ],
     "sourceUsed": 6,
-    "publishedVerifiedCount": 3,
-    "completedAt": "2026-12-27T13:34:56+08:00"
+    "publishedVerifiedCount": 5,
+    "completedAt": "2026-12-27T23:16:52+08:00"
   }
 }
