@@ -1927,6 +1927,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "1993-12-28",
+      "title": "北京自由电子激光装置成果入选全国十大科技成就",
+      "category": "科技",
+      "location": "北京",
+      "summary": "1993年12月28日，北京自由电子激光装置成功实现饱和振荡，入选1993年度全国十大科技成就。该装置此前于1993年5月26日成功产生红外受激辐射，在亚洲地区近十台红外谱区自由电子激光装置中为首次。",
+      "id": "history-cb5fa44065dd4f81",
+      "sources": [
+        {
+          "name": "ihep.cas.cn",
+          "url": "https://ihep.cas.cn/gk/lsyg/",
+          "date": "1993-12-28",
+          "evidence": "1993年12月28日，“北京自由电子激光装置成功实现饱和振荡”入选1993年度全国十大科技成就。"
+        }
+      ],
+      "reviewedAt": "2026-12-28",
+      "verification": "source-matched"
+    },
+    {
       "date": "1994-12-14",
       "title": "三峡工程正式开工",
       "category": "民生",
@@ -5575,9 +5593,9 @@
   ],
   "lastRun": {
     "date": "2026-12-28",
-    "completedAt": "2026-12-28T04:37:09+08:00",
-    "sourceCount": 4,
-    "addedCount": 0,
+    "completedAt": "2026-12-28T14:10:15+08:00",
+    "sourceCount": 3,
+    "addedCount": 1,
     "status": "ready"
   }
 }
