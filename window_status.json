@@ -1,158 +1,142 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "failedDates": [],
   "coveragePolicyVersion": 2,
   "restoredDates": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "todayMinimumMet": true,
   "preparedReadyDates": [
-    "2026-12-29",
     "2026-12-30",
     "2026-12-31",
     "2027-01-01",
     "2027-01-02",
     "2027-01-03",
-    "2027-01-04"
+    "2027-01-04",
+    "2027-01-05"
   ],
   "preparedMissingDates": [],
   "attemptedDates": [
-    "2026-12-28"
+    "2026-12-29"
   ],
   "historicalRetries": {},
   "todayAttempt": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "outcome": "ready",
     "generatedCount": 2,
     "validationRejected": 2,
     "repairCount": 1,
-    "repairGeneratedCount": 1,
-    "validatedCount": 1,
-    "reviewedCount": 1,
-    "approvedCount": 1,
+    "repairGeneratedCount": 0,
+    "validatedCount": 0,
+    "reviewedCount": 0,
+    "approvedCount": 0,
     "candidateResults": [
       {
         "layer": 0,
         "stage": "generated",
         "index": 0,
-        "date": "1993-12-28",
-        "title": "北京自由电子激光装置成果入选全国十大科技成就",
-        "sourceId": "s1",
-        "result": "validated"
+        "date": "2025-12-29",
+        "title": "广州地铁二十二号线后通段开通运营",
+        "sourceId": "s5",
+        "result": "rejected",
+        "reason": "Evidence does not contain the actual historical date"
       },
       {
         "layer": 0,
         "stage": "generated",
         "index": 1,
-        "date": "2024-12-28",
-        "title": "广州首条地铁环线十一号线通车",
-        "sourceId": "s3",
-        "result": "rejected",
-        "reason": "Evidence does not contain the actual historical date"
-      },
-      {
-        "layer": 0,
-        "stage": "repair",
-        "index": 0,
-        "date": "2024-12-28",
-        "title": "广州首条地铁环线十一号线通车",
-        "sourceId": "s3",
+        "date": "2023-12-29",
+        "title": "G6京藏高速平川收费站改扩建后通车运营",
+        "sourceId": "s6",
         "result": "rejected",
         "reason": "Evidence does not contain the actual historical date"
       }
     ],
-    "reviewResults": [
-      {
-        "layer": 0,
-        "date": "1993-12-28",
-        "title": "北京自由电子激光装置成果入选全国十大科技成就",
-        "approved": true
-      }
-    ],
+    "reviewResults": [],
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 3,
+        "sourceUsed": 6,
         "generated": 2,
-        "validated": 1,
-        "approved": 1
+        "validated": 0,
+        "approved": 0
       }
     ],
-    "modelCalls": 3,
+    "modelCalls": 2,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-28T14:09:45+08:00",
-    "existingVerifiedCount": 1,
+    "attemptedAt": "2026-12-29T02:56:31+08:00",
+    "existingVerifiedCount": 4,
     "searchAttempted": 6,
-    "searchSucceeded": 3,
-    "searchResults": 18,
+    "searchSucceeded": 6,
+    "searchResults": 40,
     "sourceAttempted": 16,
-    "sourceReadable": 3,
+    "sourceReadable": 8,
     "supplementalSearches": 0,
     "sources": [
       {
         "id": "s1",
-        "url": "https://ihep.cas.cn/gk/lsyg/"
+        "url": "https://politics.gmw.cn/2021-12/29/content_35412148.htm"
       },
       {
         "id": "s2",
-        "url": "https://www.news.cn/2022-12/28/c_1129238322.htm"
+        "url": "https://www.news.cn/tech/20241229/9287e3e6903a41869e62be2f710e6f0b/c.html"
       },
       {
         "id": "s3",
-        "url": "https://www.gz.gov.cn/zwfw/zxfw/jtfw/content/post_10050239.html"
+        "url": "https://www.news.cn/tech/20260226/97d96bbc25f2479aa7bdfa5f0b16474f/c.html"
+      },
+      {
+        "id": "s4",
+        "url": "https://www.news.cn/fortune/20241229/a3dbfca8ffef493f8aad708e21ff2e2d/c.html"
+      },
+      {
+        "id": "s5",
+        "url": "https://www.gz.gov.cn/zwfw/zxfw/jtfw/content/post_10613528.html"
+      },
+      {
+        "id": "s6",
+        "url": "https://www.bypc.gov.cn/xwzx/pcyw/art/2023/art_fda47dd8cca8492da892322f6e2ff9b6.html"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 3,
-        "searchResults": 18,
+        "searchSucceeded": 6,
+        "searchResults": 40,
         "sourceAttempted": 16,
-        "sourceReadable": 3,
-        "sourceUsed": 3,
-        "searchErrors": [
-          "DDGSException",
-          "DDGSException",
-          "DDGSException"
-        ],
+        "sourceReadable": 8,
+        "sourceUsed": 6,
+        "searchErrors": [],
         "sourceErrors": [
           {
-            "host": "bj.news.cn",
+            "host": "www.hainan.news.cn",
+            "type": "ConnectTimeout"
+          },
+          {
+            "host": "jtt.gxzf.gov.cn",
             "type": "ReadTimeout"
-          },
-          {
-            "host": "gx.news.cn",
-            "type": "ReadTimeout"
-          },
-          {
-            "host": "www.maoming.gov.cn",
-            "type": "SSLError"
-          },
-          {
-            "host": "fgw.henan.gov.cn",
-            "type": "HTTPError"
           }
         ],
         "queries": [
-          "\"12月28日\" 中国 科技 突破 成功 site:news.cn",
-          "\"12月28日\" 中国 公共工程 建成 通车 site:gov.cn",
-          "\"12月28日\" 中国 文化 体育 首次 site:people.com.cn",
-          "\"12月28日\" 中国 医疗 民生 开通 site:chinanews.com",
-          "\"12月28日\" 中国 教育 学校 成立 site:gmw.cn",
-          "\"12月28日\" 中国 历史上的今天 site:cctv.com"
+          "\"12月29日\" 中国 科技 突破 成功 site:news.cn",
+          "\"12月29日\" 中国 公共工程 建成 通车 site:gov.cn",
+          "\"12月29日\" 中国 文化 体育 首次 site:people.com.cn",
+          "\"12月29日\" 中国 医疗 民生 开通 site:chinanews.com",
+          "\"12月29日\" 中国 教育 学校 成立 site:gmw.cn",
+          "\"12月29日\" 中国 历史上的今天 site:cctv.com"
         ]
       }
     ],
-    "sourceUsed": 3,
-    "publishedVerifiedCount": 2,
-    "completedAt": "2026-12-28T14:10:15+08:00"
+    "sourceUsed": 6,
+    "publishedVerifiedCount": 4,
+    "completedAt": "2026-12-29T02:56:54+08:00"
   }
 }

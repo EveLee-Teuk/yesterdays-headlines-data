@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "date": "2027-01-05",
+  "timezone": "Asia/Shanghai",
+  "status": "ready",
+  "events": [
+    {
+      "date": "2025-01-05",
+      "title": "全国铁路实行新的列车运行图",
+      "category": "民生",
+      "location": "全国",
+      "summary": "2025年1月5日零时起，全国铁路实行新的列车运行图。调图后，全国铁路安排图定旅客列车13028列，较现图增加230列；开行货物列车22859列，较现图增加91列，铁路客货运输能力、服务品质和运行效率进一步提升。",
+      "id": "history-2b1a97404a05d2f1",
+      "sources": [
+        {
+          "name": "中国政府网",
+          "url": "https://www.gov.cn/yaowen/liebiao/202412/content_6994066.htm",
+          "date": "2025-01-05",
+          "evidence": "2025年1月5日零时起，全国铁路将实行新的列车运行图，新图车票于2024年12月22日起陆续发售。"
+        }
+      ],
+      "reviewedAt": "2026-12-29",
+      "verification": "source-matched"
+    }
+  ]
+}
