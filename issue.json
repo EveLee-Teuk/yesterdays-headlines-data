@@ -75,6 +75,24 @@
       ],
       "reviewedAt": "2026-12-22",
       "verification": "source-matched"
+    },
+    {
+      "date": "2025-12-29",
+      "title": "广州地铁二十二号线后通段开通运营",
+      "category": "民生",
+      "location": "广州",
+      "summary": "2025年12月29日，广州地铁二十二号线后通段（陈头岗—芳村）自首班车起正式开通，同步开通十号线中大南门站等站点。后通段全长11.5公里，设南浦西、南漖、西塱、芳村4座车站，与首通段贯通运营后，芳村至广州南站用时由42分钟缩短至17分钟，广州地铁线网运营总里程达779.9公里。",
+      "id": "history-1c9341ea316e116a",
+      "sources": [
+        {
+          "name": "www.gz.gov.cn",
+          "url": "https://www.gz.gov.cn/zwfw/zxfw/jtfw/content/post_10613528.html",
+          "date": "2025-12-29",
+          "evidence": "2025-12-29 来源：广州日报 分享到 - 次 12月29日，广州地铁二十二号线后通段（陈头岗—芳村）自首班车起正式开门迎客。"
+        }
+      ],
+      "reviewedAt": "2026-12-29",
+      "verification": "source-matched"
     }
   ]
 }

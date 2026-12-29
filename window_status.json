@@ -29,13 +29,13 @@
   "todayAttempt": {
     "date": "2026-12-29",
     "outcome": "ready",
-    "generatedCount": 2,
-    "validationRejected": 2,
+    "generatedCount": 1,
+    "validationRejected": 1,
     "repairCount": 1,
-    "repairGeneratedCount": 0,
-    "validatedCount": 0,
-    "reviewedCount": 0,
-    "approvedCount": 0,
+    "repairGeneratedCount": 1,
+    "validatedCount": 1,
+    "reviewedCount": 1,
+    "approvedCount": 1,
     "candidateResults": [
       {
         "layer": 0,
@@ -43,41 +43,47 @@
         "index": 0,
         "date": "2025-12-29",
         "title": "广州地铁二十二号线后通段开通运营",
-        "sourceId": "s5",
+        "sourceId": "s6",
         "result": "rejected",
         "reason": "Evidence does not contain the actual historical date"
       },
       {
         "layer": 0,
-        "stage": "generated",
-        "index": 1,
-        "date": "2023-12-29",
-        "title": "G6京藏高速平川收费站改扩建后通车运营",
+        "stage": "repair",
+        "index": 0,
+        "date": "2025-12-29",
+        "title": "广州地铁二十二号线后通段开通运营",
         "sourceId": "s6",
-        "result": "rejected",
-        "reason": "Evidence does not contain the actual historical date"
+        "result": "validated"
       }
     ],
-    "reviewResults": [],
+    "reviewResults": [
+      {
+        "layer": 0,
+        "date": "2025-12-29",
+        "title": "广州地铁二十二号线后通段开通运营",
+        "approved": true
+      }
+    ],
     "modelLayers": [
       {
         "index": 0,
         "sourceUsed": 6,
-        "generated": 2,
-        "validated": 0,
-        "approved": 0
+        "generated": 1,
+        "validated": 1,
+        "approved": 1
       }
     ],
-    "modelCalls": 2,
+    "modelCalls": 3,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-29T02:56:31+08:00",
+    "attemptedAt": "2026-12-29T14:58:02+08:00",
     "existingVerifiedCount": 4,
     "searchAttempted": 6,
-    "searchSucceeded": 6,
-    "searchResults": 40,
+    "searchSucceeded": 5,
+    "searchResults": 35,
     "sourceAttempted": 16,
-    "sourceReadable": 8,
+    "sourceReadable": 7,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -98,31 +104,33 @@
       },
       {
         "id": "s5",
-        "url": "https://www.gz.gov.cn/zwfw/zxfw/jtfw/content/post_10613528.html"
+        "url": "https://js.news.cn/news/jsyw/"
       },
       {
         "id": "s6",
-        "url": "https://www.bypc.gov.cn/xwzx/pcyw/art/2023/art_fda47dd8cca8492da892322f6e2ff9b6.html"
+        "url": "https://www.gz.gov.cn/zwfw/zxfw/jtfw/content/post_10613528.html"
       }
     ],
     "layers": [
       {
         "name": "themes",
         "searchAttempted": 6,
-        "searchSucceeded": 6,
-        "searchResults": 40,
+        "searchSucceeded": 5,
+        "searchResults": 35,
         "sourceAttempted": 16,
-        "sourceReadable": 8,
+        "sourceReadable": 7,
         "sourceUsed": 6,
-        "searchErrors": [],
+        "searchErrors": [
+          "DDGSException"
+        ],
         "sourceErrors": [
           {
             "host": "www.hainan.news.cn",
             "type": "ConnectTimeout"
           },
           {
-            "host": "jtt.gxzf.gov.cn",
-            "type": "ReadTimeout"
+            "host": "www.hq.news.cn",
+            "type": "SSLError"
           }
         ],
         "queries": [
@@ -136,7 +144,7 @@
       }
     ],
     "sourceUsed": 6,
-    "publishedVerifiedCount": 4,
-    "completedAt": "2026-12-29T02:56:54+08:00"
+    "publishedVerifiedCount": 5,
+    "completedAt": "2026-12-29T14:58:37+08:00"
   }
 }
