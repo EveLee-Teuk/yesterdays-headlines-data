@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "date": "2027-01-06",
+  "timezone": "Asia/Shanghai",
+  "status": "ready",
+  "events": [
+    {
+      "date": "2006-01-06",
+      "title": "北京谱仪国际合作组宣布观测到新粒子X(1835)",
+      "category": "科技",
+      "location": "北京",
+      "summary": "2006年1月6日，北京谱仪国际合作组在高能物理研究所和美国夏威夷大学同时宣布，观测到一个新粒子，暂时命名为X(1835)。该成果由北京正负电子对撞机上的北京谱仪实验获得。",
+      "id": "history-066c4a6347b0e70e",
+      "sources": [
+        {
+          "name": "ihep.cas.cn",
+          "url": "https://ihep.cas.cn/gk/lsyg/",
+          "date": "2006-01-06",
+          "evidence": "2006年1月6日，北京谱仪国际合作组在高能所和美国夏威夷大学同时宣布观测到一个新粒子，暂时命名其为X(1835)。"
+        }
+      ],
+      "reviewedAt": "2026-12-30",
+      "verification": "source-matched"
+    }
+  ]
+}

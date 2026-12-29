@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "events": [
     {
       "date": "1893-11-29",
@@ -2609,6 +2609,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2003-12-30",
+      "title": "中科院批复北京正负电子对撞机重大改造工程开工报告",
+      "category": "科技",
+      "location": "北京",
+      "summary": "2003年12月30日，中国科学院批复北京正负电子对撞机重大改造工程开工报告，至此该工程完成全部立项过程。此前，中科院已于同年12月16日批准工程初步设计及概算。",
+      "id": "history-b3ef636e9e341705",
+      "sources": [
+        {
+          "name": "ihep.cas.cn",
+          "url": "https://ihep.cas.cn/gk/lsyg/",
+          "date": "2003-12-30",
+          "evidence": "2003年12月30日，中科院批复北京正负电子对撞机重大改造工程开工报告。至此，BEPCII完成全部立项过程。"
+        }
+      ],
+      "reviewedAt": "2026-12-30",
+      "verification": "source-matched"
+    },
+    {
       "date": "2004-09-30",
       "title": "威海航空口岸获批对外开放",
       "category": "社会",
@@ -2786,6 +2804,24 @@
         }
       ],
       "reviewedAt": "2026-12-22",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2006-01-06",
+      "title": "北京谱仪国际合作组宣布观测到新粒子X(1835)",
+      "category": "科技",
+      "location": "北京",
+      "summary": "2006年1月6日，北京谱仪国际合作组在高能物理研究所和美国夏威夷大学同时宣布，观测到一个新粒子，暂时命名为X(1835)。该成果由北京正负电子对撞机上的北京谱仪实验获得。",
+      "id": "history-066c4a6347b0e70e",
+      "sources": [
+        {
+          "name": "ihep.cas.cn",
+          "url": "https://ihep.cas.cn/gk/lsyg/",
+          "date": "2006-01-06",
+          "evidence": "2006年1月6日，北京谱仪国际合作组在高能所和美国夏威夷大学同时宣布观测到一个新粒子，暂时命名其为X(1835)。"
+        }
+      ],
+      "reviewedAt": "2026-12-30",
       "verification": "source-matched"
     },
     {
@@ -5628,9 +5664,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-29",
-    "completedAt": "2026-12-29T14:58:37+08:00",
-    "sourceCount": 6,
+    "date": "2026-12-30",
+    "completedAt": "2026-12-30T00:30:29+08:00",
+    "sourceCount": 4,
     "addedCount": 1,
     "status": "ready"
   }
