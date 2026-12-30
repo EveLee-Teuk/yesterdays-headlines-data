@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "events": [
     {
       "date": "1893-11-29",
@@ -957,6 +957,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "1963-01-07",
+      "title": "国防部批准命名“雷锋班”",
+      "category": "社会",
+      "location": "中国",
+      "summary": "1963年1月7日，国防部批准命名雷锋生前所在部队运输连四班为“雷锋班”。此后，解放军总政治部发出通知，号召全军广泛开展宣传和学习雷锋的活动。",
+      "id": "history-93a868f51ffdc6f0",
+      "sources": [
+        {
+          "name": "epaper.gmw.cn",
+          "url": "https://epaper.gmw.cn/gmrb/html/2023-03/01/nw.D110000gmrb_20230301_2-11.htm",
+          "date": "1963-01-07",
+          "evidence": "1963年1月7日，国防部批准命名雷锋生前所在部队运输连四班为“雷锋班”。"
+        }
+      ],
+      "reviewedAt": "2026-12-31",
+      "verification": "source-matched"
+    },
+    {
       "date": "1963-12-02",
       "title": "中共中央和国务院原则批准1963—1972年科学技术发展规划",
       "category": "科技",
@@ -1873,6 +1891,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "1993-01-07",
+      "title": "高能所τ轻子质量精确测定结果入选1992年度全国十大科技成就",
+      "category": "科技",
+      "location": "北京",
+      "summary": "1993年1月7日，高能所“τ轻子质量的精确测定结果”入选1992年度全国十大科技成就。此前1992年1月20日，北京谱仪结束τ轻子质量测量实验，共获取积分亮度达5000nb-1的数据。",
+      "id": "history-06a399fff8177417",
+      "sources": [
+        {
+          "name": "ihep.cas.cn",
+          "url": "https://ihep.cas.cn/gk/lsyg/",
+          "date": "1993-01-07",
+          "evidence": "1993年1月7日，高能所“τ轻子质量的精确测定结果”入选1992年度全国十大科技成就。"
+        }
+      ],
+      "reviewedAt": "2026-12-31",
+      "verification": "source-matched"
+    },
+    {
       "date": "1993-09-17",
       "title": "全国首个肉用细毛羊新品种通过部级鉴定",
       "category": "科技",
@@ -2645,6 +2681,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2003-12-31",
+      "title": "中共中央、国务院发出促进农民增收意见",
+      "category": "民生",
+      "location": "中国",
+      "summary": "2003年12月31日，中共中央、国务院发出《关于促进农民增加收入若干政策的意见》，决定2004年降低农业税率1个百分点，取消除烟叶外的农业特产税，并实行粮食直补、良种补贴和大型农机具购置补贴。",
+      "id": "history-0f902f9b8fb1eaaf",
+      "sources": [
+        {
+          "name": "cpc.people.com.cn",
+          "url": "https://cpc.people.com.cn/GB/64162/64165/74856/75021/index.html",
+          "date": "2003-12-31",
+          "evidence": "2003年12月31日 　中共中央、国务院发出《关于促进农民增加收入若干政策的意见》，决定2004年降低农业税率1个百分点，取消除烟叶外的农业特产税，实行粮食直补、良种补贴和大型农机具购置补贴。"
+        }
+      ],
+      "reviewedAt": "2026-12-31",
+      "verification": "source-matched"
+    },
+    {
       "date": "2004-09-30",
       "title": "威海航空口岸获批对外开放",
       "category": "社会",
@@ -3252,6 +3306,24 @@
         }
       ],
       "reviewedAt": "2026-11-05",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2010-12-31",
+      "title": "中共中央、国务院发出加快水利改革发展决定",
+      "category": "民生",
+      "location": "中国",
+      "summary": "2010年12月31日，中共中央、国务院发出《关于加快水利改革发展的决定》，对新形势下水利改革发展作出明确规定，提出力争通过5年到10年努力，从根本上扭转水利建设明显滞后的局面，到2020年基本建成防洪抗旱减灾等体系。",
+      "id": "history-315cd62b8b23014f",
+      "sources": [
+        {
+          "name": "cpc.people.com.cn",
+          "url": "https://cpc.people.com.cn/GB/64162/64165/74856/75021/index.html",
+          "date": "2010-12-31",
+          "evidence": "2010年12月31日  中共中央、国务院发出《关于加快水利改革发展的决定》，对新形势下我国水利改革发展作出一系列明确规定，提出力争通过5年到10年的努力，从根本上扭转水利建设明显滞后的局面；到2020年，基本建成防洪抗旱减灾等体系。"
+        }
+      ],
+      "reviewedAt": "2026-12-31",
       "verification": "source-matched"
     },
     {
@@ -5700,9 +5772,9 @@
     }
   ],
   "lastRun": {
-    "date": "2026-12-30",
-    "completedAt": "2026-12-30T14:07:57+08:00",
-    "sourceCount": 6,
+    "date": "2026-12-31",
+    "completedAt": "2026-12-31T00:00:40+08:00",
+    "sourceCount": 3,
     "addedCount": 2,
     "status": "ready"
   }
