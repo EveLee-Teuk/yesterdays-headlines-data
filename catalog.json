@@ -2627,6 +2627,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2003-12-30",
+      "title": "南水北调中线工程正式启动",
+      "category": "民生",
+      "location": "中国",
+      "summary": "2003年12月30日，南水北调中线工程正式启动。该工程是南水北调工程的重要组成部分，旨在缓解北方地区水资源短缺问题。来源同时记载，2014年12月12日，南水北调中线一期工程正式通水。",
+      "id": "history-f4a1e555fd06553a",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/30/content_35412149.htm",
+          "date": "2003-12-30",
+          "evidence": "2003年 12月30日 南水北调中线工程正式启动。2014年12月12日，南水北调中线一期工程正式通水。"
+        }
+      ],
+      "reviewedAt": "2026-12-30",
+      "verification": "source-matched"
+    },
+    {
       "date": "2004-09-30",
       "title": "威海航空口岸获批对外开放",
       "category": "社会",
@@ -4225,6 +4243,24 @@
       "verification": "source-matched"
     },
     {
+      "date": "2019-12-30",
+      "title": "国务院公布《保障农民工工资支付条例》",
+      "category": "民生",
+      "location": "中国",
+      "summary": "2019年12月30日，国务院公布《保障农民工工资支付条例》，规范农民工工资支付行为，保障农民工按时足额获得工资。该条例针对农民工工资支付中的突出问题作出制度安排。",
+      "id": "history-d161ba397494d742",
+      "sources": [
+        {
+          "name": "politics.gmw.cn",
+          "url": "https://politics.gmw.cn/2021-12/30/content_35412149.htm",
+          "date": "2019-12-30",
+          "evidence": "2019年 12月30日 国务院公布《保障农民工工资支付条例》，规范农民工工资支付行为，保障农民工按时足额获得工资。"
+        }
+      ],
+      "reviewedAt": "2026-12-30",
+      "verification": "source-matched"
+    },
+    {
       "date": "2020-10-06",
       "title": "《自然·天文》发表富锂巨星研究成果",
       "category": "科技",
@@ -5665,9 +5701,9 @@
   ],
   "lastRun": {
     "date": "2026-12-30",
-    "completedAt": "2026-12-30T00:30:29+08:00",
-    "sourceCount": 4,
-    "addedCount": 1,
+    "completedAt": "2026-12-30T14:07:57+08:00",
+    "sourceCount": 6,
+    "addedCount": 2,
     "status": "ready"
   }
 }

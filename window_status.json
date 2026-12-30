@@ -29,21 +29,30 @@
   "todayAttempt": {
     "date": "2026-12-30",
     "outcome": "ready",
-    "generatedCount": 1,
+    "generatedCount": 2,
     "validationRejected": 0,
     "repairCount": 0,
     "repairGeneratedCount": 0,
-    "validatedCount": 1,
-    "reviewedCount": 1,
-    "approvedCount": 1,
+    "validatedCount": 2,
+    "reviewedCount": 2,
+    "approvedCount": 2,
     "candidateResults": [
       {
         "layer": 0,
         "stage": "generated",
         "index": 0,
         "date": "2003-12-30",
-        "title": "中科院批复北京正负电子对撞机重大改造工程开工报告",
-        "sourceId": "s1",
+        "title": "南水北调中线工程正式启动",
+        "sourceId": "s6",
+        "result": "validated"
+      },
+      {
+        "layer": 0,
+        "stage": "generated",
+        "index": 1,
+        "date": "2019-12-30",
+        "title": "国务院公布《保障农民工工资支付条例》",
+        "sourceId": "s6",
         "result": "validated"
       }
     ],
@@ -51,29 +60,35 @@
       {
         "layer": 0,
         "date": "2003-12-30",
-        "title": "中科院批复北京正负电子对撞机重大改造工程开工报告",
+        "title": "南水北调中线工程正式启动",
+        "approved": true
+      },
+      {
+        "layer": 0,
+        "date": "2019-12-30",
+        "title": "国务院公布《保障农民工工资支付条例》",
         "approved": true
       }
     ],
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 4,
-        "generated": 1,
-        "validated": 1,
-        "approved": 1
+        "sourceUsed": 6,
+        "generated": 2,
+        "validated": 2,
+        "approved": 2
       }
     ],
     "modelCalls": 2,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-30T00:29:53+08:00",
-    "existingVerifiedCount": 4,
+    "attemptedAt": "2026-12-30T14:07:43+08:00",
+    "existingVerifiedCount": 5,
     "searchAttempted": 6,
     "searchSucceeded": 4,
-    "searchResults": 32,
-    "sourceAttempted": 5,
-    "sourceReadable": 4,
+    "searchResults": 29,
+    "sourceAttempted": 16,
+    "sourceReadable": 9,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -91,6 +106,14 @@
       {
         "id": "s4",
         "url": "https://www.news.cn/milpro/20241231/ef26f2ef0cea499daf20b6c1bca40251/c.html"
+      },
+      {
+        "id": "s5",
+        "url": "https://cpc.people.com.cn/GB/64162/64165/74856/75020/"
+      },
+      {
+        "id": "s6",
+        "url": "https://politics.gmw.cn/2021-12/30/content_35412149.htm"
       }
     ],
     "layers": [
@@ -98,15 +121,32 @@
         "name": "themes",
         "searchAttempted": 6,
         "searchSucceeded": 4,
-        "searchResults": 32,
-        "sourceAttempted": 5,
-        "sourceReadable": 4,
-        "sourceUsed": 4,
+        "searchResults": 29,
+        "sourceAttempted": 16,
+        "sourceReadable": 9,
+        "sourceUsed": 6,
         "searchErrors": [
-          "TimeoutException",
-          "TimeoutException"
+          "DDGSException",
+          "DDGSException"
         ],
-        "sourceErrors": [],
+        "sourceErrors": [
+          {
+            "host": "sc.people.com.cn",
+            "type": "SSLError"
+          },
+          {
+            "host": "politics.people.com.cn",
+            "type": "SSLError"
+          },
+          {
+            "host": "ent.people.com.cn",
+            "type": "SSLError"
+          },
+          {
+            "host": "theory.people.com.cn",
+            "type": "SSLError"
+          }
+        ],
         "queries": [
           "\"12月30日\" 中国 科技 突破 成功 site:news.cn",
           "\"12月30日\" 中国 公共工程 建成 通车 site:gov.cn",
@@ -117,8 +157,8 @@
         ]
       }
     ],
-    "sourceUsed": 4,
-    "publishedVerifiedCount": 5,
-    "completedAt": "2026-12-30T00:30:29+08:00"
+    "sourceUsed": 6,
+    "publishedVerifiedCount": 7,
+    "completedAt": "2026-12-30T14:07:57+08:00"
   }
 }
