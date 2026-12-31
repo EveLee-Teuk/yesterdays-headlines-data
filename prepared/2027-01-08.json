@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "date": "2027-01-08",
+  "timezone": "Asia/Shanghai",
+  "status": "ready",
+  "events": [
+    {
+      "date": "2023-01-08",
+      "title": "我国对新冠病毒感染正式实施“乙类乙管”",
+      "category": "民生",
+      "location": "全国",
+      "summary": "2023年1月8日起，我国对新冠病毒感染正式实施“乙类乙管”，工作重心从“防感染”转到“保健康、防重症”。检测策略调整为“愿检尽检”，不再开展全员核酸筛查；感染者不再实施隔离措施，实施分级分类收治，不再判定密切接触者，不再划定高低风险区。",
+      "id": "history-60ad00220306ee89",
+      "sources": [
+        {
+          "name": "中国政府网",
+          "url": "https://www.gov.cn/xinwen/gwylflkjz227/wzslqt.htm",
+          "date": "2023-01-08",
+          "evidence": "国务院联防联控机制综合组印发了《关于对新型冠状病毒感染实施“乙类乙管”的总体方案》，自2023年1月8日起对新型冠状病毒感染实施“乙类乙管”。"
+        }
+      ],
+      "reviewedAt": "2027-01-01",
+      "verification": "source-matched"
+    }
+  ]
+}
