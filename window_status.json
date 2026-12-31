@@ -29,81 +29,34 @@
   "todayAttempt": {
     "date": "2026-12-31",
     "outcome": "ready",
-    "generatedCount": 3,
+    "generatedCount": 0,
     "validationRejected": 0,
     "repairCount": 0,
     "repairGeneratedCount": 0,
-    "validatedCount": 3,
-    "reviewedCount": 3,
-    "approvedCount": 3,
-    "candidateResults": [
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 0,
-        "date": "1953-12-31",
-        "title": "周恩来提出和平共处五项原则",
-        "sourceId": "s2",
-        "result": "validated"
-      },
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 1,
-        "date": "2000-12-31",
-        "title": "中共中央发出加强统一战线工作的决定",
-        "sourceId": "s2",
-        "result": "validated"
-      },
-      {
-        "layer": 0,
-        "stage": "generated",
-        "index": 2,
-        "date": "2003-12-31",
-        "title": "中共中央印发党内监督和纪律处分条例",
-        "sourceId": "s2",
-        "result": "validated"
-      }
-    ],
-    "reviewResults": [
-      {
-        "layer": 0,
-        "date": "1953-12-31",
-        "title": "周恩来提出和平共处五项原则",
-        "approved": true
-      },
-      {
-        "layer": 0,
-        "date": "2000-12-31",
-        "title": "中共中央发出加强统一战线工作的决定",
-        "approved": true
-      },
-      {
-        "layer": 0,
-        "date": "2003-12-31",
-        "title": "中共中央印发党内监督和纪律处分条例",
-        "approved": true
-      }
-    ],
+    "validatedCount": 0,
+    "reviewedCount": 0,
+    "approvedCount": 0,
+    "candidateResults": [],
+    "reviewResults": [],
     "modelLayers": [
       {
         "index": 0,
-        "sourceUsed": 6,
-        "generated": 3,
-        "validated": 3,
-        "approved": 3
+        "sourceUsed": 5,
+        "generated": 0,
+        "validated": 0,
+        "approved": 0
       }
     ],
-    "modelCalls": 2,
+    "modelCalls": 1,
     "degraded": [],
     "prepare": false,
-    "attemptedAt": "2026-12-31T06:01:10+08:00",
-    "existingVerifiedCount": 4,
+    "attemptedAt": "2026-12-31T14:06:39+08:00",
+    "existingVerifiedCount": 7,
     "searchAttempted": 6,
     "searchSucceeded": 5,
-    "searchResults": 32,
+    "searchResults": 36,
     "sourceAttempted": 16,
-    "sourceReadable": 8,
+    "sourceReadable": 5,
     "supplementalSearches": 0,
     "sources": [
       {
@@ -120,15 +73,11 @@
       },
       {
         "id": "s4",
-        "url": "https://paper.people.com.cn/rmrb/pc/content/202605/19/content_30157677.html"
+        "url": "https://lw.news.cn/20260119/bd3b2165bbd343fe94cfee85fac83549/c.html"
       },
       {
         "id": "s5",
-        "url": "https://tv.cctv.com/2012/12/31/VIDE1356954518870272.shtml"
-      },
-      {
-        "id": "s6",
-        "url": "https://tv.cctv.com/2021/12/31/VIDEXphAoLm3oqc4N2LLucna211231.shtml"
+        "url": "https://www.news.cn/milpro/20241231/ef26f2ef0cea499daf20b6c1bca40251/c.html"
       }
     ],
     "layers": [
@@ -136,17 +85,21 @@
         "name": "themes",
         "searchAttempted": 6,
         "searchSucceeded": 5,
-        "searchResults": 32,
+        "searchResults": 36,
         "sourceAttempted": 16,
-        "sourceReadable": 8,
-        "sourceUsed": 6,
+        "sourceReadable": 5,
+        "sourceUsed": 5,
         "searchErrors": [
           "DDGSException"
         ],
         "sourceErrors": [
           {
-            "host": "politics.people.com.cn",
+            "host": "www.sd.news.cn",
             "type": "SSLError"
+          },
+          {
+            "host": "tj.news.cn",
+            "type": "ReadTimeout"
           },
           {
             "host": "ent.people.com.cn",
@@ -158,6 +111,14 @@
           },
           {
             "host": "bj.people.com.cn",
+            "type": "SSLError"
+          },
+          {
+            "host": "politics.people.com.cn",
+            "type": "SSLError"
+          },
+          {
+            "host": "ent.people.com.cn",
             "type": "SSLError"
           }
         ],
@@ -171,8 +132,8 @@
         ]
       }
     ],
-    "sourceUsed": 6,
+    "sourceUsed": 5,
     "publishedVerifiedCount": 7,
-    "completedAt": "2026-12-31T06:01:24+08:00"
+    "completedAt": "2026-12-31T14:07:18+08:00"
   }
 }
