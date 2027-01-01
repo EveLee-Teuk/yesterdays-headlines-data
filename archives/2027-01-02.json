@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "date": "2027-01-02",
+  "timezone": "Asia/Shanghai",
+  "status": "ready",
+  "events": [
+    {
+      "date": "1912-01-02",
+      "title": "孙中山发出改历改元通电",
+      "category": "社会",
+      "location": "南京",
+      "summary": "中华民国成立后决定使用公历，规定阳历1月1日为“新年”。1912年1月2日，孙中山发出《临时大总统改历改元通电》，随后又发布颁布历书令，命令内务部编印新历书，并规定1月1日至3日放假。",
+      "id": "history-c6d129b9fea7a487",
+      "sources": [
+        {
+          "name": "epaper.gmw.cn",
+          "url": "https://epaper.gmw.cn/zhdsb/html/2023-01/18/nw.D110000zhdsb_20230118_3-15.htm",
+          "date": "1912-01-02",
+          "evidence": "1912年1月2日，孙中山发出《临时大总统改历改元通电》；1月l3日，又发布《临时大总统关于颁布历书令》，命令内务部编印新历书。"
+        }
+      ],
+      "reviewedAt": "2027-01-02",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2001-01-02",
+      "title": "金门、马祖乡亲直航厦门、福州",
+      "category": "社会",
+      "location": "福建",
+      "summary": "2001年1月2日，179名金门乡亲搭乘“太武号”“浯江号”轮船从金门料罗港启航抵达厦门和平码头；同日，马祖进香团507名乡亲乘“台马轮”抵达福州马尾港，沉寂半个多世纪的航道迎来直航时刻。",
+      "id": "history-e751bcf2c20c3c17",
+      "sources": [
+        {
+          "name": "paper.people.com.cn",
+          "url": "https://paper.people.com.cn/rmrbhwb/pc/content/202601/05/content_30129252.html",
+          "date": "2001-01-02",
+          "evidence": "2001年1月2日，179名金门乡亲搭乘“太武号”“浯江号”轮船从金门料罗港启航，顺利抵达厦门和平码头；同一天，马祖进香团507名乡亲乘坐“台马轮”直接抵达福州马尾港。"
+        }
+      ],
+      "reviewedAt": "2026-12-26",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2026-01-02",
+      "title": "中国海油宣布“深海一号”完成第100船原油外输",
+      "category": "科技",
+      "location": "海南",
+      "summary": "中国海油2026年1月2日宣布，我国海上最大气田“深海一号”近期完成投产以来第100船原油外输工作，2025年气田油气总产量突破450万吨油当量，产量规模与陆地中型油田相当。",
+      "id": "history-0e16d2c5a02af6f9",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/20260708/1b802630f40945a2a144155f156c7804/c.html",
+          "date": "2026-01-02",
+          "evidence": "中国海油2026年1月2日宣布，我国海上最大气田“深海一号”近期完成投产以来的第100船原油外输工作，2025年气田油气总产量突破450万吨油当量"
+        }
+      ],
+      "reviewedAt": "2027-01-02",
+      "verification": "source-matched"
+    }
+  ]
+}

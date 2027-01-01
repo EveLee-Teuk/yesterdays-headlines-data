@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "events": [
     {
       "date": "1893-11-29",
@@ -36,6 +36,24 @@
         }
       ],
       "reviewedAt": "2026-10-22",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1912-01-02",
+      "title": "孙中山发出改历改元通电",
+      "category": "社会",
+      "location": "南京",
+      "summary": "中华民国成立后决定使用公历，规定阳历1月1日为“新年”。1912年1月2日，孙中山发出《临时大总统改历改元通电》，随后又发布颁布历书令，命令内务部编印新历书，并规定1月1日至3日放假。",
+      "id": "history-c6d129b9fea7a487",
+      "sources": [
+        {
+          "name": "epaper.gmw.cn",
+          "url": "https://epaper.gmw.cn/zhdsb/html/2023-01/18/nw.D110000zhdsb_20230118_3-15.htm",
+          "date": "1912-01-02",
+          "evidence": "1912年1月2日，孙中山发出《临时大总统改历改元通电》；1月l3日，又发布《临时大总统关于颁布历书令》，命令内务部编印新历书。"
+        }
+      ],
+      "reviewedAt": "2027-01-02",
       "verification": "source-matched"
     },
     {
@@ -828,6 +846,24 @@
         }
       ],
       "reviewedAt": "2026-10-08",
+      "verification": "source-matched"
+    },
+    {
+      "date": "1958-01-09",
+      "title": "《中华人民共和国户口登记条例》公布施行",
+      "category": "民生",
+      "location": "全国",
+      "summary": "1958年1月9日，《中华人民共和国户口登记条例》公布施行。该条例由全国人大常委会第九十一次会议通过，规定户口登记工作由各级公安机关主管，涵盖常住人口、暂住人口、出生、死亡、迁出、迁入、变更更正等七项登记内容，以法律形式规范全国户口登记管理制度。",
+      "id": "history-dd3d351964c445c4",
+      "sources": [
+        {
+          "name": "cpc.people.com.cn",
+          "url": "https://cpc.people.com.cn/GB/64162/64165/76621/76631/index.html",
+          "date": "1958-01-09",
+          "evidence": "1958年1月9日 《中华人民共和国户口登记条例》公布施行。该条例由全国人民代表大会常务委员会第九十一次会议通过,规定条例自公布之日起施行。"
+        }
+      ],
+      "reviewedAt": "2027-01-02",
       "verification": "source-matched"
     },
     {
@@ -3252,6 +3288,24 @@
         }
       ],
       "reviewedAt": "2026-12-19",
+      "verification": "source-matched"
+    },
+    {
+      "date": "2009-01-09",
+      "title": "2008年度国家科学技术奖励大会在北京举行",
+      "category": "科技",
+      "location": "北京",
+      "summary": "2009年1月9日，2008年度国家科学技术奖励大会在北京人民大会堂举行。胡锦涛向获得2008年度国家最高科学技术奖的中国工程院院士王忠诚、中国科学院院士徐光宪颁奖。",
+      "id": "history-8c01643f216299f8",
+      "sources": [
+        {
+          "name": "cpc.people.com.cn",
+          "url": "https://cpc.people.com.cn/GB/64162/64165/76621/76631/index.html",
+          "date": "2009-01-09",
+          "evidence": "2009年1月9日 2008年度国家科学技术奖励大会在北京人民大会堂隆重举行。中共中央总书记、国家主席、中央军委主席胡锦涛向获得2008年度国家最高科学技术奖的中国工程院院士王忠诚、中国科学院院士徐光宪颁奖。"
+        }
+      ],
+      "reviewedAt": "2027-01-02",
       "verification": "source-matched"
     },
     {
@@ -5859,13 +5913,31 @@
       ],
       "reviewedAt": "2027-01-01",
       "verification": "source-matched"
+    },
+    {
+      "date": "2026-01-02",
+      "title": "中国海油宣布“深海一号”完成第100船原油外输",
+      "category": "科技",
+      "location": "海南",
+      "summary": "中国海油2026年1月2日宣布，我国海上最大气田“深海一号”近期完成投产以来第100船原油外输工作，2025年气田油气总产量突破450万吨油当量，产量规模与陆地中型油田相当。",
+      "id": "history-0e16d2c5a02af6f9",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/20260708/1b802630f40945a2a144155f156c7804/c.html",
+          "date": "2026-01-02",
+          "evidence": "中国海油2026年1月2日宣布，我国海上最大气田“深海一号”近期完成投产以来的第100船原油外输工作，2025年气田油气总产量突破450万吨油当量"
+        }
+      ],
+      "reviewedAt": "2027-01-02",
+      "verification": "source-matched"
     }
   ],
   "lastRun": {
-    "date": "2027-01-01",
-    "completedAt": "2027-01-01T14:41:55+08:00",
+    "date": "2027-01-02",
+    "completedAt": "2027-01-02T00:36:36+08:00",
     "sourceCount": 6,
-    "addedCount": 1,
+    "addedCount": 2,
     "status": "ready"
   }
 }
