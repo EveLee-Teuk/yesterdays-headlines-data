@@ -5841,13 +5841,31 @@
       ],
       "reviewedAt": "2026-12-29",
       "verification": "source-matched"
+    },
+    {
+      "date": "2026-01-01",
+      "title": "乌尉高速公路试运营",
+      "category": "民生",
+      "location": "新疆",
+      "summary": "全长324.7公里的乌鲁木齐至尉犁高速公路于2026年1月1日0时起试运营，乌鲁木齐至库尔勒车程由7小时缩短至3.5小时。其控制性工程天山胜利隧道全长22.13公里，为世界最长高速公路隧道。",
+      "id": "history-6ffb7ed303e99fcf",
+      "sources": [
+        {
+          "name": "www.mot.gov.cn",
+          "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202601/t20260113_4197203.html",
+          "date": "2026-01-01",
+          "evidence": "世界最长高速公路隧道——全长22.13公里的天山胜利隧道及其所在的新疆乌鲁木齐至尉犁高速公路（简称乌尉高速公路）于12月26日11时30分起开展通行体验活动，2026年1月1日0时起试运营。"
+        }
+      ],
+      "reviewedAt": "2027-01-01",
+      "verification": "source-matched"
     }
   ],
   "lastRun": {
     "date": "2027-01-01",
-    "completedAt": "2027-01-01T00:19:37+08:00",
+    "completedAt": "2027-01-01T14:41:55+08:00",
     "sourceCount": 6,
-    "addedCount": 0,
+    "addedCount": 1,
     "status": "ready"
   }
 }
